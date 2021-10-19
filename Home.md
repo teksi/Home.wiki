@@ -1,6 +1,6 @@
 Welcome to the TEKSI GitHub Home page
 
-TEKSI is a Swiss organisation set to support open source projects aiming to ease the management of public infrastructures.
+TEKSI is a swiss organisation set to support open source projects aiming to ease the management of public infrastructures.
 
 You can discover more about TEKSI very soon under www.teksi.ch 
 
