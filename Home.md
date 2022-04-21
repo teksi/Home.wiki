@@ -1,14 +1,47 @@
 Welcome to the TEKSI GitHub Home page
 
-TEKSI is a non profit swiss association set up to support open source GIS / QGIS projects aiming to ease the management of public infrastructures.
+TEKSI is a non profit swiss association set up to support open source GIS projects aiming to ease the management of public infrastructures.
 
-You can discover more about TEKSI very soon under https://www.teksi.ch 
+## Website
+You can discover more about [TEKSI](https://www.teksi.ch)
 
-We are very linked with :
+* [Community](https://www.teksi.ch/communaute/)
+* [Modules](https://www.teksi.ch/modules/)
+* [Contribution](https://www.teksi.ch/contribution/)
+* [News / agenda](https://www.teksi.ch/actualites-agenda/)
+* [Get in touch](https://www.teksi.ch/contact/)
+
+## Links
 
 * [QGIS CH Organisation](https://www.qgis.ch/) 
-* [QWAT Project for water network management](https://github.com/qwat/QWAT)
-* [QGEP Project for waste water network management](https://github.com/QGEP/QGEP)
+* [TEKSI Module for water network management (QWAT Project)](https://github.com/qwat/QWAT)
+* [TEKSI Module for wastewater network management (QGEP Project)](https://github.com/QGEP/QGEP)
 
+## QGIS / Postgis Based solutions
 
+TODO : A few words about how we are implied in QGIS evolutions and developpements 
 
+## Modules
+
+TODO : Here comes a table with the different modules available, essential links (presentation, code, documentation)
+
+## Meetings
+
+### Planned
+* Technical Group Meeting [Tuesday June 14th, 2022](wiki/Meeting-2022-06-14-(Technical-Group)) - 13:30- 15:00 online
+* TEKSI association founding meeting [Tuesday February 8th, 2022](wiki/Meeting-2022-05-25)) - 10:15 - 12:00 Pully
+* Technical Group Meeting [Tuesday May 10th, 2022](wiki/Meeting-2022-05-10-(Technical-Group)) - 13:30- 15:00 online
+* Technical Group Meeting [Tuesday April 19th, 2022](wiki/Meeting-2022-04-19-(Technical-Group)) - 13:30 - 15:00 online
+
+### Protocols
+* Technical Group Meeting [Tuesday February 8th, 2022](wiki/Meeting-2022-02-08-(Technical-Group)) - 13:30 - 15:00 online
+* Organizational & User Meeting [Wednesday January 26th, 2022](wiki/Meeting-2022-01-26) - 9:15 - 16:30 Bern
+* Technical Group Meeting [Tuesday December 14th, 2021](wiki/Meeting-2021-12-14-(Technical-Group)) - 13:30 - 15:00 online
+* Technical Group Meeting [Tuesday November 9th, 2021]13:30 - 15:00 online - cancelled
+* Technical Group Meeting [Friday October 15th, 2021](wiki/Meeting-2021-10-15-(Technical-Group)) - 13:30 - 15:00 online
+* Organizational Meeting [Wednesday June 30th, 2021](wiki/Meeting-2021-06-30) - 9:15 - 12:30 Bern
+* Workshop 4 [Tuesday May 25th, 2021](wiki/Meeting-2021-05-25)** - 9:15 - 12:00 and 13:30 - 15:45 online
+* Workshop 3 [Friday March 19th, 2021](wiki/Meeting-2021-03-15)** - 9:15 - 12:15 and Code sprint (13:30 - 16:30) online
+* Organizational Meeting [Wednesday December 16th, 2020](wiki/Meeting-2020-12-16)** - 9:15 - 12:15 online
+* Workshop 2 [Friday November 6th, 2020](wiki/Meeting-2020-11-06)** - half day (morning) plus code sprint (afternoon) online
+* Workshop 1 [Wednesday September 2nd, 2020](wiki/Meeting-2020-09-02)** - full day 9:15 - 16:15 in Bern
