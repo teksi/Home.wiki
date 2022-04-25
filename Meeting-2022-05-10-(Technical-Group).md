@@ -1,4 +1,4 @@
-# Agenda Tuesday May 17th, 2022 (postponed from may 10th, 2022)
+# Agenda Tuesday May 17th, 2022 (postponed from May 10th, 2022)
 
 Focus: Technical Group Meeting 
 
