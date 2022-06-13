@@ -30,9 +30,14 @@ TODO : Here comes a table with the different modules available, essential links 
 ## Meetings
 
 ### Planned
+* TEKSI General Assembly 2023, Wednesday March 15th, 2023, Pully
+* TEKSI Service provider group, August/September - in planning
+* Technical Group Meeting [Tuesday July 12th, 2022](wiki/Meeting-2022-07-12-(Technical-Group)) - 13:30- 15:00 online
+* TEKSI Board meeting, Tuesday July 5th, 13:30 - 17:00, Vevey
 * Technical Group Meeting [Tuesday June 14th, 2022](wiki/Meeting-2022-06-14-(Technical-Group)) - 13:30- 15:00 online
-* TEKSI association founding meeting [Tuesday February 8th, 2022](wiki/Meeting-2022-05-25)) - 10:15 - 12:00 Pully
 * Technical Group Meeting [Tuesday May 10th, 2022](wiki/Meeting-2022-05-10-(Technical-Group)) - 13:30- 15:00 online
+* TEKSI association founding meeting [Tuesday February 8th, 2022](wiki/Meeting-2022-05-25)) - 10:15 - 12:00 Pully
+
 
 ### Protocols
 * Technical Group Meeting [Tuesday April 19th, 2022](wiki/Meeting-2022-04-19-(Technical-Group)) - 13:30 - 15:00 online
