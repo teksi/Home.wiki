@@ -21,7 +21,7 @@ Proposed topics (please add your own):
   * draft of timeline
 
 * General Road map technical issues – as input for board meeting – 
-  Stefan present the overview of open issues currently planned for 2023 (still under ggep budget): 
+  Stefan present the overview of open issues currently planned for 2022 (still under ggep budget): 
    * Export text class (opengis), 
    * INTERLIS Import/Export additional models, 
    * SWMM enhancements (ig group), 
