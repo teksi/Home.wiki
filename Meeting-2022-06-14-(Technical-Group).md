@@ -1,4 +1,4 @@
-# Agenda Tuesday June 14th, 2022
+# Protocol Tuesday June 14th, 2022
 
 Focus: Technical Group Meeting 
 
@@ -8,10 +8,13 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary)
 
-Invited: 
-Urs Kaufmann (Holinger Thun) (UK), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (geopoint lütolf AG) (PZ), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Stefan Burckhardt
+Present: 
+Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (geopoint lütolf AG) (PZ),  Stefan Burckhardt
 
-Proposed topics (please add your own):
+Excused: 
+Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD)
+
+Topics:
 * Offer from Timothee – approved from technical group. TP hands in timetable for implementation - bugfixes first, then all issues that are not linked to migration 2020 or selection (those two coordinate afterwards)
 * Main topic: 
 
