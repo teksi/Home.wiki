@@ -1,4 +1,4 @@
-# Agenda Draf Tuesday July 12th, 2022
+# Agenda Draft Tuesday July 12th, 2022
 
 Focus: Technical Group Meeting 
 
