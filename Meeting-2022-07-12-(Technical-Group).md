@@ -19,4 +19,4 @@ Topics (please add your topics):
 * ...
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
-Next meeting: September 2022
+Next meeting: [September 13th, 2022](https://github.com/teksi/Home/wiki/Meeting-2022-09-13-(Technical-Group))
