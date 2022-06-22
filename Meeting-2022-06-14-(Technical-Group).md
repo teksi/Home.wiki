@@ -30,7 +30,7 @@ Topics:
    * SWMM enhancements (ig group), 
    * Migration 2020
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical), UD and AP follow up the two issues [#739](https://github.com/QGEP/QGEP/issues/739) and [#737](https://github.com/QGEP/QGEP/issues/737). 
-* Addition: New assigned person of contact for TEKSI is now Denis Rouzaud. He will then coordinate with Olivier Dalong about programming.
+* Addition: New assigned person of contact at Opengis for TEKSI is now Denis Rouzaud. He will then coordinate with Olivier Dalong about programming.
 
 
 Next meeting: [July 12th, 2022](https://github.com/teksi/Home/wiki/Meeting-2022-07-12-(Technical-Group))
