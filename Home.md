@@ -32,7 +32,7 @@ TODO : Here comes a table with the different modules available, essential links 
 ### Planned
 * TEKSI General Assembly 2023, Wednesday March 15th, 2023, Pully
 * Technical Group Meeting [Tuesday September 13th, 2021](wiki/Meeting-2022-09-13-(Technical-Group)) - 13:30- 15:00 online
-* TEKSI Service provider group, August 23, 2022 12:00 - 17:00 - in planning
+* TEKSI Service provider group, [Tuesday August 23, 2022](wiki/Meeting-2022-09-13-(Providers-Group)) - 13:30 - 16:30, Colombier
 * Technical Group Meeting [Tuesday July 12th, 2022](wiki/Meeting-2022-07-12-(Technical-Group)) - 13:30- 15:00 online
 * TEKSI Board meeting, Tuesday July 5th, 13:30 - 17:00, Vevey
 
