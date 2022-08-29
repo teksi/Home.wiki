@@ -8,8 +8,19 @@ Place: Colombier
 Coordination:
 Valentine Arrieta (Service Providers Group Secretary)
 
-Invited
-Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (geopoint lütolf AG) (PZ),  Stefan Burckhardt,
-Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR), Olivier Dalong (OD)
+Present
+Valentine Arrieta (VA), Stefan Burckhardt, Moritz Brenecke (MB), Cyril Meder-Graf (CM), Arnaud Poncet (AP)
 
-Topics (please add your topics):
+Topics:
+
+1) Brief presentation of the technical group by AP
+
+2) Definition of the role of the service provider group + presentation of the abilities (you can find the proposition for the services here below in german and french)
+
+3) Definition of abilities by provider
+
+4) Services quality ensurence (how to.. : guidelines, formation?)
+
+5) Ticketing system to organize client request
+
+6) Other ideas (feel free to propose other topics)
