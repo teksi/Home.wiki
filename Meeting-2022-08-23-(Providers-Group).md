@@ -38,9 +38,3 @@ Content:
 	4. Bring recurring problems encountered by users to the technical group
 	5. Define the courses that need to be offered to the clients and providers
 - Discuss the needs of a ticketing system to organize client request (to be continued during next meeting)
-
-To Do list:
-- Validate the list of services (before next meeting) / VA
-- Define a guideline for each service (before next meeting) / all
-- Discuss provider expectations for the group (during next meeting)
-- Discuss about ticketing system (during next meeting)
