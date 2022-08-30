@@ -2,7 +2,7 @@
 
 Focus: Service Providers Group Meeting 
 
-Time: 13:30 - 16:20
+Time: 13:30 - 15:00
 Place: Online
 
 Coordination:
