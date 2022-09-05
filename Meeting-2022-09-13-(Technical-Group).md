@@ -18,6 +18,7 @@ Topics (please add your topics):
 * Discussion add addtional scripts after INTERLIS Import (see https://github.com/QGEP/qgepqwat2ili/issues/75)
 * Discussion Organisation Metattributs currently not imported (see https://github.com/QGEP/qgepqwat2ili/issues/74)
 * Discuss Release management for the open enhancements of qgepqwat2ili, coordination with needed model updates etc: see https://github.com/QGEP/qgepqwat2ili
+* New feature request: new features for vw_qgep_maintenance (UK)
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
 Next meeting: [October 11th, 2022](https://github.com/teksi/Home/wiki/Meeting-2022-10-11-(Technical-Group))
