@@ -2,22 +2,28 @@
 
 Focus: Technical Group Meeting 
 
-Time: 13:30 - 15:00
+Time: 13:30 - 15:45
 Place: Online
 
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary)
 
-Invited
-Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (geopoint lütolf AG) (PZ),  Stefan Burckhardt,
-Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR), Olivier Dalang (OD)
+Present:
+Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG) (PZ), Stefan Burckhardt, Jean-Pierre Dupuy (Morges) (JD), Olivier Dalang (OD)
+
+Excused:
+Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Denis Rouzaud (DR), Noemi Romano (Lausanne) (NR), Kevin André (SIGE) (KA), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), 
 
 Topics (please add your topics):
 * Update on INTERLIS Text Label export (OD)
-Olivier presented the current status of the feature. It adds new options to the export dialog where you can choose which scale of the labels should be exported (one or several). It only works with QGIS 3.27, else the label export options are greyed out. It is ready for testing. OD gives UK, SB and PZ access to a testing version they can install from zip.
+Olivier presented the current status of the feature. It adds new options to the export dialog where you can choose which scale of the labels should be exported (one or several). It only works with QGIS 3.27, else the label export options are greyed out. It is ready for testing. 
+
+TO DO: OD gives UK, SB and PZ access to a testing version they can install from zip.
 
 * Update on INTERLIS Import / Export Improvements (additional models SIA405 Abwasser / VSA-DSS) (SB)
-SB presents the current status of new feature. In export the 3 different models can be selected (only one at a time). Export then works the same way as before. Import automatically recognizes the model from the MODEL Header of the chosen xtf file and then creates the respective import schema based on that. Florian and UK have done first testing. SB needs to discuss with OD on the implementation question about subclasses of organisation in VSA-DSS version.
+SB presents the current status of new feature. In export the 3 different models can be selected (only one at a time). Export then works the same way as before. Import automatically recognizes the model from the MODEL Header of the chosen xtf file and then creates the respective import schema based on that. Florian and UK have done first testing. 
+
+TO DO: SB needs to discuss with OD on the implementation question about subclasses of organisation in VSA-DSS version.
 
 * Discussion add addtional scripts after INTERLIS Import (see https://github.com/QGEP/qgepqwat2ili/issues/75): Main node is necessary for vw_qgep_wastewaterstructure to display the data, so fk_main_node has to be set in imported data. Further discussion needed whether the datamodel has to be adujusted so fk_main_node is not allowed to be NULL (not NULL constraint). 
 
