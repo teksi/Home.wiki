@@ -18,12 +18,12 @@ Topics (please add your topics):
 * Update on INTERLIS Text Label export (OD)
 Olivier presented the current status of the feature. It adds new options to the export dialog where you can choose which scale of the labels should be exported (one or several). It only works with QGIS 3.27, else the label export options are greyed out. It is ready for testing. 
 
-TO DO: OD gives UK, SB and PZ access to a testing version they can install from zip.
+TO DO: OD gives UK, SB and PZ access to a testing version they can install from zip till 15.9.2022
 
 * Update on INTERLIS Import / Export Improvements (additional models SIA405 Abwasser / VSA-DSS) (SB)
 SB presents the current status of new feature. In export the 3 different models can be selected (only one at a time). Export then works the same way as before. Import automatically recognizes the model from the MODEL Header of the chosen xtf file and then creates the respective import schema based on that. Florian and UK have done first testing. 
 
-TO DO: SB needs to discuss with OD on the implementation question about subclasses of organisation in VSA-DSS version.
+TO DO: SB needs to discuss with OD on the implementation question about subclasses of organisation in VSA-DSS version (before 15.9.2022)
 
 * Discussion add addtional scripts after INTERLIS Import (see https://github.com/QGEP/qgepqwat2ili/issues/75): Main node is necessary for vw_qgep_wastewaterstructure to display the data, so fk_main_node has to be set in imported data. Further discussion needed whether the datamodel has to be adujusted so fk_main_node is not allowed to be NULL (not NULL constraint). 
 
@@ -49,3 +49,5 @@ SB and UK take the description provided by UK and develop it further with user n
 AP checks with JD on details and schedules for next meeting
 
 Next meeting: [October 11th, 2022](https://github.com/teksi/Home/wiki/Meeting-2022-10-11-(Technical-Group))
+
+Please hand in your topcis a week before.
