@@ -34,6 +34,9 @@ TO DO: SB needs to discuss with OD on the implementation question about subclass
 
 * **Discussion Organisation Metattributs currently not imported** (see https://github.com/QGEP/qgepqwat2ili/issues/74): Currently not prioritized as the whole import of Organisation will change with Release 2020 and use the described workaround
 
+* New issue (enhancement) **[logs with xtf file instead of temp folder #77](https://github.com/QGEP/qgepqwat2ili/issues/77)
+To do everyone: Please check suggestion and add your comments / votes pro/con
+
 * **Discuss Release management** for the open enhancements of qgepqwat2ili, coordination with needed model updates etc: see https://github.com/QGEP/qgepqwat2ili
 OD suggests to go vor a 1 version approach for TEKSI (first step wastewater). One TEKSI wastewater release defines the datamodel, the plugin version, the model baker version, the java version and the QGIS version.
 Testing new features in advance, then include in main branch. 
