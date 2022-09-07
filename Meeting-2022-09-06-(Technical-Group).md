@@ -28,7 +28,7 @@ SB presents the current status of new feature. In export the 3 different models 
 
 ![](https://user-images.githubusercontent.com/1265865/176193826-966c9bf2-6c99-4cf5-b96e-2429bebc6348.png)
 
-TO DO: SB needs to discuss with OD on the implementation question about subclasses of organisation in VSA-DSS version (before 15.9.2022)
+ - [ ] TO DO: SB needs to discuss with OD on the implementation question about subclasses of organisation in VSA-DSS version (before 15.9.2022)
 
 * **Discussion add additional scripts after INTERLIS Import** (see https://github.com/QGEP/qgepqwat2ili/issues/75): Main node is necessary for vw_qgep_wastewaterstructure to display the data, so fk_main_node has to be set in imported data. Further discussion needed whether the datamodel has to be adujusted so fk_main_node is not allowed to be NULL (not NULL constraint). 
 
