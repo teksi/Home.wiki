@@ -21,7 +21,7 @@ Olivier presented the current status of the feature (see https://github.com/QGEP
 ![](https://user-images.githubusercontent.com/1894106/186131850-1b28eb75-9c7d-495e-ba38-dd94af8d5133.png)
 ![](https://user-images.githubusercontent.com/1894106/186131913-ac4997e3-035d-462f-83e1-a1e9e8ce4379.png)
 
-TO DO: OD gives UK, SB and PZ access to a testing version they can install from zip till 15.9.2022
+ - [ ] TO DO: OD gives UK, SB and PZ access to a testing version they can install from zip till 15.9.2022
 
 * **Update on INTERLIS Import / Export Improvements** (additional models SIA405 Abwasser / VSA-DSS) (SB)
 SB presents the current status of new feature. In export the 3 different models can be selected (only one at a time). Export then works the same way as before. Import automatically recognizes the model from the MODEL Header of the chosen xtf file and then creates the respective import schema based on that. Florian and UK have done first testing. 
