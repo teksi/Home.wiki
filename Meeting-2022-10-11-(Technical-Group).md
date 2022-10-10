@@ -13,8 +13,19 @@ Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group
 Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR), Olivier Dalang (OD)
 
 Topics (please add your topics):
-* ..
-* ..
+* Update on INTERLIS Text Label export - SB did some testing and added some comments for OD to look at and fix: https://github.com/QGEP/QGEP/issues/552#issuecomment-1272220658
+* [**Logs in xtf folder #77**](https://github.com/QGEP/qgepqwat2ili/issues/77): Please review comments and decide until when this should be implemented.
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
+
+Check on status and prepared release with some / all of these bugfixes asap (end of October?)
+ - [QGEP 1.5.5 and 1.5.6 datamodel releases #747](https://github.com/QGEP/QGEP/issues/747) 
+ - ['nan' values on reaches makes the layers export fail #737](https://github.com/QGEP/QGEP/issues/737) 
+ - [Multiedit works not with QGEP #739](https://github.com/QGEP/QGEP/issues/739) 
+
+New:
+- [ vw_qgep_reach is not dropped when updating #751 ] (https://github.com/QGEP/QGEP/issues/751)
+- [ vw_qgep_reach not drawing the start and end line segments of a polygon. Problem caused by NAN #752 ] (https://github.com/QGEP/QGEP/issues/752) - discuss roadmap in QGIS - issue tracker?
+
+- other?
 
 Next meeting: [November 8th, 2022](https://github.com/teksi/Home/wiki/Meeting-2022-11-08-(Technical-Group))
