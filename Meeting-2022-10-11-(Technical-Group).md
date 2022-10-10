@@ -26,6 +26,7 @@ New:
 - [ vw_qgep_reach is not dropped when updating #751 ] (https://github.com/QGEP/QGEP/issues/751)
 - [ vw_qgep_reach not drawing the start and end line segments of a polygon. Problem caused by NAN #752 ] (https://github.com/QGEP/QGEP/issues/752) - discuss roadmap in QGIS - issue tracker?
 
+- Open pull requests in https://github.com/QGEP/datamodel/pulls
 - other?
 
 Next meeting: [November 8th, 2022](https://github.com/teksi/Home/wiki/Meeting-2022-11-08-(Technical-Group))
