@@ -18,5 +18,6 @@ Coordination: Kevin André (User Group Secretary)
 - Current features requests
 - Round table: user needs (features requests, or organisational)
 - Planification for features requests descriptions
+- Varia
 - Next meeting date
 
