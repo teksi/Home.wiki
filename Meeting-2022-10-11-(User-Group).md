@@ -10,8 +10,8 @@ Coordination: Kevin André (User Group Secretary)
 
 - Presentation and approval of the agenda
 - Round table: introduction of participants
-- Process, tools and information for the user group: 
-        * Teksi Github page
+- Process, tools and information for the user group
+* Teksi Github page
 	* Feature request process
 	* Feature request template for QGEP
 	* Feature request template for QWAT
