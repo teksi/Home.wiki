@@ -8,7 +8,7 @@ Place: Online
 
 Coordination: Kevin André (User Group Secretary)
 
-- Présentation and approval of the agenda
+- Presentation and approval of the agenda
 - Round table: introduction of participants
 - Process, tools and information for the user group
 - Teksi Github page
