@@ -23,7 +23,7 @@ Topics (please add your topics):
 
 Check on status and prepared release with some / all of these bugfixes asap (end of October?)
  - [QGEP 1.5.5 and 1.5.6 datamodel releases #747](https://github.com/QGEP/QGEP/issues/747) (closed)
- - ['nan' values on reaches makes the layers export fail #737](https://github.com/QGEP/QGEP/issues/737) 
+ - ['nan' values on reaches makes the layers export fail #737](https://github.com/QGEP/QGEP/issues/737) -> QGIS issue opened [QGIS #50507] (https://github.com/qgis/QGIS/pull/50507) (Discussion and Work in progress)
  - [Multiedit works not with QGEP #739](https://github.com/QGEP/QGEP/issues/739) 
 
 New:
