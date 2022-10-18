@@ -22,7 +22,7 @@ Topics (please add your topics):
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
 Check on status and prepared release with some / all of these bugfixes asap (end of October?)
- - [QGEP 1.5.5 and 1.5.6 datamodel releases #747](https://github.com/QGEP/QGEP/issues/747) 
+ - [QGEP 1.5.5 and 1.5.6 datamodel releases #747](https://github.com/QGEP/QGEP/issues/747) (closed)
  - ['nan' values on reaches makes the layers export fail #737](https://github.com/QGEP/QGEP/issues/737) 
  - [Multiedit works not with QGEP #739](https://github.com/QGEP/QGEP/issues/739) 
 
