@@ -24,7 +24,7 @@ Topics (please add your topics):
 Check on status and prepared release with some / all of these bugfixes asap (end of October?)
  - [QGEP 1.5.5 and 1.5.6 datamodel releases #747](https://github.com/QGEP/QGEP/issues/747) (closed)
  - ['nan' values on reaches makes the layers export fail #737](https://github.com/QGEP/QGEP/issues/737) -> QGIS issue opened [QGIS #50507] (https://github.com/qgis/QGIS/pull/50507) (Discussion and Work in progress)
- - [Multiedit works not with QGEP #739](https://github.com/QGEP/QGEP/issues/739) 
+ - [Multiedit works not with QGEP #739](https://github.com/QGEP/QGEP/issues/739) -> [QGIS issue opened pull #50507](https://github.com/qgis/QGIS/pull/50507) (To be tested after 2022-11-18 QGIS 3.28.1)
 
 New:
 - [vw_qgep_reach is not dropped when updating #751](https://github.com/QGEP/QGEP/issues/751) (solved)
