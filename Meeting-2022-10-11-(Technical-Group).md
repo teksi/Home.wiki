@@ -8,9 +8,11 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary)
 
-Invited
-Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (geopoint lütolf AG) (PZ),  Stefan Burckhardt,
+Present:
+Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (geopoint lütolf AG) (PZ),  
 Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Olivier Dalang (OD)
+
+Excused: Stefan Burckhardt (SB)
 
 Topics (please add your topics):
 * Update on SWMM enhancements -TP
@@ -25,8 +27,8 @@ Check on status and prepared release with some / all of these bugfixes asap (end
  - [Multiedit works not with QGEP #739](https://github.com/QGEP/QGEP/issues/739) 
 
 New:
-- [ vw_qgep_reach is not dropped when updating #751 ] (https://github.com/QGEP/QGEP/issues/751)
-- [ vw_qgep_reach not drawing the start and end line segments of a polygon. Problem caused by NAN #752 ] (https://github.com/QGEP/QGEP/issues/752) - discuss roadmap in QGIS - issue tracker?
+- [vw_qgep_reach is not dropped when updating #751](https://github.com/QGEP/QGEP/issues/751) (solved)
+- [vw_qgep_reach not drawing the start and end line segments of a polygon. Problem caused by NAN #752](https://github.com/QGEP/QGEP/issues/752) - discuss roadmap in QGIS - issue tracker?
 
 - Open pull requests in https://github.com/QGEP/datamodel/pulls
 
