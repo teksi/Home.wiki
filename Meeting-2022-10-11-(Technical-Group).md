@@ -28,7 +28,7 @@ Check on status and prepared release with some / all of these bugfixes asap (end
 
 New:
 - [vw_qgep_reach is not dropped when updating #751](https://github.com/QGEP/QGEP/issues/751) (solved)
-- [vw_qgep_reach not drawing the start and end line segments of a polygon. Problem caused by NAN #752](https://github.com/QGEP/QGEP/issues/752) - discuss roadmap in QGIS - new issue opened [https://github.com/qgis/QGIS/issues/50510](https://github.com/qgis/QGIS/issues/50510)
+- [vw_qgep_reach not drawing the start and end line segments of a polygon. Problem caused by NAN #752](https://github.com/QGEP/QGEP/issues/752) - discuss roadmap in QGIS - new issue opened [QGIS #50510](https://github.com/qgis/QGIS/issues/50510) (confirmed and worked on)
 
 - Open pull requests in https://github.com/QGEP/datamodel/pulls
 
