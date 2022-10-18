@@ -14,7 +14,7 @@ Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) 
 
 Excused: Stefan Burckhardt (SB)
 
-Topics (please add your topics):
+Topics :
 * Update on SWMM enhancements -TP
 * Update on INTERLIS Text Label export - SB did some testing and added some comments for OD to look at and fix: https://github.com/QGEP/QGEP/issues/552#issuecomment-1272220658
 * [**Logs in xtf folder #77**](https://github.com/QGEP/qgepqwat2ili/issues/77): Please review comments and decide until when this should be implemented.
