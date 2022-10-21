@@ -2,7 +2,7 @@
 
 Focus: User Group Meeting
 
-Time: 9:00 - 12:00 
+Time: 9:00 - 11:30 
 
 Place: Online
 
