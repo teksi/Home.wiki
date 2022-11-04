@@ -14,7 +14,7 @@ Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) 
 
 Topics (please add your topics):
 * ..
-* ..
+* new release of qgep project-file
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
 Next meeting: [December , 2022](https://github.com/teksi/Home/wiki/Meeting-2022-12-13-(Technical-Group))
