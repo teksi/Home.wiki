@@ -16,6 +16,7 @@ Topics (please add your topics):
 * new release of qgep project-file (UK)
 * INTERLIS Export with Text classes - review has been done, update implementation as new release (OD)
 * INTERLSI Import / Export additional models (SIA405 Abwasser / VSA-DSS) - update on discussion and implementation (SB)
+" Calculation slope per mille: https://github.com/QGEP/QGEP/discussions/766
 * ...
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
