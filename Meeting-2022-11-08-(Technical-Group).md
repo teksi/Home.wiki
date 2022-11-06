@@ -13,8 +13,10 @@ Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group
 Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR), Olivier Dalong (OD)
 
 Topics (please add your topics):
-* ..
-* new release of qgep project-file
+* new release of qgep project-file (UK)
+* INTERLIS Export with Text classes - review has been done, update implementation as new release (OD)
+* INTERLSI Import / Export additional models (SIA405 Abwasser / VSA-DSS) - update on discussion and implementation (SB)
+* ...
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
 Next meeting: [December , 2022](https://github.com/teksi/Home/wiki/Meeting-2022-12-13-(Technical-Group))
