@@ -14,7 +14,8 @@ Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) 
 
 Topics (please add your topics):
 * new release of qgep project-file (UK)
-* INTERLIS Export with Text classes - review has been done, update implementation as new release (OD)
+* INTERLIS Export with Text classes - [testing of pull request has been done by SB, UK and PZ](https://github.com/QGEP/qgepqwat2ili/pull/73), implementation as new release ok, define time plan (OD)
+* [logs with xtf file instead of temp folder #77](https://github.com/QGEP/qgepqwat2ili/issues/77) (OD)
 * INTERLSI Import / Export additional models (SIA405 Abwasser / VSA-DSS) - update on discussion and implementation (SB)
 * Calculation slope per mille: https://github.com/QGEP/QGEP/discussions/766
 * ...
