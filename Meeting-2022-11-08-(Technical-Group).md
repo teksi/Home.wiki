@@ -17,6 +17,8 @@ Topics (please add your topics):
 * INTERLIS Export with Text classes - [testing of pull request has been done by SB, UK and PZ](https://github.com/QGEP/qgepqwat2ili/pull/73), implementation as new release ok, define time plan (OD)
 * [logs with xtf file instead of temp folder #77](https://github.com/QGEP/qgepqwat2ili/issues/77) (OD)
 * INTERLIS Import / Export additional models (SIA405 Abwasser / VSA-DSS) - update on discussion and implementation (SB)
+  - [Testing to export SIA405_ABWASSER_LV95 directly from ili2pg_abwasser (KEK schema) is possible](https://github.com/QGEP/qgepqwat2ili/issues/66#issuecomment-1305425590)
+  - [Testing to import SIA405_ABWASSER_LV95 directly to ili2pg_abwasser (KEK schema) is possible with existing version of tool](https://github.com/QGEP/qgepqwat2ili/issues/66#issuecomment-1305438708)
 * Calculation slope per mille: https://github.com/QGEP/QGEP/discussions/766
 * ...
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
