@@ -19,6 +19,12 @@ Topics (please add your topics):
 * INTERLIS Import / Export additional models (SIA405 Abwasser / VSA-DSS) - update on discussion and implementation (SB)
   - [Testing to export SIA405_ABWASSER_LV95 directly from ili2pg_abwasser (KEK schema) is possible](https://github.com/QGEP/qgepqwat2ili/issues/66#issuecomment-1305425590)
   - [Testing to import SIA405_ABWASSER_LV95 directly to ili2pg_abwasser (KEK schema) is possible with existing version of tool](https://github.com/QGEP/qgepqwat2ili/issues/66#issuecomment-1305438708)
+  - to discuss and decide: 
+     + Option a) VSA-KEK export becomes VSA-KEK / SIA405 Abwasser Export and both xtf Files are always created. Pro: When you export VSA-KEK a seperat export of the network only is helpful and you can choose what you want to give to your TV company. Con: If I have a lot of KEK data the export is slower.
+     + Option B: Seperate VSA-KEK and SIA405 Abwasser export. Using of the same script, but selection of the xtf at the end. Pro: Very easy additional configuration, no duplicity of code / configuration between VSA-KEK and SIA405 Abwasser. Con: see option A
+     + Option C: totally separat configuration of VSA-KEK and SIA405 Abwasser, Pro: Export of SIA405 Abwasser stay quicker even if there is a lot of VSA-KEK data in the database. Con: Duplicity of code / configuration, higher maintenance costs and risk of contradicitions.
+  - For VSA-DSS a seperate configuration is needed as VSA-DSS is not an extension to SIA405 Abwasser. Improvement of code can be done in checking to use same base functionalities - to do SB with OD.
+
 * Calculation slope per mille: https://github.com/QGEP/QGEP/discussions/766
 * ...
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
