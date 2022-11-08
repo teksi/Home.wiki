@@ -41,9 +41,9 @@ TODO : Here comes a table with the different modules available, essential links 
 * Technical Group Meeting [Tuesday October 11th, 2022](wiki/Meeting-2022-10-11-(Technical-Group)) - 13:30- 15:00 online
 * User Group Meeting [Tuesday October 11th, 2022](Meeting-2022-10-11-(User-Group)) - 09:00- 12:00 online
 * Technical Group Meeting [Tuesday September 6th, 2022](https://github.com/teksi/Home/wiki/Meeting-2022-09-06-(Technical-Group))) - 13:30- 15:45 online
-* TEKSI Service provider group, [Tuesday August 23, 2022](wiki/Meeting-2022-08-23-(Providers-Group)) - 13:30 - 16:30, Colombier
+* Service provider group, [Tuesday August 23, 2022](wiki/Meeting-2022-08-23-(Providers-Group)) - 13:30 - 16:30, Colombier
 * Technical Group Meeting [Tuesday July 12th, 2022](wiki/Meeting-2022-07-12-(Technical-Group)) - 13:30- 15:00 online
-* TEKSI Board meeting, Tuesday July 5th, 13:30 - 17:00, Vevey
+* Board meeting, Tuesday July 5th, 13:30 - 17:00, Vevey
 * Technical Group Meeting [Tuesday June 14th, 2022](wiki/Meeting-2022-06-14-(Technical-Group)) - 13:30- 15:00 online
 * Technical Group Meeting [Tuesday May 10th, 2022](wiki/Meeting-2022-05-10-(Technical-Group)) - 13:30- 15:00 online
 * TEKSI association founding meeting [Wednesday May 25th, 2022](wiki/Meeting-2022-05-25)) - 10:15 - 12:00 Pully
