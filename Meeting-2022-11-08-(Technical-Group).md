@@ -26,7 +26,7 @@ Topics (please add your topics):
   - For VSA-DSS a seperate configuration is needed as VSA-DSS is not an extension to SIA405 Abwasser. Improvement of code can be done in checking to use same base functionalities - to do SB with OD.
 
 * Calculation slope per mille: https://github.com/QGEP/QGEP/discussions/766
-* ...
+* Prepare QGEP 2023 -> QGIS 3.28 / postgres 10+ (since 1.5.5)
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
 Next meeting: [December , 2022](https://github.com/teksi/Home/wiki/Meeting-2022-12-13-(Technical-Group))
