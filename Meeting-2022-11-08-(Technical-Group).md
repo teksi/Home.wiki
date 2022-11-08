@@ -18,7 +18,7 @@ Valentine Arrieta (VA), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(S
 Topics (please add your topics):
 * new release of qgep project-file: UK presents his improvement in the QGEP project file he has done in the last months. They should be documented in a new issue "Project file 2023":
   - to decide: eliminate vw_pump, vw_prank_weir, vw_leapingweir??
-  - Entry of numbers with range min / max [Issue 750](https://github.com/QGEP/QGEP/issues/750): changing range to restriction? OD looks into this and opens a QGIS Upstream issue if not already existing.
+  - Entry of numbers with range min / max [(Issue 750)](https://github.com/QGEP/QGEP/issues/750): changing range to restriction? OD looks into this and opens a QGIS Upstream issue if not already existing.
   - sequence of layers is often not useful: if i'm interested in nodes or covers, i have to turn off vw_qgep_wastewater_structure...  Change groups? Change sequence? AP points out, that the order of layers can be changed when eg. editing - new functionality in QGIS. UK and AP make suggestion for sequence of layers for editing.
   - SQL Errors - UK please open separate issues for these
 * INTERLIS Export with Text classes - [testing of pull request has been done by SB, UK and PZ](https://github.com/QGEP/qgepqwat2ili/pull/73), implementation as new release ok, define time plan (OD)
