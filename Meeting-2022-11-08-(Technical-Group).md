@@ -50,7 +50,12 @@ Decision: Go for Option a) for the moment. Open a new issue about optimizing the
 
 4. **Calculation slope per mille**: https://github.com/QGEP/QGEP/discussions/766 - postphoned to December meeting
 5. **Prepare QGEP 2023 -> QGIS 3.28 / postgres 10+ (since 1.5.5) **- postphoned to December meeting
-6. [Identify **critical bug fixes**](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
+6. [Identify **critical bug fixes**](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical):
+  The three critical bugs have been worked and identified as QGIS Upstream issues on and are beeing fixed with QGIS 3.28. or 3.28.1
+  - [vw_qgep_reach not drawing the start and end line segments of a polygon. Problem caused by NAN #752](https://github.com/QGEP/QGEP/issues/752) - OK
+  - [ Multiedit works not with QGEP #739 ](https://github.com/QGEP/QGEP/issues/739) - Testing needed with QGIS 3.28.1 after 2022-11-18
+  - [ 'nan' values on reaches makes the layers export fail #737 ](https://github.com/QGEP/QGEP/issues/737) - Waiting for review https://github.com/qgis/QGIS/pull/50507
+  - Identify critical bugs for the December meeting if there are any.
 
 
-Next meeting: [December , 2022](https://github.com/teksi/Home/wiki/Meeting-2022-12-13-(Technical-Group))
+Next meeting: [December 13th , 2022](https://github.com/teksi/Home/wiki/Meeting-2022-12-13-(Technical-Group))
