@@ -24,7 +24,7 @@ Topics (please add your topics):
   - SQL Errors - UK please open separate issues for these
   - AP has also some ideas for improving the project file - AD will add his points in the issue
   - TP has some views he would like to add also that display possible mistakes in the data - TP will add descriptoin in the issue 
-  - Rémi Bovard has the need of adding two more subclass views and corresponding layers for visualisation: vw_wwtp_structure (ARABauwerk) and vw_infiltration (Versickerungsanlage) (added after the meeting - direct contact SB and RB 9.11.2022)
+  - Rémi Bovard has the need of adding [two more subclass views](https://github.com/QGEP/QGEP/issues/768) and corresponding layers for visualisation: vw_wwtp_structure (ARABauwerk) and vw_infiltration (Versickerungsanlage) (added after the meeting - direct contact SB and RB 9.11.2022)
 
 OD suggests to use the plugin "Trackable QGIS Project" to have a better structured project file:
 ![plugin_trackable_qgis_project](https://user-images.githubusercontent.com/1265865/200688278-03197539-e45e-47fa-8408-1ea17963dd8c.png)
