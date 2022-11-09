@@ -20,7 +20,7 @@ Topics (please add your topics):
   - to decide: eliminate vw_pump, vw_prank_weir, vw_leapingweir??
   - Entry of numbers with range min / max [(Issue 750)](https://github.com/QGEP/QGEP/issues/750): changing range to restriction? OD looks into this and opens a QGIS Upstream issue if not already existing.
   - There is a second issue  [Problems when editing co_level in vw_qgep_wastewater_structure #749](https://github.com/QGEP/QGEP/issues/749) that is caused if a field is used twice in a form, that UK mentioned just after the meeting. OD - Can you look at this also?
-  - sequence of layers is often not useful: if i'm interested in nodes or covers, i have to turn off vw_qgep_wastewater_structure...  Change groups? Change sequence? AP points out, that the order of layers can be changed when eg. editing - new functionality in QGIS. UK and AP make suggestion for sequence of layers for editing.
+  - sequence of layers is often not useful: if i'm interested in nodes or covers, i have to turn off vw_qgep_wastewater_structure...  Change groups? Change sequence? AP points out, [that the order of layers can be changed when eg. editing](https://docs.qgis.org/3.28/en/docs/user_manual/introduction/general_tools.html#layer-order-panel) - new functionality in QGIS. UK and AP make suggestion for sequence of layers for editing.
   - SQL Errors - UK please open separate issues for these
   - AP has also some ideas for improving the project file - AD will add his points in the issue
   - TP has some views he would like to add also that display possible mistakes in the data - TP will add descriptoin in the issue 
