@@ -23,7 +23,7 @@ Topics (please add your topics):
   - sequence of layers is often not useful: if i'm interested in nodes or covers, i have to turn off vw_qgep_wastewater_structure...  Change groups? Change sequence? AP points out, that the order of layers can be changed when eg. editing - new functionality in QGIS. UK and AP make suggestion for sequence of layers for editing.
   - SQL Errors - UK please open separate issues for these
   - AP has also some ideas for improving the project file - AD will add his points in the issue
-  - TP has some views he would like to add also - TP will add descriptoin in the issue 
+  - TP has some views he would like to add also that display possible mistakes in the data - TP will add descriptoin in the issue 
   - Rémi Bovard has the need of adding two more subclass views and corresponding layers for visualisation: vw_wwtp_structure (ARABauwerk) and vw_infiltration (Versickerungsanlage) (added after the meeting - direct contact SB and RB 9.11.2022)
 
 OD suggests to use the plugin "Trackable QGIS Project" to have a better structured project file:
@@ -33,7 +33,7 @@ UK will the first add his new version as a pull request and then the others AP (
 
 
 2. **INTERLIS Export with Text classes** 
-* [testing of pull request has been done by SB, UK and PZ](https://github.com/QGEP/qgepqwat2ili/pull/73), implementation as new release ok.
+* [testing of pull request has been done by SB, UK and PZ](https://github.com/QGEP/qgepqwat2ili/pull/73), Open issue: [Default selection of scales is none. Last selection will be saved for multiple exports.](https://github.com/QGEP/qgepqwat2ili/pull/73#issuecomment-1307241135) Then Implementation as new release ok. 
 * [logs with xtf file instead of temp folder #77](https://github.com/QGEP/qgepqwat2ili/issues/77): OD created fix for this https://github.com/QGEP/qgepqwat2ili/pull/79, implementation with new release ok.
 
 Decisions: 
@@ -53,7 +53,7 @@ Decision: Go for Option a) for the moment. Open a new issue about optimizing the
 - For VSA-DSS a seperate configuration is needed as VSA-DSS is not an extension to SIA405 Abwasser. Improvement of code can be done in checking to use same base functionalities - to do SB with OD.
 
 4. **Calculation slope per mille**: https://github.com/QGEP/QGEP/discussions/766 - postphoned to December meeting
-5. **Prepare QGEP 2023 -> QGIS 3.28 / postgres 10+ (since 1.5.5) **- postphoned to December meeting
+5. **Prepare QGEP 2023 -> QGIS 3.28.1 will be the new LTR for next year / postgres 10+ (since 1.5.5) **- postphoned to December meeting
 6. [Identify **critical bug fixes**](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical):
   The three critical bugs have been worked and identified as QGIS Upstream issues on and are beeing fixed with QGIS 3.28. or 3.28.1
   - [vw_qgep_reach not drawing the start and end line segments of a polygon. Problem caused by NAN #752](https://github.com/QGEP/QGEP/issues/752) - OK
@@ -61,5 +61,6 @@ Decision: Go for Option a) for the moment. Open a new issue about optimizing the
   - [ 'nan' values on reaches makes the layers export fail #737 ](https://github.com/QGEP/QGEP/issues/737) - Waiting for review https://github.com/qgis/QGIS/pull/50507
   - Identify critical bugs for the December meeting if there are any.
 
+7. PZ mentioned about a tool he built to calculate bottom levels if you have cover level and depths in a manhole. This is a very common use case in daily work. Currently he uses key functions to do so. PZ formulates a new feature idea for this and describes it in the https://github.com/QGEP/QGEP/discussions/categories/ideas section so everyone can see how it works (maybe short video). This will be the basis for a new feature request proposal.
 
 Next meeting: [December 13th , 2022](https://github.com/teksi/Home/wiki/Meeting-2022-12-13-(Technical-Group))
