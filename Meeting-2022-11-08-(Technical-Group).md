@@ -61,6 +61,6 @@ Decision: Go for Option a) for the moment. Open a new issue about optimizing the
   - [ 'nan' values on reaches makes the layers export fail #737 ](https://github.com/QGEP/QGEP/issues/737) - Waiting for review https://github.com/qgis/QGIS/pull/50507
   - Identify critical bugs for the December meeting if there are any.
 
-7. PZ mentioned about a tool he built to calculate bottom levels if you have cover level and depths in a manhole. This is a very common use case in daily work. Currently he uses key functions to do so. PZ formulates a new feature idea for this and describes it in the https://github.com/QGEP/QGEP/discussions/categories/ideas section so everyone can see how it works (maybe short video). This will be the basis for a new feature request proposal.
+7. PZ mentioned about a tool he uses (Autohotkey) he built to calculate bottom levels if you have cover level and depths in a manhole. This is a very common use case in daily work. Currently he uses key functions to do so. PZ formulates a new feature idea for this and [describes it in the discussion section so everyone can see how it works (short video)](https://github.com/QGEP/QGEP/discussions/769). This will be the basis for a new feature request proposal.
 
 Next meeting: [December 13th , 2022](https://github.com/teksi/Home/wiki/Meeting-2022-12-13-(Technical-Group))
