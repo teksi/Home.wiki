@@ -2,7 +2,7 @@
 
 Focus: Technical Group Meeting 
 
-Time: 13:30 - 15:00
+Time: 13:30 - 15:30
 Place: Online
 
 Coordination:
@@ -22,10 +22,14 @@ Topics (please add your topics):
   - There is a second issue  [Problems when editing co_level in vw_qgep_wastewater_structure #749](https://github.com/QGEP/QGEP/issues/749) that is caused if a field is used twice in a form, that UK mentioned just after the meeting. OD - Can you look at this also?
   - sequence of layers is often not useful: if i'm interested in nodes or covers, i have to turn off vw_qgep_wastewater_structure...  Change groups? Change sequence? AP points out, that the order of layers can be changed when eg. editing - new functionality in QGIS. UK and AP make suggestion for sequence of layers for editing.
   - SQL Errors - UK please open separate issues for these
+  - AP has also some ideas for improving the project file - AD will add his points in the issue
+  - TP has some views he would like to add also - TP will add descriptoin in the issue 
+  - Rémi Bovard has the need of adding two more subclass views and corresponding layers for visualisation: vw_wwtp_structure (ARABauwerk) and vw_infiltration (Versickerungsanlage) (added after the meeting - direct contact SB and RB 9.11.2022)
 
 OD suggests to use the plugin "Trackable QGIS Project" to have a better structured project file:
 ![plugin_trackable_qgis_project](https://user-images.githubusercontent.com/1265865/200688278-03197539-e45e-47fa-8408-1ea17963dd8c.png)
 
+UK will the first add his new version as a pull request and then the others AP (please also do the suggestions of RB) and TP can add their improvements
 
 
 2. **INTERLIS Export with Text classes** 
