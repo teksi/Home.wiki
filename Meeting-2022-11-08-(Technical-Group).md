@@ -29,7 +29,7 @@ Topics (please add your topics):
 OD suggests to use the plugin "Trackable QGIS Project" to have a better structured project file:
 ![plugin_trackable_qgis_project](https://user-images.githubusercontent.com/1265865/200688278-03197539-e45e-47fa-8408-1ea17963dd8c.png)
 
-UK will the first add his new version as a pull request and then the others AP (please also do the suggestions of RB) and TP can add their improvements
+UK will the first add his new version as a pull request and then the others AP (please also do the suggestions of RB) and TP can add their improvements. Please work on a 3.26 version. We will at the end decide if we want to save as a 3.28 version finally, but once saved in the wrong version makes it very complicated to go back.
 
 
 2. **INTERLIS Export with Text classes** 
