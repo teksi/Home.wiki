@@ -30,6 +30,7 @@ TODO : Here comes a table with the different modules available, essential links 
 ## Meetings
 
 ### Planned
+* TEKSI Atelier nationale, Tuesday June 13th, 2023, location not yet defined
 * TEKSI General Assembly 2023, Wednesday March 15th, 2023, Pully
 * Technical Group Meeting [Tuesday December 13th, 2022](wiki/Meeting-2022-12-13-(Technical-Group)) - 13:30- 15:00 online
 * TEKSI Service provider group Meeting [Tuesday November 15th, 2022](https://github.com/teksi/Home/wiki/Meeting-2022-11-15(Service-Provider-Group)) - 13:30- 15:00 online
