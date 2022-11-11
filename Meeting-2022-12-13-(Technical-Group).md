@@ -13,7 +13,10 @@ Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group
 Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR), Olivier Dalong (OD)
 
 Topics (please add your topics):
-* ..
+* Roadmap 2023 and beyond
+* Schedule 2023 (continue with 2nd Tuesday)
+* Project list github
+*
 * ..
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
