@@ -13,11 +13,21 @@ You can discover more about [TEKSI](https://www.teksi.ch)
 * [News / agenda](https://www.teksi.ch/actualites-agenda/)
 * [Get in touch](https://www.teksi.ch/contact/)
 
-## Links
+And about QGIS :
+* [QGIS CH Organisation](https://www.qgis.ch/)
+* [QGIS official website](https://www.qgis.org/en/site/)
 
-* [QGIS CH Organisation](https://www.qgis.ch/) 
-* [TEKSI Module for water network management (QWAT Project)](https://github.com/qwat/QWAT)
+## Modules
+* [TEKSI Module for drinking water network management (QWAT Project)](https://github.com/qwat/QWAT)
 * [TEKSI Module for wastewater network management (QGEP Project)](https://github.com/QGEP/QGEP)
+
+## Links
+* [WIKI](https://github.com/teksi/Home/wiki)
+* [Meetings](https://github.com/teksi/Home/wiki#meetings)
+* [Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
+* [Features development list](https://github.com/orgs/teksi/projects/2/views/7)
+* [Bug fixes list](https://github.com/orgs/teksi/projects/2/views/8)
+* [QGIS CH Organisation](https://www.qgis.ch/) 
 
 ## QGIS / Postgis Based solutions
 
