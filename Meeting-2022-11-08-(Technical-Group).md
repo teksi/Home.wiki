@@ -37,7 +37,7 @@ UK will the first add his new version as a pull request and then the others AP (
 * [logs with xtf file instead of temp folder #77](https://github.com/QGEP/qgepqwat2ili/issues/77): OD created fix for this https://github.com/QGEP/qgepqwat2ili/pull/79, implementation with new release ok.
 
 Decisions: 
-   - Create new release of QGEP (Plugin) (1.6) with these two pull request. OD pushes them to master and creates new release (till October 30th at the latest)
+   - Create [new release of QGEP (Plugin) (1.5.6)](https://github.com/QGEP/qgepplugin/releases/tag/1.5.6) with these two pull request. OD pushes them to master and creates new release (till October 30th at the latest)
    - Follow up of [Dependeny with Model Baker issues #71](https://github.com/QGEP/qgepqwat2ili/issues/71) **by OD in writing a proposal on how to disconnect ModelBaker from TEKSI wastewater**. PZ does not like the point to have to change ModelBaker version to the given version. Advanteges with using ModelBaker to look up the Java path are not worth to keep the dependency. No direct contacts to ModelBaker steering commitee or time to check if latest Model Baker version still comply. 
 
 3. **INTERLIS Import / Export additional models** (SIA405 Abwasser / VSA-DSS) - update on discussion and implementation (SB)
