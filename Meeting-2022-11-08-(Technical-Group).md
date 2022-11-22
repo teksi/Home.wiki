@@ -16,7 +16,7 @@ Excused:
 Valentine Arrieta (VA), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR)
 
 Topics (please add your topics):
-1. **new release of qgep project-file:** UK presents his improvement in the QGEP project file he has done in the last months. They should be documented in a new issue "Project file 2023" (to do add link):
+1. **new release of qgep project-file:** UK presents his improvement in the QGEP project file he has done in the last months. They should be documented in a new issue [ New project release #772 ](https://github.com/QGEP/QGEP/issues/772):
   - to decide: eliminate vw_pump, vw_prank_weir, vw_leapingweir??
   - Entry of numbers with range min / max [(Issue 750)](https://github.com/QGEP/QGEP/issues/750): changing range to restriction? OD looks into this and opens a QGIS Upstream issue if not already existing.
   - There is a second issue  [Problems when editing co_level in vw_qgep_wastewater_structure #749](https://github.com/QGEP/QGEP/issues/749) that is caused if a field is used twice in a form, that UK mentioned just after the meeting. OD - Can you look at this also?
