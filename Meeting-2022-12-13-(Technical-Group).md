@@ -13,10 +13,10 @@ Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group
 Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR), Olivier Dalong (OD)
 
 Topics (please add your topics):
-* Roadmap 2023 and beyond
-* Schedule 2023 (continue with 2nd Tuesday)
+* [Roadmap 2023 and beyond](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap): **Prepare QGEP 2023 -> QGIS 3.28.1 will be the new LTR for next year / postgres 10+ (since 1.5.5) **
+* Schedule Technical meetings 2023 (continue with 2nd Tuesday)
 * Project list github
-*
+* **Calculation slope per mille**: https://github.com/QGEP/QGEP/discussions/766 - postphoned to December meeting
 * ..
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
 
