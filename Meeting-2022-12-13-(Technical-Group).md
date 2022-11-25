@@ -17,7 +17,7 @@ Topics (please add your topics):
 * Schedule Technical meetings 2023 (continue with 2nd Tuesday)
 * Project list github
 * **Calculation slope per mille**: https://github.com/QGEP/QGEP/discussions/766 - postphoned to December meeting
-* ..
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
+  + [Wrong orientation = 0 in label export #775](https://github.com/QGEP/QGEP/issues/775)
 
 Next meeting: January 2023 - to be defined
