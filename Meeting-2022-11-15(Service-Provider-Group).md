@@ -9,7 +9,7 @@ Coordination:
 Valentine Arrieta (Service Providers Group Secretary)
 
 Invited
-Valentine Arrieta (VA), Stefan Burckhardt, Moritz Brenecke (MB), Cyril Meder-Graf (CM), Arnaud Poncet (AP), Gerard Sollberger (GS), Roland Christen (RC)
+Valentine Arrieta (VA), Stefan Burckhardt (SB), Moritz Brenecke (MB), Cyril Meder-Graf (CM), Arnaud Poncet (AP), Gerard Sollberger (GS), Roland Christen (RC)
 
 Topics (please add your topics):
 - Validate the list of services (before the meeting) / VA
