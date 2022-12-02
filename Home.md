@@ -20,6 +20,7 @@ And about QGIS :
 ## Modules
 * [TEKSI Module for drinking water network management (QWAT Project)](https://github.com/qwat/QWAT)
 * [TEKSI Module for wastewater network management (QGEP Project)](https://github.com/QGEP/QGEP)
+* [Module Architecture](https://github.com/teksi/Home/wiki/Module-architecture)
 
 ## Links
 * [WIKI](https://github.com/teksi/Home/wiki)
