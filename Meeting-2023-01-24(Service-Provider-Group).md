@@ -1,8 +1,8 @@
-# Agenda Tuesday November 15th, 2022
+# Agenda Tuesday January 24th, 2023
 
 Focus: Service Providers Group Meeting 
 
-Time: 13:30 - 15:00
+Time: 10:00 - 12:00
 Place: Online
 
 Coordination:
