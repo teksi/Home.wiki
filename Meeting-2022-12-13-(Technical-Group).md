@@ -18,12 +18,15 @@ Topics (please add your topics):
 * Schedule Technical meetings 2023 - will be continued every 2nd Tuesday, AP will send invitation for 2023
 * [Roadmap 2023 and beyond](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap): **Prepare QGEP 2023 -> QGIS 3.28.1 will be the new LTR for next year / postgres 10+ (since 1.5.5) **: SB shows excel with detailed roadmap. General principle is to follow the QGIS Release cycle with a major release and two minor releases. TEKSI will then follow this cycle 5-6 weeks later. With that we build up on a stable QGIS version. Each season of the year has it's special focus.
 * Minimal requirements are discussed. Define supported range e.g. Postgres 11- **14** -15 (bold version is recommended for new users. OD will make proposal of Minimal / maximal requirements for next meeting. SB will share excel.
-* [Feature and bug roadmap list github](https://github.com/orgs/teksi/projects/2/views/7): To get an overview and be able to manage releases all new feature requests and bug fixes are added to a new github table. Various tabs allow the overview, time planning, issues per release etc. AP and SB added all idea features that are known and added the features developed this year. This table should be maintained from now on. It includes the status from the 
-New feature request process:
+* [Feature and bug roadmap list github](https://github.com/orgs/teksi/projects/2/views/7): To get an overview and be able to manage releases all new feature requests and bug fixes are added to a new github table. Various tabs allow the overview, time planning, issues per release etc. AP and SB added all idea features that are known and added the features developed this year. This table should be maintained from now on. 
+
+It includes the status from the New feature request process:
+
 ![<img src="[220324-evolution-FR.png](https://www.teksi.ch/wp-content/uploads/220324-evolution-FR.png)" width="150"/>](https://www.teksi.ch/wp-content/uploads/220324-evolution-FR.png)
-https://www.teksi.ch/wp-content/uploads/220324-evolution-FR.png
+
+
 and the bug fix process:
-!<img src="[220324-correction-FR.png](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)" width="150"/>](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)
+![<img src="[220324-correction-FR.png](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)" width="150"/>](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)
 
 * **Calculation slope per mille**: https://github.com/QGEP/QGEP/discussions/766 and https://github.com/QGEP/QGEP/issues/776
 * qgepgwat2ili issues:
