@@ -20,15 +20,15 @@ Topics (please add your topics):
 * Minimal requirements are discussed. Define supported range e.g. Postgres 11- **14** -15 (bold version is recommended for new users. OD will make proposal of Minimal / maximal requirements for next meeting. SB will share excel.
 * [Feature and bug roadmap list github](https://github.com/orgs/teksi/projects/2/views/7): To get an overview and be able to manage releases all new feature requests and bug fixes are added to a new github table. Various tabs allow the overview, time planning, issues per release etc. AP and SB added all idea features that are known and added the features developed this year. This table should be maintained from now on. It includes the status from the 
 New feature request process:
-![<img src="[220324-correction-FR.png](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)" width="250"/>](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)
+![<img src="[220324-evolution-FR.png](https://www.teksi.ch/wp-content/uploads/220324-evolution-FR.png)" width="150"/>](https://www.teksi.ch/wp-content/uploads/220324-evolution-FR.png)
 https://www.teksi.ch/wp-content/uploads/220324-evolution-FR.png
 and the bug fix process:
-![bug fix process](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)
-* 
+!<img src="[220324-correction-FR.png](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)" width="150"/>](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)
+
 * **Calculation slope per mille**: https://github.com/QGEP/QGEP/discussions/766 and https://github.com/QGEP/QGEP/issues/776
 * qgepgwat2ili issues:
-  + [ Missing parameters ili2pg when password not set in pg_conf #76](https://github.com/QGEP/qgepqwat2ili/issues/76) -> ask for missing password -> put on Bugfixes Roadmap to be fixed by opengis, OD will think about good way of implementation
-  + [2022 11 add sia405 to kek export #84](https://github.com/QGEP/qgepqwat2ili/pull/84) - needs fix for testdata [2022-12-fix-testdata changed reference #73](https://github.com/QGEP/qgepplugin/pull/73) and [ 2022-12-fix-testdata add ilival.logs / add dataset with errors #87 ](https://github.com/QGEP/qgepqwat2ili/pull/87) please review fix for testdata OD. Decision: SB takes out text with invalid testdata. Then put on Bugfixes Roadmap to be merged.
+  + [Missing parameters ili2pg when password not set in pg_conf #76](https://github.com/QGEP/qgepqwat2ili/issues/76) -> ask for missing password -> put on Bugfixes Roadmap to be fixed by opengis, OD will think about good way of implementation
+  + [2022 11 add sia405 to kek export #84](https://github.com/QGEP/qgepqwat2ili/pull/84) - needs fix for testdata [2022-12-fix-testdata changed reference #73](https://github.com/QGEP/qgepplugin/pull/73) and [ 2022-12-fix-testdata add ilival.logs / add dataset with errors #87 ](https://github.com/QGEP/qgepqwat2ili/pull/87) please review fix for testdata OD. Decision: SB takes out test with invalid testdata. Then put on Bugfixes Roadmap to be merged.
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical): One new critical bugs have been worked and identified as QGIS Upstream issues on and should be fixed with QGIS 3.28.2
   + Multiedit works not with QGEP #739 - Testing needed with QGIS 3.28.2 after 2022-12-16, did not make it into 3.28.1
   + ['nan' values on reaches makes the layers export fail #737](https://github.com/QGEP/QGEP/issues/737) - OK
