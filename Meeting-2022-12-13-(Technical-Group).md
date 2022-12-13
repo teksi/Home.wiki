@@ -19,6 +19,7 @@ Topics (please add your topics):
 * **Calculation slope per mille**: https://github.com/QGEP/QGEP/discussions/766 and https://github.com/QGEP/QGEP/issues/776
 * qgepgwat2ili issues:
   + [ Missing parameters ili2pg when password not set in pg_conf #76](https://github.com/QGEP/qgepqwat2ili/issues/76) -> ask for missing password
+  + [2022 11 add sia405 to kek export #84](https://github.com/QGEP/qgepqwat2ili/pull/84) - needs fix for testdata [2022-12-fix-testdata changed reference #73](https://github.com/QGEP/qgepplugin/pull/73) and [ 2022-12-fix-testdata add ilival.logs / add dataset with errors #87 ](https://github.com/QGEP/qgepqwat2ili/pull/87) please review fix for testdata OD and merge if ok.
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical)
   + [Wrong orientation = 0 in label export #775](https://github.com/QGEP/QGEP/issues/775)
 * SWMM Enhancements - ready for testing. Define schedule for releasing, define release number for delta (TP)
@@ -29,4 +30,4 @@ Topics (please add your topics):
   + Datamodel: https://github.com/QGEP/datamodel/pull/189
 
 
-Next meeting: January 2023 - to be defined (suggestion Janaury 10th, 2023)
+Next meeting: January 2023 - to be defined (suggestion January 10th, 2023)
