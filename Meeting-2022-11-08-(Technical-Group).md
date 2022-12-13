@@ -1,4 +1,4 @@
-# Agenda Tuesday November 8th, 2022
+# Protocol Tuesday November 8th, 2022
 
 Focus: Technical Group Meeting 
 
