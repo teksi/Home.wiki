@@ -26,8 +26,6 @@ It includes the status from the New feature request process:
 
 
 and the bug fix process:
-[<img src="[image.png](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)" width="50"/>](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)
-
 ![<img src="[220324-correction-FR.png](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)" width="150"/>](https://www.teksi.ch/wp-content/uploads/220324-correction-FR.png)
 
 * **Calculation slope per mille**: https://github.com/QGEP/QGEP/discussions/766 and https://github.com/QGEP/QGEP/issues/776
