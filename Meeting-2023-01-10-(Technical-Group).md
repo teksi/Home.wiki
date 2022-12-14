@@ -9,3 +9,4 @@ Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group
 Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR), Olivier Dalang (OD)
 
 Topics (please add your topics):
+* Minimal requirements for TEKSI (OD) - discuss and finanlize proposed ranges
