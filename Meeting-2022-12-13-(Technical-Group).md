@@ -17,7 +17,8 @@ Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) 
 Topics:
 * Schedule Technical meetings 2023 - will be continued every 2nd Tuesday, AP will send invitation for 2023
 * [Roadmap 2023 and beyond](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap): **Prepare QGEP 2023 -> QGIS 3.28.1 will be the new LTR for next year / postgres 10+ (since 1.5.5) **: SB shows excel with detailed roadmap. General principle is to follow the QGIS Release cycle with a major release and two minor releases. TEKSI will then follow this cycle 5-6 weeks later. With that we build up on a stable QGIS version. Each season of the year has it's special focus.
-* Minimal requirements are discussed. Define supported range e.g. Postgres 11- **14** -15 (bold version is recommended for new users. OD will make proposal of Minimal / maximal requirements for next meeting. SB will share excel 
+* Minimal requirements are discussed. Define supported range e.g. Postgres 11- **14** -15 (bold version is recommended for new users. OD will make proposal of Minimal / maximal requirements for next meeting. More detailed roadpmap as excel [WIP]
+[20221213_teksi_roadmap_2023_2024.zip](https://github.com/teksi/Home/files/10226311/20221213_teksi_roadmap_2023_2024.zip) 
 * and create two polls (please fill out till 20.12.2022): 
   + [What postgres version do you use currently?](https://github.com/QGEP/QGEP/discussions/783)
   + [What postgis version do you use currently?](https://github.com/QGEP/QGEP/discussions/782)
