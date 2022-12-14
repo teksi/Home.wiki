@@ -14,7 +14,7 @@ Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group
 Excused:
 Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), 
 
-Topics (please add your topics):
+Topics:
 * Schedule Technical meetings 2023 - will be continued every 2nd Tuesday, AP will send invitation for 2023
 * [Roadmap 2023 and beyond](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap): **Prepare QGEP 2023 -> QGIS 3.28.1 will be the new LTR for next year / postgres 10+ (since 1.5.5) **: SB shows excel with detailed roadmap. General principle is to follow the QGIS Release cycle with a major release and two minor releases. TEKSI will then follow this cycle 5-6 weeks later. With that we build up on a stable QGIS version. Each season of the year has it's special focus.
 * Minimal requirements are discussed. Define supported range e.g. Postgres 11- **14** -15 (bold version is recommended for new users. OD will make proposal of Minimal / maximal requirements for next meeting. SB will share excel 
