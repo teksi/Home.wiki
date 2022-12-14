@@ -11,8 +11,7 @@
 | 2024.2       | 30.11.2024 | Minor        | 3.40.1              |
 |--------------|------------|--------------|---------------------|
 
-More detailed roadpmap [WIP]
-[20221213_teksi_roadmap_2023_2024.zip](https://github.com/teksi/Home/files/10226311/20221213_teksi_roadmap_2023_2024.zip)
+
 
 
 # TEKSI Functionnality roadmap
