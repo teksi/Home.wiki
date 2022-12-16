@@ -41,10 +41,13 @@ TODO : Here comes a table with the different modules available, essential links 
 ## Meetings
 
 ### Planned
-* TEKSI Atelier national, Tuesday June 13th, 2023, Pully
-* TEKSI General Assembly 2023, Wednesday March 15th, 2023, Pully
-* TEKSI Service provider group Meeting [next meeting](https://github.com/teksi/Home/wiki/Meeting-2022-11-15(Service-Provider-Group)) - 13:30- 15:00 online - date has to be defined
+* Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully
+* [TEKSI Atelier national / User day](https://www.teksi.ch/atelier-nationale-teksi-save-the-date/), Tuesday June 13th, 2023, Pully
+* Séance d'information TEKSI Mercredi 26 avril 2023 de 10h00 à 12h00, Pully
+* [TEKSI General Assembly 2023](https://www.teksi.ch/assemblee-generale-de-lassociation-teksi/), Wednesday March 15th, 2023, Pully
+
 * Technical Group Meeting [Tuesday February 14th, 2023](wiki/Meeting-2023-02-14-(Technical-Group)) - 13:30- 15:00 online
+* TEKSI Service provider group Meeting [Tuesday January 24th, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-01-24(Service-Provider-Group)) - 10:00- 12:00 online
 * Technical Group Meeting [Tuesday January 10th, 2023](wiki/Meeting-2023-01-10-(Technical-Group)) - 13:30- 15:00 online
 
 
