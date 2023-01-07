@@ -26,7 +26,7 @@ Topics (please add your topics):
 
 * qgepgwat2ili issues:
   + [Missing parameters ili2pg when password not set in pg_conf #76](https://github.com/QGEP/qgepqwat2ili/issues/76) -> ask for missing password -> put on Bugfixes Roadmap to be fixed by opengis, OD will think about good way of implementation
-  + [2022 11 add sia405 to kek export #84](https://github.com/QGEP/qgepqwat2ili/pull/84) - needs fix for testdata [2022-12-fix-testdata changed reference #73](https://github.com/QGEP/qgepplugin/pull/73) and [ 2022-12-fix-testdata add ilival.logs / add dataset with errors #87 ](https://github.com/QGEP/qgepqwat2ili/pull/87) OD reviewed fix for testdata. Decision: SB takes out test with invalid testdata. Then put on Bugfixes Roadmap to be merged by opengis.
+  + [2022 11 add sia405 to kek export #84](https://github.com/QGEP/qgepqwat2ili/pull/84) - needs fix for testdata [2022-12-fix-testdata changed reference #73](https://github.com/QGEP/qgepplugin/pull/73) and [ 2022-12-fix-testdata add ilival.logs / add dataset with errors #87 ](https://github.com/QGEP/qgepqwat2ili/pull/87) OD reviewed fix for testdata. Decision: SB takes out test with invalid testdata. - SB has still problems solving the issue / discussion with OD needed
 
 * others - please add
 
