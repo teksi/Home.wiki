@@ -18,7 +18,7 @@ Topics (please add your topics):
   + new [QGIS 3.28.1 Bug on inserting manually altitude to reach points #779](https://github.com/QGEP/QGEP/issues/779) - added by AP, critical, AP checks on reason of this issue, please support with testing on other systems - then add to bugfix roadmap and open issue on QGIS (AP).
 
 
-* In applying the export of INTERLIS data, in wastewater_structures with e.g. overflow [the second wastewater_node is not exported when using a selection]( Additional wastwater_nodes not exported with Limit to selection #93 ) - SB developed together with Florian a fix for this: https://github.com/QGEP/qgepqwat2ili/pull/94
+* In applying the export of INTERLIS data, in wastewater_structures with e.g. overflow [the second wastewater_node is not exported when using a selection](Additional wastwater_nodes not exported with Limit to selection #93) - SB developed together with Florian a fix for this: https://github.com/QGEP/qgepqwat2ili/pull/94
 
 * In testing the import of Wincan 2008 xtf KEK data, there were some issues with the import wizard (automatic matching of manhole / channel) 
   + [ User interface: reaches are not suggested using from_point_identifier and to_point_identifier #89 ](https://github.com/QGEP/qgepqwat2ili/issues/89) - SB found reason - [matching was done on wastewater_node.identifier instead of wastewater_structure.identifier](https://github.com/QGEP/qgepqwat2ili/issues/95). Proposed change: https://github.com/QGEP/qgepqwat2ili/pull/96
