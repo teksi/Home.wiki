@@ -4,12 +4,15 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary)
 
-Invited:
-Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (geopoint lütolf AG) (PZ),  Stefan Burckhardt,
-Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Denis Rouzaud (DR), Olivier Dalang (OD)
+Present:
+Urs Kaufmann (Holinger Thun) (UK),   Peter Zamudio (geopoint lütolf AG) (PZ),  Stefan Burckhardt, Jean-Pierre Dupuy (Morges) (JD), Olivier Dalang (OD), Arnaud Poncet-Montanges (AP)
 
-Topics (please add your topics):
-* Minimal requirements for TEKSI (OD) - discuss and finalize proposed ranges
+Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR)
+
+Topics:
+* Minimal requirements for TEKSI (OD) - discuss and finalize proposed ranges: OD presents a [document](https://docs.google.com/document/d/1qhXcBeX0rnIox_jgATV-tnnxupBH0wgjF00G1rF8WXw/edit#heading=h.wjx08esatdg6) with three variantes for release management. Variante B with Rolling release is suggested as the option to implement. SB asks about how to do the testing, if there is only one release at the time. OD adds option to make available pre-releases / experimental release available so that testers can download them at least as zip installs for the plugin.
+Please add your comments to the document till 15.1.2023
+
 * Calculation slope per mille: https://github.com/QGEP/QGEP/discussions/766 and https://github.com/QGEP/QGEP/issues/776 - OK
 
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical): Two new critical bugs have been worked on and identified as QGIS Upstream issues that should be fixed with QGIS 3.28.2
