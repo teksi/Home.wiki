@@ -25,7 +25,7 @@ Please add your comments to the document till 15.1.2023
 * In applying the export of INTERLIS data, in wastewater_structures with e.g. overflow [the second wastewater_node is not exported when using a selection](https://github.com/QGEP/qgepqwat2ili/issues/93) - SB developed together with Florian a fix for this: https://github.com/QGEP/qgepqwat2ili/pull/94 . OD will review this.
 
 * In testing the import of Wincan 2008 xtf KEK data, there were some issues with the import wizard (automatic matching of manhole / channel) 
-  + [User interface: reaches are not suggested using from_point_identifier and to_point_identifier #89](https://github.com/QGEP/qgepqwat2ili/issues/89) - SB found reason - [matching was done on wastewater_node.identifier instead of wastewater_structure.identifier](https://github.com/QGEP/qgepqwat2ili/issues/95). Proposed change: https://github.com/QGEP/qgepqwat2ili/pull/96
+  + [User interface: reaches are not suggested using from_point_identifier and to_point_identifier #89](https://github.com/QGEP/qgepqwat2ili/issues/89) - SB found reason - [matching was done on wastewater_node.identifier instead of wastewater_structure.identifier](https://github.com/QGEP/qgepqwat2ili/issues/95). Proposed change: https://github.com/QGEP/qgepqwat2ili/pull/96 . OD will review this.
   + [User interface: user cannot assign a wastewater structure when importing data #88](https://github.com/QGEP/qgepqwat2ili/issues/89). SB could not confirm these errors on his QGIS installation. Maybe a language problem of the project file? Needs further research (SB).
 
 * qgepgwat2ili issues:
