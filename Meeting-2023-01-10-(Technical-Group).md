@@ -29,8 +29,9 @@ Please add your comments to the document till 15.1.2023
   + [User interface: user cannot assign a wastewater structure when importing data #88](https://github.com/QGEP/qgepqwat2ili/issues/89). SB could not confirm these errors on his QGIS installation. Maybe a language problem of the project file? Needs further research (SB).
 
 * qgepgwat2ili issues:
-  + [Missing parameters ili2pg when password not set in pg_conf #76](https://github.com/QGEP/qgepqwat2ili/issues/76) -> ask for missing password -> put on Bugfixes Roadmap to be fixed by opengis, OD will think about good way of implementation
+  + [Missing parameters ili2pg when password not set in pg_conf #76](https://github.com/QGEP/qgepqwat2ili/issues/76) -> ask for missing password -> put on Bugfixes Roadmap to be fixed by opengis, OD made a first attempt: see https://github.com/QGEP/qgepqwat2ili/pull/97
   + [2022 11 add sia405 to kek export #84](https://github.com/QGEP/qgepqwat2ili/pull/84) - needs fix for testdata [2022-12-fix-testdata changed reference #73](https://github.com/QGEP/qgepplugin/pull/73). SB found in the meantime solution with invalid testdata checks (needed to adjust BID reference for SIA405 Abwasser data export) - ready to be reviewed by OD and then merged as soon as possible, so that also VSA-DSS option can be added afterwards.
 
+* Correction for new Transifex Version 3 is prepared by Opengis: https://github.com/QGEP/docs/pull/199
 
 Next meeting: [February 14th, 2023 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-02-14-(Technical-Group))
