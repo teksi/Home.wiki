@@ -17,7 +17,7 @@ Please add your comments to the document till 15.1.2023
 
 * [Identify critical bug fixes](https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3ACritical): Two new critical bugs have been worked on and identified as QGIS Upstream issues that should be fixed with QGIS 3.28.2
   + [Multiedit works not with QGEP #739](https://github.com/QGEP/QGEP/issues/739) - Testing needed with QGIS 3.28.2 after 2022-12-16, did not make it into 3.28.1
-  + new [Wrong orientation = 0 in label export #775](https://github.com/QGEP/QGEP/issues/775) - UK found solution. Does this needs documentation?
+  + new [Wrong orientation = 0 in label export #775](https://github.com/QGEP/QGEP/issues/775) - UK found solution. [SB added documentation - UK please review](https://github.com/QGEP/docs/pull/202) 
   + new [QGIS 3.28.1 Bug on inserting manually altitude to reach points #779](https://github.com/QGEP/QGEP/issues/779) - added by AP, critical, AP checks on reason of this issue, please support with testing on other systems - then add to bugfix roadmap and open issue on QGIS (AP).
 
 
