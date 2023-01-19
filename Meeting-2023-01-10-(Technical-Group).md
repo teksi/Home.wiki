@@ -19,6 +19,7 @@ Please add your comments to the document till 15.1.2023
   + [Multiedit works not with QGEP #739](https://github.com/QGEP/QGEP/issues/739) - Testing needed with QGIS 3.28.2 after 2022-12-16, did not make it into 3.28.1
   + new [Wrong orientation = 0 in label export #775](https://github.com/QGEP/QGEP/issues/775) - UK found solution. [SB added documentation - UK please review](https://github.com/QGEP/docs/pull/202) 
   + new [QGIS 3.28.1 Bug on inserting manually altitude to reach points #779](https://github.com/QGEP/QGEP/issues/779) - added by AP, critical, AP checks on reason of this issue, please support with testing on other systems - then add to bugfix roadmap and open issue on QGIS (AP).
+  + new [Glitches with decimal numbers input in the co_level field in vw_qgep_wastewater_structure#749 ](https://github.com/QGEP/QGEP/issues/749) - [QGIS issue #50859](https://github.com/qgis/QGIS/issues/50859) for this opened, needs follow up by OD
 
 
 * In applying the export of INTERLIS data, in wastewater_structures with e.g. overflow [the second wastewater_node is not exported when using a selection](https://github.com/QGEP/qgepqwat2ili/issues/93) - SB developed together with Florian a fix for this: https://github.com/QGEP/qgepqwat2ili/pull/94
