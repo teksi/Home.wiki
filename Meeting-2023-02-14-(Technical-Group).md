@@ -11,6 +11,7 @@ Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) 
 Topics (please add your topics):
 * Update about architectural review of TEKSI moduls
 * How to scope technical meetings in future?
+* [Sequence number not ok after export and import in new database #788](https://github.com/QGEP/QGEP/issues/788) UK / SB
 * add your topics
 
 Next meeting: [March 14th, 2023 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-03-14-(Technical-Group))
