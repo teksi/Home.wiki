@@ -16,3 +16,8 @@ Topics (please add your topics):
 - Define a guideline for each service (before the meeting) / all
 - Discuss provider expectations for the group 
 - Discuss about ticketing system
+
+Content : 
+- Validation of the list of services
+- Definition of the guidelines for each service
+- Discussion about the providers certification (by CM)
