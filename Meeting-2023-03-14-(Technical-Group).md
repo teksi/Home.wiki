@@ -12,6 +12,7 @@ Topics (please add your topics):
 * Update about architectural review of TEKSI moduls
 * How to scope technical meetings in future?
 * [Sequence number not ok after export and import in new database #788](https://github.com/QGEP/QGEP/issues/788) UK / SB
+* How to deal with NULL values in MANDATORY attributes - handling in INTERLIS Export - Usability question: https://github.com/QGEP/qgepqwat2ili/issues/90 and technical implementation https://github.com/QGEP/qgepqwat2ili/issues/64
 * add your topics
 
-Next meeting: [March 14th, 2023 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-03-14-(Technical-Group))
+Next meeting: [April 11th, 2023 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-04-11-(Technical-Group))
