@@ -17,3 +17,5 @@ Topics (please add your topics):
 - Discussion about the providers certification (by CM)
 - Discuss provider expectations for the group (not discussed) 
 - Discuss about ticketing system (not discussed) 
+
+Next meeting: [March 10th, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-03-10-(Service-Provider-Group))
