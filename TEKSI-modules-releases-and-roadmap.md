@@ -17,4 +17,4 @@
 # TEKSI Functionnality roadmap
 
 See the roadmap in the roadmap table :
-https://github.com/orgs/teksi/projects/2/views/12
+https://github.com/orgs/teksi/projects/2/views/2
