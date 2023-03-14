@@ -15,7 +15,12 @@ Topics (please add your topics):
 * How to scope technical meetings in future?
 * [Sequence number not ok after export and import in new database #788](https://github.com/QGEP/QGEP/issues/788) UK / SB
 * How to deal with NULL values in MANDATORY attributes - handling in INTERLIS Export - Usability question: https://github.com/QGEP/qgepqwat2ili/issues/90 and technical implementation https://github.com/QGEP/qgepqwat2ili/issues/64
-* [Run additional scripts after INTERLIS import](https://github.com/QGEP/qgepqwat2ili/issues/75) - does it makes sense to run those sqls automatically or should this be only documented?
+
+Implement with different styles and themes in QGIS
+Implement identifier MANDATORY - if empty then use OBJ_ID
+
+* [Run additionnal scripts after INTERLIS import](https://github.com/QGEP/qgepqwat2ili/issues/75) - does it makes sense to run those sqls automatically or should this be only documented?
+See SWMM coefficient for an example to add this in the functions.
 * [Textorientation when exporting to INTERLIS](https://github.com/QGEP/QGEP/issues/803)
 * add your topics
 
