@@ -14,7 +14,7 @@ Topics (please add your topics):
 * [Sequence number not ok after export and import in new database #788](https://github.com/QGEP/QGEP/issues/788) UK / SB
 * How to deal with NULL values in MANDATORY attributes - handling in INTERLIS Export - Usability question: https://github.com/QGEP/qgepqwat2ili/issues/90 and technical implementation https://github.com/QGEP/qgepqwat2ili/issues/64
 * [Run additional scripts after INTERLIS import](https://github.com/QGEP/qgepqwat2ili/issues/75) - does it makes sense to run those sqls automatically or should this be only documented?
-* Textorientation when exporting to INTERLIS
+* [Textorientation when exporting to INTERLIS](https://github.com/QGEP/QGEP/issues/803)
 * add your topics
 
 Next meeting: [April 11th, 2023 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-04-11-(Technical-Group))
