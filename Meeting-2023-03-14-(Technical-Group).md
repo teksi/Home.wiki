@@ -4,9 +4,11 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary)
 
-Invited
-Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (geopoint lütolf AG) (PZ),  Stefan Burckhardt,
-Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Jean-Pierre Dupuy (Morges) (JD), Olivier Dalang (OD), Valentine Arrieta (VA)
+Present:
+Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Sandro (geopoint lütolf AG) (PZ),  Stefan Burckhardt,  Jean-Pierre Dupuy (Morges) (JD), 
+
+Excused:
+Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Olivier Dalang (OD), Valentine Arrieta (VA)
 
 Topics (please add your topics):
 * Update about architectural review of TEKSI moduls
