@@ -13,6 +13,19 @@ Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) 
 Topics (please add your topics):
 * Update about architectural review of TEKSI moduls
 * How to scope technical meetings in future?
+
+Feedbacks have been gathered and here's a list of what comes out of it :
+
+| Comment | Feeling |
+|--------------|-----------|
+| Meetings are regular, short formated and online | Positive     |
+| Going too deep on particular subject during the official meeting | Negative, better propose a specific time after the meeting to target these specific points |
+| Content is interesting | Positive, but be careful to take care of the previous point |
+
+Additionnal point to take care of :
+ - [ ] Do not undermine the user group (less meetings-> less dynamic, somehow take care of our users too)
+ - [ ] Coordination between group secretaries and coordinator (to be improved)
+
 * [Sequence number not ok after export and import in new database #788](https://github.com/QGEP/QGEP/issues/788) UK / SB
 * How to deal with NULL values in MANDATORY attributes - handling in INTERLIS Export - Usability question: https://github.com/QGEP/qgepqwat2ili/issues/90 and technical implementation https://github.com/QGEP/qgepqwat2ili/issues/64
 
