@@ -35,7 +35,7 @@ The bug workaround should be documented as after import scripts procedure as an 
  - [ ] How to deal with NULL values in MANDATORY attributes - handling in INTERLIS Export - Usability question: https://github.com/QGEP/qgepqwat2ili/issues/90 and technical implementation https://github.com/QGEP/qgepqwat2ili/issues/64
 Proposed solution :
 * Implement with different styles and themes in QGIS
-* Implement identifier MANDATORY - if empty then use OBJ_ID
+* [Implement identifier MANDATORY - if empty then use OBJ_ID -> Adapt forms in new project file](https://github.com/QGEP/QGEP/issues/772#issuecomment-1483835820)
 
  - [ ] [Textorientation when exporting to INTERLIS](https://github.com/QGEP/QGEP/issues/803)
 
