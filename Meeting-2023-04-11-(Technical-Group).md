@@ -19,12 +19,12 @@ The bug workaround should be documented as after import scripts procedure as an 
 
  - [ ] How to deal with NULL values in MANDATORY attributes - handling in INTERLIS Export - Usability question: https://github.com/QGEP/qgepqwat2ili/issues/90 and technical implementation https://github.com/QGEP/qgepqwat2ili/issues/64
 Proposed solution :
-* Implement with different styles and themes in QGIS
-* [Implement identifier MANDATORY - if empty then use OBJ_ID -> Adapt forms in new project file](https://github.com/QGEP/QGEP/issues/772#issuecomment-1483835820)
-[x] Implement integrity check on export: https://github.com/QGEP/qgepqwat2ili/issues/116#issuecomment-1492563557
+   * Implement with different styles and themes in QGIS
+   * [Implement identifier MANDATORY - if empty then use OBJ_ID -> Adapt forms in new project file](https://github.com/QGEP/QGEP/issues/772#issuecomment-1483835820)
+   [x] Implement integrity check on export: https://github.com/QGEP/qgepqwat2ili/issues/116#issuecomment-1492563557
 
  - [ ] [Textorientation when exporting to INTERLIS](https://github.com/QGEP/QGEP/issues/803) - Feature request to add variable to be able to adjust default value.
- - [x] Draft implementation see https://github.com/QGEP/qgepqwat2ili/pull/108
+   - [x] Draft implementation see https://github.com/QGEP/qgepqwat2ili/pull/108
 
  - [ ] [Run additionnal scripts after INTERLIS import](https://github.com/QGEP/qgepqwat2ili/issues/75) - does it makes sense to run those sqls automatically or should this be only documented?
 See SWMM coefficient for an example to add this in the functions.
