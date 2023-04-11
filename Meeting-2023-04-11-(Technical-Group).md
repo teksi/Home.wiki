@@ -8,7 +8,10 @@ Invited:
 Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Sandro (geopoint lütolf AG) (PZ),  Stefan Burckhardt,  Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Noemi Romano (Lausanne) (NR), Valentine Arrieta (VA)
 
 **Topics:**
-* please add your topics
+
+* Bugfixing
+* VSA 2020 Functionnality
+* Starting durability
 
 
 **Issues review**
