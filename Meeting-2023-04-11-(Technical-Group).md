@@ -22,7 +22,7 @@ Proposed solution :
    * Implement with different styles and themes in QGIS
    * [Implement identifier MANDATORY - if empty then use OBJ_ID -> Adapt forms in new project file](https://github.com/QGEP/QGEP/issues/772#issuecomment-1483835820)
 
-    [x] Implement integrity check on export: https://github.com/QGEP/qgepqwat2ili/issues/116#issuecomment-1492563557
+    - [x] Implement integrity check on export: https://github.com/QGEP/qgepqwat2ili/issues/116#issuecomment-1492563557
 
  - [ ] [Textorientation when exporting to INTERLIS](https://github.com/QGEP/QGEP/issues/803) - Feature request to add variable to be able to adjust default value.
    - [x] Draft implementation see https://github.com/QGEP/qgepqwat2ili/pull/108
