@@ -38,7 +38,9 @@ Proposed solution :
 See SWMM coefficient for an example to add this in the functions.
 
 **Sustainability review**
- - [x] Next point on the Roadmap is the publication of the Release 1.6.0, please have a look at its release candidate (rc) as soon as possible to detect any bugs. - First feedbacks have beein integrated - see [issues closed on March 1st, 2023](https://github.com/QGEP/qgepqwat2ili/issues?q=is%3Aissue+is%3Aclosed)
+ - [x] Next point on the Roadmap is the publication of the Release 1.6.0, please have a look at its release candidate (rc) as soon as possible to detect any bugs. 
+   - First feedbacks have beein integrated - see [issues closed on March 1st, 2023](https://github.com/QGEP/qgepqwat2ili/issues?q=is%3Aissue+is%3Aclosed)
+   - https://github.com/QGEP/QGEP/issues/810 - fixed wrong download urls in datamodel tool
 
 **Diverse**
 
