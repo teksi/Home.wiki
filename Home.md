@@ -43,7 +43,7 @@ TODO : Here comes a table with the different modules available, essential links 
 ### Planned
 * Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully
 * [TEKSI Atelier national / User day](https://www.teksi.ch/atelier-nationale-teksi-save-the-date/), Tuesday June 13th, 2023, Pully
-* Technical Group Meeting [Tuesday Mai 11th, 2023](wiki/Meeting-2023-05-11-(Technical-Group)) - 13:30- 15:00 online
+* Technical Group Meeting [Tuesday Mai 9th, 2023](wiki/Meeting-2023-05-09-(Technical-Group)) - 13:30- 15:00 online
 * [Séance d'information TEKSI Mercredi 26 avril 2023](https://www.teksi.ch/9-novembre-2022-seance-dinformation-teksi/) de 10h00 à 12h00, Pully
 
 ### Past events (and protocols)
