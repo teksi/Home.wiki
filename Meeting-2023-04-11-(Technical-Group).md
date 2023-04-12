@@ -18,8 +18,9 @@ Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsb√
 
 
 **Issues review**
- - [ ] [Sequence number not ok after export and import in new database #788](https://github.com/QGEP/QGEP/issues/788) UK / SB
-The bug workaround should be documented as after import scripts procedure as an acceptable solution.
+ - [x] [Sequence number not ok after export and import in new database #788](https://github.com/QGEP/QGEP/issues/788) UK / SB
+
+   [The bug workaround is now documented as after import scripts procedure as an acceptable solution.](https://github.com/QGEP/QGEP/issues/788#issuecomment-1504021548)
 
 **Features review**
 
