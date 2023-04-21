@@ -50,10 +50,10 @@ TODO : Here comes a table with the different modules available, essential links 
 2023
 * Technical Group Meeting [Tuesday April 11th, 2023](wiki/Meeting-2023-04-11-(Technical-Group)) - 13:30- 15:00 online
 * [TEKSI General Assembly 2023](https://www.teksi.ch/assemblee-generale-de-lassociation-teksi/), Wednesday March 15th, 2023, Pully
-* Technical Group Meeting [Tuesday March 14th, 2023](wiki/Meeting-2023-03-14-(Technical-Group)) - 13:30- 15:00 online
+* Technical Group Meeting [Tuesday March 14th, 2023](Meeting-2023-03-14-(Technical-Group)) - 13:30- 15:00 online
 * TEKSI Service provider group Meeting [Friday March 3, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-03-10-(Service-Provider-Group)) - 08:00- 10:00 online
 * TEKSI Service provider group Meeting [Tuesday January 24th, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-01-24(Service-Provider-Group)) - 10:00- 12:00 online
-* Technical Group Meeting [Tuesday January 10th, 2023](wiki/Meeting-2023-01-10-(Technical-Group)) - 13:30- 15:00 online
+* Technical Group Meeting [Tuesday January 10th, 2023](Meeting-2023-01-10-(Technical-Group)) - 13:30- 15:00 online
 * Technical Board Meeting Monday January 9th, 2023, Bern
 
 2022
