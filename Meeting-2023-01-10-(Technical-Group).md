@@ -34,4 +34,5 @@ Please add your comments to the document till 15.1.2023
 
 * Correction for new Transifex Version 3 is prepared by Opengis: https://github.com/QGEP/docs/pull/199
 
-Next meeting: [February 14th, 2023 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-02-14-(Technical-Group))
+Next meeting: Originally planned in February, but postphoned to  
+[March 10th, 2023 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-03-10-(Service-Provider-Group))
