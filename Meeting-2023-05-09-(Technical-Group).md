@@ -6,7 +6,7 @@ Arnaud Poncet-Montanges (Technical Group Secretary)
 
 Invited:
 Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Sandro Gassmann (geopoint lütolf AG) (PZ),  Stefan Burckhardt, 
-Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR), Kevin André (SIGE) (KA), Valentine Arrieta (VA)
+Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 **Topics:** please add your topics 
 
@@ -15,6 +15,10 @@ Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsb�
 
 **Sustainability review**
 
+ - [ ] Small presentation of the sustainability project at its current state (Arnaud)
+ - [ ] Present the board approach on the TEKSI system architecture (Arnaud)
+     - [ ] Goals and objectives for the TEKSI modules for short/mid/long term on a technical perspective
+     - [ ] Main points that have been discussed and that will be proposed in the sustainability mandate
 
 **Diverse**
 
