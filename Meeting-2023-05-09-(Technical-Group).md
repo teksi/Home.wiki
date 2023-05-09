@@ -9,7 +9,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 
-**Topics:** please add your topics 
+**Topics:**
 
 **Features review**
  - [x] VSA-DSS Import / Export - adaption of user interface (import options): Stefan presents a suggested configuration window:
@@ -25,4 +25,4 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy 
 
 **Diverse**
 
-Next meeting: [June 13th, 2023 session during TEKSI user day in Pully - time to be defined](https://github.com/teksi/Home/wiki/Meeting-2023-06-13-(Technical-Group))
+Next meeting: [June 13th, 2023 session during TEKSI user day in Pully - included in workshops. Please register for the User day](https://github.com/teksi/Home/wiki/Meeting-2023-06-13-(Technical-Group))
