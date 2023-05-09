@@ -12,7 +12,9 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy 
 **Topics:** please add your topics 
 
 **Features review**
- - [ ] VSA-DSS Import / Export - adaption of user interface (import options) (Stefan)
+ - [x] VSA-DSS Import / Export - adaption of user interface (import options): Stefan presents a suggested configuration window:
+
+![import_config_dialog_draft](https://github.com/teksi/Home/assets/1265865/111a697e-202d-4cf9-90de-625ad7efc7a9)
 
 **Sustainability review**
 
