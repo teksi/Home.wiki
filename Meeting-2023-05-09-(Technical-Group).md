@@ -4,9 +4,10 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary)
 
-Invited:
-Urs Kaufmann (Holinger Thun) (UK),  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Sandro Gassmann (geopoint lütolf AG) (PZ),  Stefan Burckhardt, 
-Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG) (PZ), Stefan Burckhardt, 
+
+Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+
 
 **Topics:** please add your topics 
 
