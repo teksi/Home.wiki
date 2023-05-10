@@ -1,18 +1,31 @@
 # TEKSI modules releases
 
-| Version      | Date       |Major / Minor |Based on QGIS version|
-|--------------|------------|--------------|---------------------|
-| 2023.0       | 31.03.2023 | **Major**    | 3.28.4              |
-| 2023.1       | 31.08.2023 | Minor        | 3.32.1              |
-| 2023.2       | 30.11.2023 | Minor        | 3.34.1              |
-|--------------|------------|--------------|---------------------|
-| 2024.0       | 31.03.2024 | **Major**    | 3.34.4              |
-| 2024.1       | 31.08.2024 | Minor        | 3.38.1              |
-| 2024.2       | 30.11.2024 | Minor        | 3.40.1              |
-|--------------|------------|--------------|---------------------|
+| Version      | Date       |Major / Minor |Based on QGIS version|Based on postgres version |
+|--------------|------------|--------------|---------------------|--------------------------|
+| 2023.0       | 31.03.2023 | **Major**    | 3.28.4              |postgres 14               |
+| 2023.1       | 31.08.2023 | Minor        | 3.32.1              |postgres 14               |
+| 2023.2       | 30.11.2023 | Minor        | 3.34.1              |postgres 15               |
+|--------------|------------|--------------|---------------------|--------------------------|
+| 2024.0       | 31.03.2024 | **Major**    | 3.34.4              |postgres 15               |
+| 2024.1       | 31.08.2024 | Minor        | 3.38.1              |postgres 15               |
+| 2024.2       | 30.11.2024 | Minor        | 3.40.1              |postgres 15               |
+|--------------|------------|--------------|---------------------|--------------------------|
 
+Every **Major** Release is based on the Long Term Release (LTR) of any software used (QGIS, PostgreSQL, postgis, ...)
 
+**Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
 
+# TEKSI modules support policy
+
+The idea behind the TEKSI support policy is to encourage continuous update of modules to be able to deal with security updates, get new functionnalities and fix bugs.
+
+The TEKSI community does not bring any warranty to the supported modules but actively contributes to their testing and to assess their stability.
+
+Fixes provided by the TEKSI community will always concern the LTR versions, the upcoming versions and the latest LTR (-1).
+
+For QGIS this means in 2023 that tested versions are QGIS 3.22, 3.28, and current (3.30, 3.32, 3.24 (future LTR)).
+
+We strongly recommend to work on LTR releases for production environments and to update at least yearly the modules and their used softwares mentionned above.
 
 # TEKSI Functionnality roadmap
 
