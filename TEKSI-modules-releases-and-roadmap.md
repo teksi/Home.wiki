@@ -1,5 +1,9 @@
 # TEKSI modules releases
 
+Every **Major** Release is based on the Long Term Release (LTR) of any software used (QGIS, PostgreSQL, postgis, ...)
+
+**Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
+
 | Version      | Date       |Major / Minor |Based on QGIS version|Based on postgres version |
 |--------------|------------|--------------|---------------------|--------------------------|
 | 2023.0       | 31.03.2023 | **Major**    | 3.28.4              |postgres 14               |
@@ -10,10 +14,6 @@
 | 2024.1       | 31.08.2024 | Minor        | 3.38.1              |postgres 15               |
 | 2024.2       | 30.11.2024 | Minor        | 3.40.1              |postgres 15               |
 |--------------|------------|--------------|---------------------|--------------------------|
-
-Every **Major** Release is based on the Long Term Release (LTR) of any software used (QGIS, PostgreSQL, postgis, ...)
-
-**Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
 
 # TEKSI modules support policy
 
