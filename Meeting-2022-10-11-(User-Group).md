@@ -92,7 +92,8 @@ This user group will start working like that:
 
 - DB suggests that user workshops about themes such as data entry could be also a good way to share experiences and find solutions to problems.
 
-- The VSA wiki has plenty of information, it could be interesting to have an access. The steering committe is discussing it.
+- The [VSA Wiki (see description de](https://vsa.ch/Mediathek/gep-datachecker-jahresgebuehr/) / [fr](https://vsa.ch/fr/M%C3%A9diath%C3%A8que/plateforme-wiki-vsa-dss-datachecker-pgee-guide-licence-individuelle/) has plenty of information, it could be interesting to have an access (license fee 300 CHF/year per company). The steering committe is discussing it.
+- General information and links about technical question in infrastructur management for wastewater and GEP can be found also on the VSA Homepage: [GEP als strategische Planung ](https://vsa.ch/fachbereiche-cc/siedlungsentwaesserung/generelle-entwaesserungsplanung/) / [Le PGEE comme planification stratégique](https://vsa.ch/fr/fachbereiche-cc/assainissement-urbain/pgee-plan-general-devacuation-des-eaux/)
 
 ## Next meeting date
 
