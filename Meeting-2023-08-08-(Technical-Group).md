@@ -9,8 +9,10 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Agenda - please add your topics**
 
-** VSA-DSS 2020 adaption**
+**VSA-DSS 2020 adaption**
+
 *TEKSI QGIS project file (UK)*
+
 I want discuss some things about the new qgis-project for version 2020 next time, so that "my part" (configuring attributforms) will be ready:
  - [ ] Standard options for fields with valuelist
  - [ ] Numeric fields with range in vsa-dss: as range till now (problem qgis corrects without  warning to the limit)   OR as range with bigger limits and constraints
