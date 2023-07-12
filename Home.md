@@ -43,7 +43,7 @@ TODO : Here comes a table with the different modules available, essential links 
 ### Planned
 * Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully
 * Journée romande de la géoinformation 2023, Lausanne, Tuesday November 14th, 2023
-* Technical Group Meeting [Tuesday November 14th, 2023](wiki/Meeting-2023-10-14-(Technical-Group)) - 13:30- 15:00 online - to do move one week?
+* Technical Group Meeting [Tuesday November 14th, 2023](wiki/Meeting-2023-11-14-(Technical-Group)) - 13:30- 15:00 online - to do move one week?
 * Technical Group Meeting [Tuesday October 10th, 2023](wiki/Meeting-2023-10-10-(Technical-Group)) - 13:30- 15:00 online
 * Technical Group Meeting [Tuesday September 12th, 2023](wiki/Meeting-2023-09-12-(Technical-Group)) - 13:30- 15:00 online
 * TEKSI Service provider group Meeting [Tuesday August 29, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-08-29-(Service-Provider-Group)) - 08:00- 10:00 online
