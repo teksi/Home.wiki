@@ -41,27 +41,38 @@ TODO : Here comes a table with the different modules available, essential links 
 ## Meetings
 
 ### Planned
+* Board Meeting December 18th, 2023, online
 * Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully
+* Board Meeting November 21st, 2023, online
 * Journée romande de la géoinformation 2023, Lausanne, Tuesday November 14th, 2023
 * Technical Group Meeting [Tuesday November 14th, 2023](wiki/Meeting-2023-11-14-(Technical-Group)) - 13:30- 15:00 online - to do move one week?
+* Board Meeting November 3rd, 2023, Vevey
 * Technical Group Meeting [Tuesday October 10th, 2023](wiki/Meeting-2023-10-10-(Technical-Group)) - 13:30- 15:00 online
+* Board Meeting October 2nd, 2023, Berne
+* Board Meeting September 27h, 2023, online
 * Technical Group Meeting [Tuesday September 12th, 2023](wiki/Meeting-2023-09-12-(Technical-Group)) - 13:30- 15:00 online
+* Board Meeting August 31h, 2023, online
 * TEKSI Service provider group Meeting [Tuesday August 29, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-08-29-(Service-Provider-Group)) - 08:00- 10:00 online
 * Technical Group Meeting [Tuesday August 8th, 2023](wiki/Meeting-2023-08-08-(Technical-Group)) - 13:30- 15:00 online
 
 
 ### Past events (and protocols)
 2023
+* Board Meeting July 5th, 2023, online
+* Board Meeting Mai 19th, 2023, Lausanne
+* Board Meeting April 8th, 2023, online
 * [TEKSI Atelier national / User day](https://www.teksi.ch/atelier-nationale-teksi-save-the-date/), Tuesday June 13th, 2023, Pully
+* Technical Board Meeting Mai 12th, 2023, online
 * Technical Group Meeting [Tuesday Mai 9th, 2023](wiki/Meeting-2023-05-09-(Technical-Group)) - 13:30- 15:00 online
 * [Séance d'information TEKSI Mercredi 26 avril 2023](https://www.teksi.ch/9-novembre-2022-seance-dinformation-teksi/) de 10h00 à 12h00, Pully
 * Technical Group Meeting [Tuesday April 11th, 2023](wiki/Meeting-2023-04-11-(Technical-Group)) - 13:30- 15:00 online
+* Board Meeting April 24th, 2023, Morges
 * [TEKSI General Assembly 2023](https://www.teksi.ch/assemblee-generale-de-lassociation-teksi/), Wednesday March 15th, 2023, Pully
 * Technical Group Meeting [Tuesday March 14th, 2023](Meeting-2023-03-14-(Technical-Group)) - 13:30- 15:00 online
 * TEKSI Service provider group Meeting [Friday March 3, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-03-10-(Service-Provider-Group)) - 08:00- 10:00 online
 * TEKSI Service provider group Meeting [Tuesday January 24th, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-01-24(Service-Provider-Group)) - 10:00- 12:00 online
 * Technical Group Meeting [Tuesday January 10th, 2023](Meeting-2023-01-10-(Technical-Group)) - 13:30- 15:00 online
-* Technical Board Meeting Monday January 9th, 2023, Bern
+* Board Meeting Monday January 9th, 2023, Bern
 
 2022
 * Technical Group Meeting [Tuesday December 13th, 2022](wiki/Meeting-2022-12-13-(Technical-Group)) - 13:30- 15:00 online
