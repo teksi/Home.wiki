@@ -24,6 +24,14 @@ I want discuss some things about the new qgis-project for version 2020 next time
  - [ ] Translation-transifex: is there a way to reuse the actual translation-files
  - [ ] In transifex, we should not translate every value_en with value_de, because then also the fieldname in the value-list will translate and then you have two fields with value_de and in the attributeform there are English values… Don’t know if a solution on db-side is possible or in transifex (filter all fieldnames of vl_tables?)?
 
+ - [ ] Hardcodierte Lösungen ersetzten durch User-Präferenzen:
+z.B.: welche Ein- und Ausläufe werden beschriftet bei den _Labels Abwasserbauwerk (heute in FUNCTION: qgep_od.update_wastewater_structure_label definiert)
+Weitere Beispiele kommen mir gerade nicht in den Sinn.
+
+ - [ ] Noch eine Ergänzung für die Views: Der ganze Umgang mit SAA und PAA ist wegen der Kombination mit der Funktion_Hierarchisch ziemlich mühsam, man muss immer wieder diese Code-Werte für PAA in Filtern, Symbolisierungen etc. eingeben. Wenn in vw_qgep_reach ein berechnetes Feld _paa (resp. _pwwf) vorhanden wäre und dort einfach 0 und 1 oder true und false oder pwwf und swwf drinsteht, ob PAA oder SAA, dann würde das einiges an immer wiederkehrenden Aufwand in Symbolisierung, Abfragen etc vereinfachen.
+Analog wäre ein gleiches Feld im vw_wastewater_node und im  vw_qgep_wasterwater_structure zu berechnen.
+
+
 **Features review**
  - [x] xxx
 
