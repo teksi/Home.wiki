@@ -19,5 +19,4 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 **Diverse**
 
 Next meetings:
-November 14th conflicts with Journée romand de la géoinformation - move one week?
 [December 12th, 2023 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2023-12-12-(Technical-Group))
