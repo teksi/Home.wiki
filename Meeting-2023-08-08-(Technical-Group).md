@@ -31,6 +31,10 @@ Weitere Beispiele kommen mir gerade nicht in den Sinn.
  - [ ] Noch eine Ergänzung für die Views: Der ganze Umgang mit SAA und PAA ist wegen der Kombination mit der Funktion_Hierarchisch ziemlich mühsam, man muss immer wieder diese Code-Werte für PAA in Filtern, Symbolisierungen etc. eingeben. Wenn in vw_qgep_reach ein berechnetes Feld _paa (resp. _pwwf) vorhanden wäre und dort einfach 0 und 1 oder true und false oder pwwf und swwf drinsteht, ob PAA oder SAA, dann würde das einiges an immer wiederkehrenden Aufwand in Symbolisierung, Abfragen etc vereinfachen.
 Analog wäre ein gleiches Feld im vw_wastewater_node und im  vw_qgep_wasterwater_structure zu berechnen.
 
+-	In vw_qgep_reach / rp_from_fk_wastewater_networkelement was the constraint "not null" selected. The effect is not, that there has to be a value in this field, but that in the attributform is always some value shown – also if there is NULL in this attribute. This "not null" cannot be selected for fields with Beziehungsreferenz. Is this a QGIS-Bug?.
+-	For the fk_owner, fk_dataowner, fk_provider and fk_operator -fields is a relation defined to a lot of tables in the project so the user can choose from a list of organisations. If we define this fk-fields not as Beziehungsreferenz, but as Wertbeziehung (the same we do with all valuelist's), we can no longer add an organization from within another table, but we do not have to create all these relations in the project. We must create the organisations from the vw_organisation – layer (that supports the subclasses).
+
+
 
 **Features review**
  - [x] xxx
