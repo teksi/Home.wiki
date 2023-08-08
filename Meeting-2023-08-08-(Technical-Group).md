@@ -37,7 +37,8 @@ Analog wäre ein gleiches Feld im vw_wastewater_node und im  vw_qgep_wasterwater
 
 
 **Features review**
- - [x] xxx
+ - [ ] VSA-DSS Import / Export - Integration of suggested configuration window needs external support. Current final version is available for integration https://github.com/QGEP/qgepqwat2ili/pull/108
+- [ ] one conflict with qwat test data errors (changes with fk_distributor) has to be solved in the CI: see e.g. https://github.com/QGEP/qgepqwat2ili/actions/runs/5669859768/job/15363507536?pr=108
 
 **Sustainability review**
 
