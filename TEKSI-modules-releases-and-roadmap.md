@@ -4,16 +4,16 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 
 **Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
 
-| Version      | Date       |Major / Minor |Based on QGIS version|Based on postgres version |
-|--------------|------------|--------------|---------------------|--------------------------|
-| 2023.0       | 31.03.2023 | **Major**    | 3.28.4              |postgres 14               |
-| 2023.1       | 31.08.2023 | Minor        | 3.32.1              |postgres 14               |
-| 2023.2       | 30.11.2023 | Minor        | 3.34.1              |postgres 15               |
-|--------------|------------|--------------|---------------------|--------------------------|
-| 2024.0       | 31.03.2024 | **Major**    | 3.34.4              |postgres 15               |
-| 2024.1       | 31.08.2024 | Minor        | 3.38.1              |postgres 15               |
-| 2024.2       | 30.11.2024 | Minor        | 3.40.1              |postgres 15               |
-|--------------|------------|--------------|---------------------|--------------------------|
+| Version      | Date       |Major / Minor |Based on QGIS version|Based on postgres version |Based on postgis version  |
+|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+| 2023.0       | 31.03.2023 | **Major**    | 3.28.4              |postgres 14               |postgis 3.2               |
+| 2023.1       | 31.08.2023 | Minor        | 3.32.1              |postgres 14               |postgis 3.2               |
+| 2023.2       | 30.11.2023 | Minor        | 3.34.1              |postgres 15               |postgis 3.2               |
+|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+| 2024.0       | 31.03.2024 | **Major**    | 3.34.4              |postgres 15               |postgis 3.3               |
+| 2024.1       | 31.08.2024 | Minor        | 3.38.1              |postgres 15               |postgis 3.3               |
+| 2024.2       | 30.11.2024 | Minor        | 3.40.1              |postgres 15               |postgis 3.3               |
+|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
 
 # TEKSI modules support policy
 
