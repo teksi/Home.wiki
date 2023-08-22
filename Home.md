@@ -27,6 +27,7 @@ And about QGIS :
 * [Meetings](https://github.com/teksi/Home/wiki#meetings)
 * [Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
 * [Features development list](https://github.com/orgs/teksi/projects/2/views/7)
+* [Developer Guide](https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide)
 * [Bug fixes list](https://github.com/orgs/teksi/projects/2/views/8)
 * [QGIS CH Organisation](https://www.qgis.ch/) 
 
