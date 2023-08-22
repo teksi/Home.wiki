@@ -17,3 +17,12 @@ TODO
 
 ## Development support
 
+TODO
+
+## Documentation support
+
+TODO
+
+## Translation support
+
+TODO, actual translation tool used is Transifex.
