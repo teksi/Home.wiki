@@ -23,7 +23,7 @@ The .qgs project is configured with recent functionnalities developped and avail
 
 Guidelines around QGIS project choices are available here (TBD)
 
-## QGIS plugin
+## Module specific QGIS plugin
 
 Files are stored in the **plugin/** folder.
 
