@@ -2,6 +2,9 @@
 
 We want TEKSI modules to be technically as similar and simple as possible to avoid extra maintenance and high development costs. This Guide is meant to list mandatory elements and architecture choices for TEKSI modules.
 
+## Development process
+We rely on similar git based development process as QGIS, see https://docs.qgis.org/latest/en/docs/developers_guide/git.html# for more informations about how to contribute using git.
+
 ## Modules
 
 * TEKSI wastewater : under development (actual state is QGEP project : )
