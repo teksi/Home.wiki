@@ -18,6 +18,28 @@ Files are stored in the **datamodel/** folder.
 
 Guidelines around datamodel choices are available here (TBD)
 
+### Schemas
+
+TEKSI datamodels are organized with different schemas simplifying comprehension, rights management and development.
+
+* xx_od : Ordinary data / Main objects of the concerned infrastructure
+* xx_vl : Value lists / 
+* xx_app : Application / necessary functions and mechanics
+* xx_export : Export
+* xx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
+* xx_custom : custom being any extension name (ex. ww_swmm) of the actual datamodel for any extension need
+
+### Value list
+
+A value list table is usually defined as :
+
+* id / primary key
+* code / code for norm correspondance
+* value_en / english value
+* value_short_en / english short value
+* description_en / 
+* active / a boolean (true or false) to activate / deactivate a value usage
+
 ## QGIS project
 
 The .qgs project and related files are stored in the **project/** folder.
