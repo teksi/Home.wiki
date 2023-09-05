@@ -22,12 +22,12 @@ Guidelines around datamodel choices are available here (TBD)
 
 TEKSI datamodels are organized with different schemas simplifying comprehension, rights management and development.
 
-* xxx_od : Ordinary data / Main objects of the concerned infrastructure
-* xxx_vl : Value lists / 
-* xxx_app : Application / necessary functions and mechanics
-* xxx_export : Export
-* xxx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
-* xxx_custom : custom being any extension name (ex. ww_swmm) of the actual datamodel for any extension need
+* xxm_od : Ordinary data / Main objects of the concerned infrastructure
+* xxm_vl : Value lists / 
+* xxm_app : Application / necessary functions and mechanics
+* xxm_export : Export
+* xxm_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
+* xxm_custom : custom being any extension name (ex. ww_swmm) of the actual datamodel for any extension need
 
 ### Value list
 
