@@ -52,7 +52,7 @@ TODO : Here comes a table with the different modules available, essential links 
 * Technical Group Meeting [Tuesday October 10th, 2023](wiki/Meeting-2023-10-10-(Technical-Group)) - 13:30- 15:00 online
 * Board Meeting October 2nd, 2023, Berne
 * Board Meeting September 27h, 2023, online
-* Technical Group Meeting [Tuesday September 12th, 2023](wiki/Meeting-2023-09-12-(Technical-Group)) - 13:30- 15:00 online
+* Technical Group Meeting [Tuesday September 26th, 2023](wiki/Meeting-2023-09-26-(Technical-Group)) - 13:30- 15:30 online
 * Board Meeting August 31h, 2023, online
 * TEKSI Service provider group Meeting [Tuesday August 29, 2023](https://github.com/teksi/Home/wiki/Meeting-2023-08-29-(Service-Provider-Group)) - 08:00- 10:00 online
 * Technical Group Meeting [Tuesday August 8th, 2023](wiki/Meeting-2023-08-08-(Technical-Group)) - 13:30- 15:00 online
