@@ -27,4 +27,4 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
  - [ ] Involve more contributions from Providers and TEKSI actors, especially on the knowledge of the TEKSI GitHub environment
 
 Next meetings:
-[October 10th, 2023 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2023-10-10-(Technical-Group))
+[October 17th, 2023 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2023-10-17-(Technical-Group))
