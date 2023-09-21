@@ -56,7 +56,7 @@ Edition views are stored in the xxm_app schema.
 Export views are stored in the xxm_export schema.
 Custom or extension specific views are stored in the xxm_custom/xxm_extension schema.
 
-[!WARNING]
+**Warning :**
 We strongly discourage users to create views referencing other views. This can lead to overly complicated upgrades when dealing with datamodel alterations.
 
 ## QGIS project
@@ -76,4 +76,3 @@ Guidelines around QGIS plugin choices are available here (TBD)
 ## Releases and CI/CD
 
 Any module used in production should have a tagged version (Release) which is identified by a release number. Numbering should be set in a similar way for all modules. As a matter of code quality assessment, a continuous integration (CI) process should conduct proper testing before getting into a continuous deployment (CD) process.
-
