@@ -14,9 +14,15 @@ We rely on similar git based development process as QGIS, see https://docs.qgis.
 
 The datamodel is based on SQL implementation on recent versions of postgreSQL / postgis.
 
+The datamodel structure uses English terms.
+
 Files are stored in the **datamodel/** folder.
 
 Guidelines around datamodel choices are available here (TBD)
+
+### Datamodel Generation
+
+How is the datamodel generated? (TBD)
 
 ### Schemas
 
@@ -43,6 +49,15 @@ A value list table is usually defined as :
 * active / a boolean (true or false) to activate / deactivate a value usage
 
 Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> manhole_material
+
+### Views
+
+Edition views are stored in the xxm_app schema.
+Export views are stored in the xxm_export schema.
+Custom or extension specific views are stored in the xxm_custom/xxm_extension schema.
+
+[!WARNING]
+We strongly discourage users to create views referencing other views. This can lead to overly complicated upgrades when dealing with datamodel alterations.
 
 ## QGIS project
 
