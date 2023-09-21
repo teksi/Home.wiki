@@ -34,10 +34,12 @@ TEKSI datamodels are organized with different schemas simplifying comprehension,
 A value list table is usually defined as :
 
 * id / primary key
-* code / code for norm correspondance
+* code / unique integer
+* normcode / code for norm correspondance
 * value_en / english value
 * value_short_en / english short value
 * description_en / description of the attribute value
+* value_*, value_short_* and description_* for additional languages
 * active / a boolean (true or false) to activate / deactivate a value usage
 
 ## QGIS project
