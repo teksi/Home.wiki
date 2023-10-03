@@ -35,6 +35,24 @@ TEKSI datamodels are organized with different schemas simplifying comprehension,
 * txx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
 * txx_custom : custom being any extension name (ex. ww_swmm) of the actual datamodel for any extension need
 
+### Tables
+
+The Tables display the relational version of the INTERLIS datamodel of the corresponding technical organisation (e.g. VSA, SVGW, ...) for this module
+
+Attribute name are in English.
+
+Primary key attribute: obj_id with DEFAULT to generate_oid function
+
+Definition: `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('table_name_prefix'::text, 'table_name'::text),`
+
+table_name_prefix: e.g. '`txx_od`'
+
+table_name: e.g `access_aid`
+
+Example:
+`obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('tww_od'::text, 'access_aid'::text),`
+
+
 ### Value list
 
 A value list table is usually defined as :
