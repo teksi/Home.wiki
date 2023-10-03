@@ -41,7 +41,7 @@ The Tables display the relational version of the INTERLIS datamodel of the corre
 
 Attribute name are in English.
 
-Primary key attribute: obj_id with DEFAULT to generate_oid function
+#### Primary key attribute: obj_id with DEFAULT to generate_oid function
 
 Definition: `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('table_name_prefix'::text, 'table_name'::text),`
 
@@ -51,6 +51,28 @@ table_name: e.g `access_aid`
 
 Example:
 `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('tww_od'::text, 'access_aid'::text),`
+
+#### Table constraints
+* For obj_ids: `CONSTRAINT pkey_qgep_od_access_aid_obj_id PRIMARY KEY (obj_id),`
+* For value list relations:
+`CONSTRAINT fkey_vl_access_aid_kind FOREIGN KEY (kind)`
+
+`        REFERENCES qgep_vl.access_aid_kind (code) MATCH SIMPLE`
+
+`        ON UPDATE RESTRICT`
+
+`        ON DELETE RESTRICT,`
+
+* For superclas relation oorel (if exists)
+Exmaple: superclass of access_aid is structure_part
+
+`    CONSTRAINT oorel_od_access_aid_structure_part FOREIGN KEY (obj_id)`
+
+`        REFERENCES qgep_od.structure_part (obj_id) MATCH SIMPLE`
+
+`        ON UPDATE CASCADE`
+
+`        ON DELETE CASCADE`
 
 
 ### Value list
