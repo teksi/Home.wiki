@@ -66,6 +66,9 @@ The .qgs project and related files are stored in the **project/** folder.
 The .qgs project is configured with recent functionnalities developped and available on 
 
 Guidelines around QGIS project choices are available here (TBD)
+* naming convention for qgis relations
+* naming conventions for calculated fields
+*...
 
 ## Module specific QGIS plugin
 
