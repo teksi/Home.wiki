@@ -28,12 +28,12 @@ How is the datamodel generated? (TBD)
 
 TEKSI datamodels are organized with different schemas simplifying comprehension, rights management and development.
 
-* xxm_od : Ordinary data / Main objects of the concerned infrastructure
-* xxm_vl : Value lists / 
-* xxm_app : Application / necessary functions and mechanics
-* xxm_export : Export
-* xxm_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
-* xxm_custom : custom being any extension name (ex. ww_swmm) of the actual datamodel for any extension need
+* txx_od : Ordinary data / Main objects of the concerned infrastructure
+* txx_vl : Value lists / 
+* txx_app : Application / necessary functions and mechanics
+* txx_export : Export
+* txx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
+* txx_custom : custom being any extension name (ex. ww_swmm) of the actual datamodel for any extension need
 
 ### Value list
 
