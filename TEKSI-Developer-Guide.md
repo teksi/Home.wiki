@@ -43,6 +43,10 @@ Attribute name are in English.
 
 #### Primary key attribute: obj_id with DEFAULT to generate_oid function
 
+TEKSI uses STANDARDOID with prefix (8 characters) and postfix (8 characters) as defined in INTERLIS.
+
+The prefix is maintained in the txx_sys.prefix table
+
 Definition: `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('table_name_prefix'::text, 'table_name'::text),`
 
 table_name_prefix: e.g. '`txx_od`'
