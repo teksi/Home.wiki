@@ -53,11 +53,12 @@ Example:
 `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('tww_od'::text, 'access_aid'::text),`
 
 #### Table constraints
-* For obj_ids: `CONSTRAINT pkey_qgep_od_access_aid_obj_id PRIMARY KEY (obj_id),`
-* For value list relations:
+* For obj_ids pkey_tww_od_*: `CONSTRAINT pkey_tww_od_access_aid_obj_id PRIMARY KEY (obj_id),`
+
+* For value list relations fk_vl_*:
 `CONSTRAINT fkey_vl_access_aid_kind FOREIGN KEY (kind)`
 
-`        REFERENCES qgep_vl.access_aid_kind (code) MATCH SIMPLE`
+`        REFERENCES tww_vl.access_aid_kind (code) MATCH SIMPLE`
 
 `        ON UPDATE RESTRICT`
 
@@ -68,11 +69,23 @@ Exmaple: superclass of access_aid is structure_part
 
 `    CONSTRAINT oorel_od_access_aid_structure_part FOREIGN KEY (obj_id)`
 
-`        REFERENCES qgep_od.structure_part (obj_id) MATCH SIMPLE`
+`        REFERENCES tww_od.structure_part (obj_id) MATCH SIMPLE`
 
 `        ON UPDATE CASCADE`
 
 `        ON DELETE CASCADE`
+
+#### Subclass Table trigger update_last_modified_*
+
+`CREATE TRIGGER update_last_modified_access_aid`
+
+`    BEFORE INSERT OR UPDATE `
+
+`    ON tww_od.access_aid`
+
+`    FOR EACH ROW`
+
+`    EXECUTE FUNCTION qgep_sys.update_last_modified_parent('tww_od.structure_part');`
 
 
 ### Value list
