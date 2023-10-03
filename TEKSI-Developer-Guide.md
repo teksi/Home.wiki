@@ -48,7 +48,7 @@ A value list table is usually defined as :
 * value_\*, value_short_\* and description_\* for additional languages
 * active / a boolean (true or false) to activate / deactivate a value usage
 
-Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> manhole_material
+Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> `manhole_material`
 
 ### Views
 
