@@ -15,10 +15,6 @@ Get in touch with us and join the association by [clicking here](https://www.tek
 
 TODO
 
-## Development support
-
-TODO
-
 ## Documentation support
 
 TODO
@@ -26,3 +22,11 @@ TODO
 ## Translation support
 
 TODO, actual translation tool used is Transifex.
+
+## Bug report (Signal bugs and help fix theses)
+
+TODO
+
+## Development support
+
+TODO
