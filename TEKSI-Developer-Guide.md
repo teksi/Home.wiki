@@ -112,6 +112,9 @@ A value list table is usually defined as :
 
 Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> `manhole_material`
 
+Based on tww_sys.value_list_base
+
+
 ### Views
 
 Edition views are stored in the xxm_app schema.
@@ -120,6 +123,10 @@ Custom or extension specific views are stored in the xxm_custom/xxm_extension sc
 
 **Warning :**
 We strongly discourage users to create views referencing other views. This can lead to overly complicated upgrades when dealing with datamodel alterations.
+
+## Functions
+
+## Triggers
 
 ## QGIS project
 **Note :**
