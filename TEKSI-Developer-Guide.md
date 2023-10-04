@@ -31,9 +31,10 @@ TEKSI datamodels are organized with different schemas simplifying comprehension,
 * txx_od : Ordinary data / Main objects of the concerned infrastructure
 * txx_vl : Value lists / 
 * txx_app : Application / necessary functions and mechanics
+* txx_import : Import
 * txx_export : Export
 * txx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
-* txx_custom : custom being any extension name (ex. ww_swmm) of the actual datamodel for any extension need
+* txx_custom : custom being any extension name (ex. tww_swmm) of the actual datamodel for any extension need
 
 ### Tables
 
@@ -55,6 +56,10 @@ table_name: e.g `access_aid`
 
 Example:
 `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('tww_od'::text, 'access_aid'::text),`
+
+#### Custom fields
+
+#### DB calculated fields
 
 #### Table constraints
 * For obj_ids pkey_tww_od_*: `CONSTRAINT pkey_tww_od_access_aid_obj_id PRIMARY KEY (obj_id),`
@@ -117,6 +122,8 @@ Custom or extension specific views are stored in the xxm_custom/xxm_extension sc
 We strongly discourage users to create views referencing other views. This can lead to overly complicated upgrades when dealing with datamodel alterations.
 
 ## QGIS project
+**Note :**
+Always use [Trackable QGIS Project Plugin](https://plugins.qgis.org/plugins/trackable_project_files/) to develope QGIS projects - so the file is human readable.
 
 The .qgs project and related files are stored in the **project/** folder.
 
@@ -125,13 +132,31 @@ The .qgs project is configured with recent functionnalities developped and avail
 Guidelines around QGIS project choices are available here (TBD)
 * naming convention for qgis relations
 * naming conventions for calculated fields
-*...
+* naming conventions on views?
+* project variables $variables
+* views for subclasses - type attribute
+* Map templates
+* QGIS calculated fields
+* How to deal with custom symbologies
+* See also https://github.com/QGEP/QGEP/issues/772
+* ...
+
+Background maps
+-> swiss locator maps
+WMS / WMTS
+
+Custom background maps
+-> orthophoto / city plans / cadastral data
+Vector / WFS / WMS / WMTS
+
 
 ## Module specific QGIS plugin
 
 Files are stored in the **plugin/** folder.
 
 Guidelines around QGIS plugin choices are available here (TBD)
+* Swisslocator plugin
+* QGIS trackable plugin
 
 ## Releases and CI/CD
 
