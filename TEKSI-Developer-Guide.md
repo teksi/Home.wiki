@@ -60,6 +60,7 @@ Example:
 #### Custom fields
 
 #### DB calculated fields
+* Fieldname starts with `_`: e.g. `_width`
 
 #### Table constraints
 * For obj_ids pkey_tww_od_*: `CONSTRAINT pkey_tww_od_access_aid_obj_id PRIMARY KEY (obj_id),`
@@ -112,6 +113,10 @@ A value list table is usually defined as :
 
 Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> `manhole_material`
 
+**To discuss:**
+vl_table-names with a prefix. In the old version, the prefix 'vl_' is manually defined in the project :-( -> vl_manhole_material.
+Because there are a lot of vl_tables in the project, you have to scroll a lot to the vw_* tables. Suggestion: use 'zvl_' as prefix for vl_tables. 
+
 Based on tww_sys.value_list_base
 
 
@@ -138,8 +143,9 @@ The .qgs project is configured with recent functionnalities developped and avail
 
 Guidelines around QGIS project choices are available here (TBD)
 * naming convention for qgis relations
+* use relations only, if they are necessary (e.g. to create a connection to a record on the map). Otherwise use "Wertbeziehung", e.g. for vl-tables, attribut "owner", "dataowner" etc.
 * naming conventions for calculated fields
-* naming conventions on views?
+* naming conventions on views? Should be defined under 'views'?
 * project variables $variables
 * views for subclasses - type attribute
 * Map templates
@@ -153,8 +159,10 @@ Background maps
 WMS / WMTS
 
 Custom background maps
--> orthophoto / city plans / cadastral data
-Vector / WFS / WMS / WMTS
+(-> orthophoto / city plans / cadastral data
+Vector / WFS / WMS / WMTS)
+
+It is so easy to define userspecific backgroundmaps as qlr-file and then just drag this qlr in the project. In the project is therefor just a simple WMS-layer. qlr-example externally.
 
 
 ## Module specific QGIS plugin
