@@ -146,7 +146,7 @@ Guidelines around QGIS project choices are available here (TBD)
 * use relations only, if they are necessary (e.g. to create a connection to a record on the map). Otherwise use "Wertbeziehung", e.g. for vl-tables, attribut "owner", "dataowner" etc.
 * naming conventions for calculated fields
 * naming conventions on views? Should be defined under 'views'?
-* project variables $variables
+* project variables $variables: naming convention: tww_*
 * views for subclasses - type attribute
 * Map templates
 * QGIS calculated fields
