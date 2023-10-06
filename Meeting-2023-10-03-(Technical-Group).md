@@ -31,7 +31,7 @@ Pull requests for a next 1.6.1 release are ready. Release is needed quickly as I
 
 ## Sustainability review
 
- - [x] Developper's Guide : https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide - first draft from Arnaud has been updated by Stefan. Short review and adding of additional topics. Should be continually extended during VSA-DSS 2020 adaption project. Relevant points for Distant heating module project are already there and can be referenced in project description.
+ - [x] Developper's Guide : https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide - first draft from APMhas been extend by SB. Short review and adding of additional topics. Should be continually extended during VSA-DSS 2020 adaption project. Relevant points for Distant heating module project are already there and can be referenced in project description.
  - [x] Modules renaming : https://github.com/orgs/teksi/discussions/90 - discussed an defined as binding for Developers guide.
  - [x] Contributor's Guide : https://github.com/teksi/Home/wiki/TEKSI-Contributor-Guide - short presentation and review. Dito.
 
