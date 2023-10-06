@@ -17,8 +17,14 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sut
 
 ### Distance heating module:
  - [x] Distance heating : Project definition by JD has been handed in to the board
- - [ ] Board request : Review points 1-4 of Distance heating project definition and give a feedback to JD.
- - [x] Discussion about which classes are minimum need as described 
+ - [x] Board request : Review points 1 Obtenir un guide de développement officiel pour un module TEKSI , 2 Analyser le modèle de données MDD TEKSI-CAD, 3 Ouvrir un espace de travail GITHUB pour le module TEKSI-CAD and 4 Déterminer le modèle de licence Open Source du module TEKSI-CAD of Distance heating project definition and give a feedback to JD. 
+ - [x] Discussion about which classes from SIA405 model are minimum need: Ouvrages, Cable and Point de cable (Fernwirkkabel). Discussion about whether Trace is also needed. SG states, that this is also discussed in a technical group of the canton Lucerne (raumdatenpool), but no conclusion yet - keep in contact.
+- [] Developers guide (point 1) see https://github.com/orgs/teksi/discussions/90 and https://github.com/orgs/teksi/discussions/93
+- [] SB will make a proof of concept sql create for these classes -> 2. Groupe de travail should make analysis of difference using the object catalog from SIA405, Merkblatt 2015
+- [] APM will work on 3
+
+![diagramm_des_classes_CAD](https://github.com/teksi/Home/assets/1265865/78f76801-511e-4080-8648-14f594c3d3a1)
+
 
 ## Features review
 
