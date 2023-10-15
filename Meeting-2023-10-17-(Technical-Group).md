@@ -13,7 +13,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
  - [x] xxx
 
 **Sustainability review**
-
+ - Developers guide: Define https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#custom-fields and suggestion for https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#value-list
  - [ ] update on project
 
 **Diverse**
