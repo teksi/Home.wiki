@@ -59,6 +59,8 @@ Example:
 
 #### Custom fields
 
+* to define
+
 #### DB calculated fields
 * Fieldname starts with `_`: e.g. `_width`
 
@@ -112,6 +114,8 @@ A value list table is usually defined as :
 * active / a boolean (true or false) to activate / deactivate a value usage
 
 Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> `manhole_material`
+
+TEKSI wastewater: These value lists are defined in the VSA-DSS datamodel. Do not change!
 
 **To discuss:**
 vl_table-names with a prefix. In the old version, the prefix 'vl_' is manually defined in the project :-( -> vl_manhole_material.
