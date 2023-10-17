@@ -18,7 +18,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
  - [ ] update on project (AP) - Integration infrastructure github
 
 **Diverse**
- - By when will TEKSI wastewater version 1.6.1 be implemented? (SG)
+ - By when will TEKSI wastewater version 1.6.1 be implemented? (SG): End of October review pull request by opengis, at November meeting available for testing. Feedbacks till end of November. Provide Release for begin December 2023.
  - [[QGEP/QGEP] Relation Reference vs Value Relation and speed (Discussion #836)](https://github.com/QGEP/QGEP/discussions/836) (UK)
 
 Next meetings:
