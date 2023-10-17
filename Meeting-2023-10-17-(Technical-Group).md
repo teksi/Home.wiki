@@ -16,11 +16,9 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sut
 **Sustainability review**
  - Developers guide: 
     * Define https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#custom-fields - There is a definition for calculated fields (_ added in front). This is missing for custom-fields: We have a convention in QGEP (https://qgep.github.io/docs/admin-guide/db-customization/index.html#adding-fields) with usr_*
-    * and suggestion for https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#value-list : Different options were discussed whether value list tables should get a vl prefix again, so they can be found more easily in the relation tool. And / or if od prefix has to be added manually also. And which views should get a vw_prefix - all or just the ones that or not sub/superclass views. And other suggestion is to improve the relation tool and make a search field as in the search menu of QGIS where you can just start typing. This would be an approach that not only solves the current work of UK - but is a long term improvement for all QGIS users.
+    * and suggestion for https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#value-list : Different options were discussed whether value list tables should get a vl prefix again, so they can be found more easily in the relation tool. And / or if od prefix has to be added manually also. And which views should get a vw_prefix - all or just the ones that or not sub/superclass views. And other suggestion is to improve the relation tool and make a search field as in the search menu of QGIS where you can just start typing. This would be an approach that not only solves the current work of UK - but is a long term improvement for all QGIS users. Use same fonctionality as QGIS search field:
 
-add image
-
-
+![search_field_qgis](https://github.com/teksi/Home/assets/1265865/d7673a35-1ec6-4f13-90b3-eca4e28b2c38)
 
  - [x] update on project (AP) - Integration infrastructure github for new developments is www.github.com/teksi -> wastewater. Current version stays on www.github.com/qgep
 
