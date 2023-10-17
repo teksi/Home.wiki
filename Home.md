@@ -47,7 +47,7 @@ TODO : Here comes a table with the different modules available, essential links 
 * Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully
 * Board Meeting November 21st, 2023, online
 * Journée romande de la géoinformation 2023, Lausanne, Tuesday November 14th, 2023
-* Technical Group Meeting [Tuesday November 7th, 2023](wiki/Meeting-2023-11-14-(Technical-Group)) - 13:30- 15:00 online - moved one week earlier.
+* Technical Group Meeting [Tuesday November 7th, 2023](wiki/Meeting-2023-11-07-(Technical-Group)) - 13:30- 15:00 online - moved one week earlier.
 * Board Meeting November 3rd, 2023, Vevey
 * Technical Group Meeting [Tuesday October 17th, 2023](wiki/Meeting-2023-10-17-(Technical-Group)) - 13:30- 15:00 online
 
