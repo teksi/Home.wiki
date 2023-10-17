@@ -58,10 +58,10 @@ Example:
 `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('tww_od'::text, 'access_aid'::text),`
 
 #### Custom fields
-**to define**
-* take convention from qgep with `usr_*` ? https://qgep.github.io/docs/admin-guide/db-customization/index.html#adding-fields
-* how to name additional fields that support the TEKSI functionality, but are not calculated? teksi_*
-* how to name additional classes that are not the current release of VSA-DSS. E.g. class _aquifier that is still needed from the 2015 model? Should it be dss2015_aquifier instead?
+_**to define**_
+_* take convention from qgep with `usr_*` ? https://qgep.github.io/docs/admin-guide/db-customization/index.html#adding-fields_
+_* how to name additional fields that support the TEKSI functionality, but are not calculated? teksi_*_
+_* how to name additional classes that are not the current release of VSA-DSS. E.g. class _aquifier that is still needed from the 2015 model? Should it be dss2015_aquifier instead?_
 
 #### DB calculated fields
 * Fieldname starts with `_`: e.g. `_width`
@@ -115,15 +115,17 @@ A value list table is usually defined as :
 * value_\*, value_short_\* and description_\* for additional languages
 * active / a boolean (true or false) to activate / deactivate a value usage
 
+Based on tww_sys.value_list_base
+
 Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> `manhole_material`
 
 TEKSI wastewater: These value lists are defined in the VSA-DSS datamodel. Do not change!
 
-**To discuss:**
-vl_table-names with a prefix. In the old version, the prefix 'vl_' is manually defined in the project :-( -> vl_manhole_material.
-Because there are a lot of vl_tables in the project, you have to scroll a lot to the vw_* tables. Suggestion: use 'zvl_' as prefix for vl_tables. 
+_**To discuss:**_
+_vl_table-names with a prefix. In the old version, the prefix 'vl_' is manually defined in the project :-( -> vl_manhole_material._
+_Because there are a lot of vl_tables in the project, you have to scroll a lot to the vw_* tables. Suggestion: use 'zvl_' as prefix for vl_tables. _
 
-Based on tww_sys.value_list_base
+
 
 
 ### Views
