@@ -1,13 +1,12 @@
 Time: 13:30 - 14:30
 Place: Online
 
-Coordination:
-Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
+Present: Arnaud Poncet-Montanges (Technical Group Secretary) (APM), Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG) (SG), Stefan Burckhardt, Jean-Pierre Dupuy (Morges) (JD), 
 
-Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG) (SG), Stefan Burckhardt, Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 
-**Agenda - please add your topics**
+**Meeting notes**
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption (APM)
