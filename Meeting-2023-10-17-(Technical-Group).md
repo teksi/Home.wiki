@@ -30,4 +30,5 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sut
 Next meetings:
 
 November meeting conflicts with Journée romand de la géoinformation 14.11.2023 - move to [7.11.2023](https://github.com/teksi/Home/wiki/Meeting-2023-11-07-(Technical-Group)) instead.
+
 [December 12th, 2023 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2023-12-12-(Technical-Group))
