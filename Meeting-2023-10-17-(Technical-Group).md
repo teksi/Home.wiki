@@ -2,7 +2,7 @@ Time: 13:30 - 14:30
 Place: Online
 
 Coordination:
-Arnaud Poncet-Montanges (Technical Group Secretary)
+Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
 Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG) (SG), Stefan Burckhardt, Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
@@ -10,7 +10,8 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 **Agenda - please add your topics**
 
 **Features review**
- - [ ] Update on VSA-DSS 2020 Adaption (AP)
+ - [ ] Update on VSA-DSS 2020 Adaption (APM)
+ - [ ] Update on different PR in progress (APM)
 
 **Sustainability review**
  - Developers guide: Define https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#custom-fields and suggestion for https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#value-list
