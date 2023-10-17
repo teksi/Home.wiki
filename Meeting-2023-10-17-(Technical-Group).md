@@ -9,9 +9,10 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sut
 **Meeting notes**
 
 **Features review**
- - [x] Update on VSA-DSS 2020 Adaption (APM): Project hast started. Model part by Stefan is finished in a version so that opengis can take over. Project adaption was moved after part of opengis.
- - [x] Update on different PR for 1.6.1 release in progress (APM): Adaptions to Datamodel 2015 for release 1.6.1 has been pushed and can be downloaded in the datamodel tool in the Master selection. For the plugin part a review by opengis is planned.
- - [x] The technical group decides on the following release timetable: Review by opengis till end of October. Testing release available on November 6th, so planning for testing in November can be done by the technical group, Final release 1. December 2023.
+ - Update on VSA-DSS 2020 Adaption (APM): Project hast started. Model part by Stefan is finished in a version so that opengis can take over. Project adaption was moved after part of opengis.
+ - Update on different PR for 1.6.1 release in progress (APM): Adaptions to Datamodel 2015 for release 1.6.1 has been pushed and can be downloaded in the datamodel tool in the Master selection. For the plugin and qgepqwat2ili part a review by opengis is planned.
+ - The technical group decides on the following release timetable: Review by opengis till end of October. Testing release available on November 6th, so planning for testing in November can be done by the technical group, Final release 1. December 2023.
+ - All [datamodel pull request](https://github.com/QGEP/datamodel/pulls) should be integrated except: https://github.com/QGEP/datamodel/pull/219 (move to teksi wastewater). All non-outdate pull requests from qgepqwat2ili (https://github.com/QGEP/qgepqwat2ili/pulls) and the needed plugin adaption (https://github.com/QGEP/qgepplugin/pull/97)
 
 **Sustainability review**
  - Developers guide: 
