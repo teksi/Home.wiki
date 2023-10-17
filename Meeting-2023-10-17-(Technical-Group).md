@@ -10,14 +10,15 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 **Agenda - please add your topics**
 
 **Features review**
- - [x] xxx
+ - [ ] Update on VSA-DSS 2020 Adaption (AP)
 
 **Sustainability review**
  - Developers guide: Define https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#custom-fields and suggestion for https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#value-list
- - [ ] update on project
+ - [ ] update on project (AP) - Integration infrastructure github
 
 **Diverse**
  - By when will TEKSI wastewater version 1.6.1 be implemented? (SG)
+ - [[QGEP/QGEP] Relation Reference vs Value Relation and speed (Discussion #836)](https://github.com/QGEP/QGEP/discussions/836) (UK)
 
 Next meetings:
 November meeting conflicts with Journée romand de la géoinformation 14.11.2023 - move one week? 
