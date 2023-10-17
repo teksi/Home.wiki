@@ -58,8 +58,10 @@ Example:
 `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('tww_od'::text, 'access_aid'::text),`
 
 #### Custom fields
-
-* to define
+**to define**
+* take convention from qgep with `usr_*` ? https://qgep.github.io/docs/admin-guide/db-customization/index.html#adding-fields
+* how to name additional fields that support the TEKSI functionality, but are not calculated? teksi_*
+* how to name additional classes that are not the current release of VSA-DSS. E.g. class _aquifier that is still needed from the 2015 model? Should it be dss2015_aquifier instead?
 
 #### DB calculated fields
 * Fieldname starts with `_`: e.g. `_width`
