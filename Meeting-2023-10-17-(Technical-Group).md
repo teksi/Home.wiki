@@ -10,10 +10,18 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sut
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption (APM): Project hast started. Model part by Stefan is finished in a version so that opengis can take over. Project adaption was moved after part of opengis.
- - [ ] Update on different PR in progress (APM): Adaptions to Datamodel 2015 for release 1.6.1 has been pushed and can be downloaded in the datamodel tool in the Master selection. For the plugin part a review by opengis is planned.
+ - [ ] Update on different PR for 1.6.1 release in progress (APM): Adaptions to Datamodel 2015 for release 1.6.1 has been pushed and can be downloaded in the datamodel tool in the Master selection. For the plugin part a review by opengis is planned.
+ - [ ] The technical group decides on the following release timetable: Review by opengis till end of October. Testing release available on November 6th, so planning for testing in November can be done by the technical group, Final release 1. December 2023.
 
 **Sustainability review**
- - Developers guide: Define https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#custom-fields and suggestion for https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#value-list
+ - Developers guide: 
+    * Define https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#custom-fields - There is a definition for calculated fields (_ added in front). This is missing for custom-fields: We have a convention in QGEP (https://qgep.github.io/docs/admin-guide/db-customization/index.html#adding-fields) with usr_*
+    * and suggestion for https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#value-list : Different options were discussed whether value list tables should get a vl prefix again, so they can be found more easily in the relation tool. And / or if od prefix has to be added manually also. And which views should get a vw_prefix - all or just the ones that or not sub/superclass views. And other suggestion is to improve the relation tool and make a search field as in the search menu of QGIS where you can just start typing. This would be an approach that not only solves the current work of UK - but is a long term improvement for all QGIS users.
+
+add image
+
+
+
  - [ ] update on project (AP) - Integration infrastructure github
 
 **Diverse**
