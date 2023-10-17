@@ -17,8 +17,9 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sut
  - [ ] update on project (AP) - Integration infrastructure github
 
 **Diverse**
- - By when will TEKSI wastewater version 1.6.1 be implemented? (SG): End of October review pull request by opengis, at November meeting available for testing. Feedbacks till end of November. Provide Release for begin December 2023.
- - [[QGEP/QGEP] Relation Reference vs Value Relation and speed (Discussion #836)](https://github.com/QGEP/QGEP/discussions/836) (UK)
+ - [[QGEP/QGEP] Relation Reference vs Value Relation and speed (Discussion #836)](https://github.com/QGEP/QGEP/discussions/836) (UK) - use value relation if it is possible instead of relation reference - this helps the performance. Exception when you reference a very big table. Or if you want to connect on the map (e.g. wastewater_node selection from catchment).
+ - other possible optimization points: Take out e.g. wastewater_node.dataowner / provider - as they slow down view. Fill in automatically either on export or with a button to be the same as wastewater_structure.
+ -> new issue about performance (to do link it here)
 
 Next meetings:
 November meeting conflicts with Journée romand de la géoinformation 14.11.2023 - move one week? 
