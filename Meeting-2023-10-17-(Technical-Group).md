@@ -9,8 +9,8 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Saeid Rezvani (Sut
 **Meeting notes**
 
 **Features review**
- - [ ] Update on VSA-DSS 2020 Adaption (APM)
- - [ ] Update on different PR in progress (APM)
+ - [ ] Update on VSA-DSS 2020 Adaption (APM): Project hast started. Model part by Stefan is finished in a version so that opengis can take over. Project adaption was moved after part of opengis.
+ - [ ] Update on different PR in progress (APM): Adaptions to Datamodel 2015 for release 1.6.1 has been pushed and can be downloaded in the datamodel tool in the Master selection. For the plugin part a review by opengis is planned.
 
 **Sustainability review**
  - Developers guide: Define https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#custom-fields and suggestion for https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#value-list
