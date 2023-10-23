@@ -9,6 +9,10 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Agenda - please add your topics**
 
+**Technical discussion**
+ - [ ] Should we keep actual customizations mechanics? (Technical Cost VS Functionnality review)
+https://qgep.github.io/docs/admin-guide/db-customization/index.html
+
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption (APM)
  - [ ] Update on different PR in progress (APM)
