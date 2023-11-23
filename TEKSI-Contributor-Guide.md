@@ -59,3 +59,13 @@ The open source code of all TEKSI modules is store under https://github.com/teks
 
 It is versionized with the git language.
 
+### The git workflow in summary
+
+### Getting started 
+
+The easy way to start contribute to TEKSI code is :
+* Create a GitHub account
+1a- Use GitHub web editor ( '.' key on the keyboard)
+1b- Use GitHub Desktop
+1c- Use git commandline
+
