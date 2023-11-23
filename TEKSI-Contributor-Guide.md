@@ -64,8 +64,8 @@ It is versionized with the git language.
 ### Getting started 
 
 The easy way to start contribute to TEKSI code is :
-* Create a GitHub account
-1a- Use GitHub web editor ( '.' key on the keyboard)
-1b- Use GitHub Desktop
-1c- Use git commandline
+* Create a GitHub account and use one of the three options :
+1. Use GitHub web editor ( '.' key on the keyboard)
+2. Use GitHub Desktop
+3. Use git commandline
 
