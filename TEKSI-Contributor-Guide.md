@@ -29,4 +29,33 @@ TODO
 
 ## Development support
 
-TODO
+You can help us with development task on :
+
+### QGIS .qgs project (QGIS user Skills)
+
+Each TEKSI module is proposed with a base QGIS .qgs project configured to respond to the module functionalities. For this you need only some QGIS knowledge on how to configure layers, forms, attributes, symbology and composers. 
+
+### Python QGIS plugin (python-QGIS Skills)
+
+Each TEKSI module can have one to many plugins.
+
+### Python QGIS TEKSI datamodel plugin and associated python librairies (PUM, Pyrogue, ...) (python-QGIS Skills)
+
+To ease deployment of TEKSI modules, a TEKSI datamodel tool (QGIS python plugin) will be implemented to deploy and configure TEKSI modules.
+
+PUM and pyrogue are two python libraries funded by the TEKSI community.
+
+### QGIS Core developments (C++/QT/Python Skills)
+
+As a basis, every generic functionnality is implemented directly in QGIS if possible to avoid any copy paste developments around the QGIS 
+
+### PostgreSQL / postgis database (PostgreSQL / postgis Skills / python-SQL)
+
+Base datamodel are built with SQL statements and extended with python-SQL.
+
+## Contribute to the code 
+
+The open source code of all TEKSI modules is store under https://github.com/teksi
+
+It is versionized with the git language.
+
