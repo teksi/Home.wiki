@@ -125,21 +125,23 @@ _**To discuss:**_
 _vl_table-names with a prefix. In the old version, the prefix 'vl_' is manually defined in the project :-( -> vl_manhole_material._
 _Because there are a lot of vl_tables in the project, you have to scroll a lot to the vw_* tables. Suggestion: use 'zvl_' as prefix for vl_tables. _
 
-
-
-
 ### Views
 
-Edition views are stored in the xxm_app schema.
-Export views are stored in the xxm_export schema.
-Custom or extension specific views are stored in the xxm_custom/xxm_extension schema.
+**ALL views are created in the txx_app schema.**
+Scripts are store in the `datamodel/view` folder.
+
+**Naming convention :**
+- **subclass views** that integrate the superclass attributes are named **vw_subclass**. (example: `vw_maintenance`)
+- **superclass views** are named **vw_superclass**. (example: `vw_channel`)
+- **BIG superclass views** (superclass views that integrate all subclass attributes with prefixes to the attributes of the subclass) should be named vw_txx_superclass (example: vw_tww_maintenance_event). The corresponding yaml should be named like accordingly.
+- **Extension views** are prefixed with there extension name (example : `swmm_vw_conduits`)
 
 **Warning :**
-We strongly discourage users to create views referencing other views. This can lead to overly complicated upgrades when dealing with datamodel alterations.
+We strongly discourage users to create views referencing other views. This can lead to overly complicated upgrades when dealing with datamodel alterations (postgreSQL locks).
 
-## Functions
+### Functions
 
-## Triggers
+### Triggers
 
 ## QGIS project
 **Note :**
