@@ -132,12 +132,14 @@ Scripts are store in the `datamodel/view` folder. The corresponding scripts shou
 
 **Naming convention :**
 - **subclass views** that integrate the superclass attributes are named **vw_subclass**. (example: `vw_maintenance`)
-- **superclass views** are named **vw_superclass**. (example: `vw_channel`)
-- **BIG superclass views** (superclass views that integrate all subclass attributes with prefixes to the attributes of the subclass) should be named vw_txx_superclass (example: vw_tww_maintenance_event).
-- **Extension views** are prefixed with there extension name (example : `swmm_vw_conduits`)
+- **superclass views** (superclass views that integrate all subclass attributes with prefixes to the attributes of the subclass) should be named vw_txx_superclass (example: vw_tww_maintenance_event).
+- dito big views that integrate other classes like the main views vw_tww_reach and vw_tww_wastewater_structure that JOIN together a series of related classes.
+- other **class views** are named **vw_class** (if ever needed). 
+- **Extension views** are prefixed with their extension name (example : `swmm_vw_conduits`)
 
 **Warning :**
 We strongly discourage users to create views referencing other views. This can lead to overly complicated upgrades when dealing with datamodel alterations (postgreSQL locks).
+
 
 ### Functions
 
