@@ -128,12 +128,12 @@ _Because there are a lot of vl_tables in the project, you have to scroll a lot t
 ### Views
 
 **ALL views are created in the txx_app schema.**
-Scripts are store in the `datamodel/view` folder.
+Scripts are store in the `datamodel/view` folder. The corresponding scripts should be named accordingly (`.sql`,`.yaml`,`.py`).
 
 **Naming convention :**
 - **subclass views** that integrate the superclass attributes are named **vw_subclass**. (example: `vw_maintenance`)
 - **superclass views** are named **vw_superclass**. (example: `vw_channel`)
-- **BIG superclass views** (superclass views that integrate all subclass attributes with prefixes to the attributes of the subclass) should be named vw_txx_superclass (example: vw_tww_maintenance_event). The corresponding yaml should be named like accordingly.
+- **BIG superclass views** (superclass views that integrate all subclass attributes with prefixes to the attributes of the subclass) should be named vw_txx_superclass (example: vw_tww_maintenance_event).
 - **Extension views** are prefixed with there extension name (example : `swmm_vw_conduits`)
 
 **Warning :**
