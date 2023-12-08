@@ -149,6 +149,8 @@ We strongly discourage users to create views referencing other views. This can l
 **Note :**
 Always use [Trackable QGIS Project Plugin](https://plugins.qgis.org/plugins/trackable_project_files/) to develope QGIS projects - so the file is human readable.
 
+Add new layers with a connection-definition: service = "pg_tww" ,  ssl_mode = "bevorzugen" (prefer?). Like this there will be no entry "sslmode=*" in the project-file and therefor, if automatic transaction is enabled, all tww-layers will toggle editing together.
+
 The .qgs project and related files are stored in the **project/** folder.
 
 The .qgs project is configured with recent functionnalities developped and available on 
