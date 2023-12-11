@@ -43,12 +43,28 @@ TODO : Here comes a table with the different modules available, essential links 
 ## Meetings
 
 ### Planned
+2024
+* Board Meeting December 2nd, 2024, Clarens
+* Board Meeting October 31th, 2024, online
+* Board Meeting September 26th, 2024, online
+* Board Meeting August 26th, 2024, Lausanne (morning with Group secretaries)
+* Board Meeting June 27th, 2024, online
+* Board Meeting May 29th, 2024, Pully
+* Board Meeting April 25th, 2024, online
+* TEKSI General Assembly 2024, MarchAarau
+* Board Meeting March 11th, 2024, online
+* Board Meeting January 5th, 2024, Morges
+* Board Meeting January 18th, 2024, online
+* Jour fix VSA-DSS 2020 project January 9th, 2024 13:30 - 14:30
+* Technical Group Meeting Tuesday January 9th, 2024 - define time
+
+2023
 * Board Meeting December 18th, 2023, online
 * Technical Group Meeting [Tuesday December 12th, 2023](wiki/Meeting-2023-12-12-(Technical-Group)) - 14:00- 15:30 online
 
 ### Past events (and protocols)
 2023
-* Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully
+* Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully (cancelled)
 * Board Meeting November 21st, 2023, online
 * Journée romande de la géoinformation 2023, Lausanne, Tuesday November 14th, 2023
 * Technical Group Meeting [Tuesday November 7th, 2023](wiki/Meeting-2023-11-07-(Technical-Group)) - 13:30- 15:00 online - moved one week earlier.
