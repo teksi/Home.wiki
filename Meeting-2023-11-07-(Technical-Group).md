@@ -10,13 +10,13 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 **Agenda - please add your topics**
 
 **Technical discussion**
- - [ ] Should we keep actual customizations mechanics? (Technical Cost VS Functionnality review)
-https://qgep.github.io/docs/admin-guide/db-customization/index.html
+ - [ ] Testing new datamodel and new project for TEKSI wastewater
+ - [ ] How to contribute 
+ - [ ] Distance heating code repository (APM) https://github.com/teksi/distance_heating
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption (APM)
  - [ ] Update on different PR in progress (APM)
- - [ ] Release 1.6.1 
 
 **Sustainability review**
  - [ ] Developers guide: 
@@ -26,4 +26,4 @@ https://qgep.github.io/docs/admin-guide/db-customization/index.html
  - xxx
 
 Next meetings:
-[December 12th, 2023 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2023-12-12-(Technical-Group))
+[December 12th, 2023 14:00 - 15:30](https://github.com/teksi/Home/wiki/Meeting-2023-12-12-(Technical-Group))
