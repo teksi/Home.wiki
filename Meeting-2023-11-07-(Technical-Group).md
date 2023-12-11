@@ -4,10 +4,12 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG) (SG), Stefan Burckhardt, Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+Present: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG) (SG), Stefan Burckhardt, Jean-Pierre Dupuy (Morges) (JD)
+
+Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP),  Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 
-**Agenda - please add your topics**
+**Meeting notes**
 
 **Technical discussion**
  - [ ] Testing new datamodel and new project for TEKSI wastewater - who can join. Planned for December / January
