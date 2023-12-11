@@ -23,7 +23,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Sustainability review**
  - [ ] Developers guide: 
- - [ ] update on project (AP) - Integration infrastructure github
+ - [ ] update on project (AP) - Integration infrastructure github - explain new structure and how CI will work in future
 
 **Diverse**
  - xxx
