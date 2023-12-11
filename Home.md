@@ -44,14 +44,15 @@ TODO : Here comes a table with the different modules available, essential links 
 
 ### Planned
 * Board Meeting December 18th, 2023, online
+* Technical Group Meeting [Tuesday December 12th, 2023](wiki/Meeting-2023-12-12-(Technical-Group)) - 14:00- 15:30 online
+
+### Past events (and protocols)
+2023
 * Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully
 * Board Meeting November 21st, 2023, online
 * Journée romande de la géoinformation 2023, Lausanne, Tuesday November 14th, 2023
 * Technical Group Meeting [Tuesday November 7th, 2023](wiki/Meeting-2023-11-07-(Technical-Group)) - 13:30- 15:00 online - moved one week earlier.
 * Board Meeting November 3rd, 2023, Vevey
-
-### Past events (and protocols)
-2023
 * Technical Group Meeting [Tuesday October 17th, 2023](wiki/Meeting-2023-10-17-(Technical-Group)) - 13:30- 15:00 online
 * Board Meeting October 2nd, 2023, Berne
 * Board Meeting September 27h, 2023, online
