@@ -10,11 +10,11 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 **Agenda - please add your topics**
 
 **Organisation**
- - [ ] Planning of 2024 Meetings
- - [ ] Everyone participating in 2024 Meetings ?
+ - [ ] Planning of 2024 Meetings (Everyone)
+ - [ ] Everyone participating in 2024 Meetings ? (Everyone)
 
 **Technical discussion**
- - [ ] VSA 
+ - [ ] VSA 2020 Tests and dev progress (APM)
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption (APM)
@@ -23,7 +23,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Sustainability review**
  - [ ] Developers guide: 
- - [ ] update on project (AP) - Integration infrastructure github - explain new structure and how CI will work in future
+ - [ ] Integrators guide: 
 
 **Diverse**
  - xxx
