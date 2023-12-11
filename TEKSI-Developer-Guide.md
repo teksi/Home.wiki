@@ -156,7 +156,7 @@ The .qgs project and related files are stored in the **project/** folder.
 The .qgs project is configured with recent functionnalities developped and available on 
 
 Guidelines around QGIS project choices are available here (TBD)
-* naming convention for qgis relations
+* naming convention for qgis relations: names are optional. Use the referencing field/layer as name (normaly the fk_field). If there are two or more relations from the referencing field to different views, there can also the referenced layer be in the name
 * use relations only, if they are necessary (e.g. to create a connection to a record on the map). Otherwise use "Wertbeziehung", e.g. for vl-tables, attribut "owner", "dataowner" etc.
 * naming conventions for calculated fields
 * naming conventions on views? Should be defined under 'views'?
