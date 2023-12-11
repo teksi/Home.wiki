@@ -62,4 +62,4 @@ Excused: Timothée Produit (Alpnetsystem SA (ig-group)) (TP),  Saeid Rezvani (Su
  - extended value lists on INTERLIS export - [still open issue](https://github.com/QGEP/qgepqwat2ili/issues/128) (C. Meder / S. Burckhardt)
 
 Next meetings:
-[December 12th, 2023 13:30:00 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-12-12-(Technical-Group))
+[December 12th, 2023 14:00 - 15:30](https://github.com/teksi/Home/wiki/Meeting-2023-12-12-(Technical-Group))
