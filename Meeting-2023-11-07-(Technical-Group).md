@@ -10,13 +10,15 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 **Agenda - please add your topics**
 
 **Technical discussion**
- - [ ] Testing new datamodel and new project for TEKSI wastewater
+ - [ ] Testing new datamodel and new project for TEKSI wastewater - who can join. Planned for December / January
  - [ ] How to contribute 
- - [ ] Distance heating code repository (APM) https://github.com/teksi/distance_heating
+ - [ ] Distance heating code repository (APM) https://github.com/teksi/distance_heating. S. Burckhardt makes proof of concept for datamodel creation (SQL create scripts)
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption: A. Poncet explains why there is a new schema tww_app: Everything that is linked to work logic will be in that schema (triggers, functions), separated from tables for easier update management
  - [ ] Update on different PR in progress (APM)
+   + 1.6.1 pull request - some of them were merged
+   + only new version of datamodel plugin needs to be released (includes VSA-DSS import / export)
 
 **Sustainability review**
  - [ ] Developers guide: 
@@ -52,7 +54,10 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 
 **Diverse**
- - xxx
+ - Keep STANDAROID for TEKSI
+ - If range of postfix is too small there are the following options: a) just add a new prefix to the project (easy) b) Invest in code adaptions for obj_id generation to also included letters - see https://github.com/QGEP/QGEP/discussions/764
+ - for online / offline editing - use temporary UUOID and translate on import to TEKSI
+ - extended value lists on INTERLIS export - [still open issue](https://github.com/QGEP/qgepqwat2ili/issues/128) (C. Meder / S. Burckhardt)
 
 Next meetings:
 [December 12th, 2023 13:30:00 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2023-12-12-(Technical-Group))
