@@ -23,7 +23,8 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Sustainability review**
  - [ ] Developers guide: 
- - [ ] Integrators guide: 
+ - [ ] Contributors guide: 
+ - [ ] Providers guide: 
 
 **Diverse**
  - xxx
