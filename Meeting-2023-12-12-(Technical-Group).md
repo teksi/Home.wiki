@@ -24,6 +24,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
      * [new length constraints](https://github.com/teksi/wastewater/issues/10)
      * [various typos](https://github.com/teksi/wastewater/pulls?q=is%3Apr+is%3Aclosed)
      * [missing fk in re_tables](https://github.com/teksi/wastewater/issues/47)
+   + Opengis is working on the INTERLIS Import / Export - see https://github.com/teksi/wastewater/pull/23
 
  - [x] Release 1.6.1 : A. Poncet is working on the integration of the missing pull request for VSA-DSS 2015 import/export, as basis for migration to 2020. Planned hopefully before Christmas.
 
