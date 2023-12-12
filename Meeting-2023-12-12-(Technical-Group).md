@@ -15,6 +15,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Technical discussion**
  - [ ] VSA 2020 Tests and dev progress (APM)
+https://github.com/teksi/wastewater/discussions/54
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption (APM)
