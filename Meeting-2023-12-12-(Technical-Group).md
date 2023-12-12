@@ -41,4 +41,5 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 Next meetings:
 January 9th, 2024 conflicts with Jour fix of VSA-DSS 2020 Adaption - therefore one week later:
+
 [January 16th, 2024 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2024-01-16-(Technical-Group))
