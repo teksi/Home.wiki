@@ -21,7 +21,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
  - [x] Update on VSA-DSS 2020 Adaption: Work is progressing 
    + U. Kaufmann is working on project file and demonstrates the new features implemented (see also https://github.com/teksi/wastewater/discussions/22 for details)
    + Colors are defined with project variables - this allows easy individual adaptions per project / cantonal requirements
-   + Questions raised: SVG symbols - can they be used? How to handle with project file? Integrate or have link? Add CI process to package with project file on release publication. 
+   + Questions raised: SVG symbols - can they be used? How to handle with project file? Integrate or have link? Add CI process to package with project file on release publication. - A. Poncet launches technical discussion with opengis on how to handle best.
    + QGIS issue surfaced with forms that have duplicated attributes on different tabs: [Range warnings are not working as expected](https://github.com/teksi/wastewater/issues/31) - A. Poncet opens QGIS issue so this can be fixed for QGIS LTR 2024!
    + Various smaller data model adaptions and improvements are in progress: 
      * [new length constraints](https://github.com/teksi/wastewater/issues/10)
