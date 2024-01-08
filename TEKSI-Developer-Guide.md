@@ -79,7 +79,7 @@ _* how to name additional classes that are not the current release of VSA-DSS. E
 `        ON DELETE RESTRICT,`
 
 * For superclas relation oorel (if exists)
-Exmaple: superclass of access_aid is structure_part
+Example: superclass of access_aid is structure_part
 
 `    CONSTRAINT oorel_od_access_aid_structure_part FOREIGN KEY (obj_id)`
 
@@ -88,6 +88,13 @@ Exmaple: superclass of access_aid is structure_part
 `        ON UPDATE CASCADE`
 
 `        ON DELETE CASCADE`
+* Define DEFERRABLE for specific classes with possible circle relations where related data could be imported not in order of the model hierarchy:
+Example: wastewater_structure
+`ALTER TABLE tww_od.wastewater_structure ADD CONSTRAINT rel_wastewater_structure_owner FOREIGN KEY (fk_owner) REFERENCES tww_od.organisation(obj_id) ON UPDATE CASCADE ON DELETE set null DEFERRABLE;`
+
+to do document complete list of classes and relations see
+https://github.com/teksi/wastewater/pull/23/commits/a7b637ee16d8998c8ffad5be1fe3386f4fbd89c0
+
 
 #### Subclass Table trigger update_last_modified_*
 
