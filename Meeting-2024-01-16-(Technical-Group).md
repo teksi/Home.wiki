@@ -30,7 +30,6 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
  - New staff in Lausanne
 
 Next meetings:
- - Arnaud - please provide calendar entries each 2nd Tuesday for 2024 except August
+ - [x] Arnaud - please provide calendar entries each 2nd Tuesday for 2024 except August
 
-To clarify
 [February 13th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-02-13-(Technical-Group))
