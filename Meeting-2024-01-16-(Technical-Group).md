@@ -17,18 +17,6 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
    * INTERLIS Import - Discuss [option to set main cover](https://github.com/teksi/wastewater/issues/75)
    * ...
 
-**Features review**
- - [ ] Update on VSA-DSS 2020 Adaption: Work is progressing 
- - [ ] Release 1.6.1 
-
-**Sustainability review**
- - [ ] [Developers guide]
- - [ ] [Contributors Guide]
- - [ ] Providers guide: 
-
-**Diverse**
- - New staff in Lausanne
-
 Next meetings:
  - [x] Arnaud - please provide calendar entries each 2nd Tuesday for 2024 except August
 
