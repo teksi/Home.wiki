@@ -27,7 +27,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
  - [ ] Providers guide: 
 
 **Diverse**
- - xxx
+ - New staff in Lausanne
 
 Next meetings:
  - Arnaud - please provide calendar entries each 2nd Tuesday for 2024 except August
