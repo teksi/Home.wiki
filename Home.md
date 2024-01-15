@@ -50,19 +50,24 @@ TODO : Here comes a table with the different modules available, essential links 
 * Board Meeting August 26th, 2024, Lausanne (morning with Group secretaries)
 * Board Meeting June 27th, 2024, online
 * Board Meeting May 29th, 2024, Pully
+* Technical Group Meeting May 9th, 2024
 * Board Meeting April 25th, 2024, online
-* TEKSI General Assembly 2024, MarchAarau
+* Technical Group Meeting April 9th, 2024
+* TEKSI General Assembly 2024, March 13th, Aarau
+* Technical Group Meeting March 12th, 2024
 * Board Meeting March 11th, 2024, online
+* Technical Group Meeting February 13th, 2024
 * Board Meeting January 5th, 2024, Morges
 * Board Meeting January 18th, 2024, online
-* [January 16th, 2024 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2024-01-16-(Technical-Group))
-* Jour fix VSA-DSS 2020 project January 9th, 2024 13:30 - 14:30
+* Technical Group Meeting [January 16th, 2024 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2024-01-16-(Technical-Group))
+
+
+### Past events (and protocols)
+2024
+* Jour fix VSA-DSS 2020 Adaption project January 9th, 2024 13:30 - 14:30
 
 2023
 * Board Meeting December 18th, 2023, online
-
-### Past events (and protocols)
-2023
 * Technical Group Meeting [Tuesday December 12th, 2023](wiki/Meeting-2023-12-12-(Technical-Group)) - 14:00- 15:30 online
 * Séance d'information TEKSI Mercredi 22 novembre de 10h00 à 12h00, Pully (cancelled)
 * Board Meeting November 21st, 2023, online
