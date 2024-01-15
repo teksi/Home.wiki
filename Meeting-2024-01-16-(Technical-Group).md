@@ -13,12 +13,11 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Technical discussion**
  - [ ] VSA 2020 Tests and dev progress: 
+   * INTERLIS Import - [option to set main cover](https://github.com/teksi/wastewater/issues/75)
  - [ ] Please reserve extra time from January 9th on for about 2 weeks for an intensive testing period so we can finish as planned by end of January 2024.
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption: Work is progressing 
-
-
  - [ ] Release 1.6.1 
 
 **Sustainability review**
@@ -30,5 +29,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
  - xxx
 
 Next meetings:
+ - Arnaud - please provide calendar entries each 2nd Tuesday
+
 To clarify
-[February 13th, 2024 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2024-02-13-(Technical-Group))
+[February 13th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-02-13-(Technical-Group))
