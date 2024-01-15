@@ -13,7 +13,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Technical discussion**
  - [ ] VSA 2020 Tests and dev progress: 
-   * Testing week 15.-18.1.2024: [Documentation on how to test current development](https://github.com/teksi/wastewater/discussions/72). You need to be logged in to download the files provided.
+   * Testing week 15.-18.1.2024: [Documentation on how to test current development](https://github.com/teksi/wastewater/discussions/72). You need to be logged in to github to download the files provided.
    * INTERLIS Import - Discuss [option to set main cover](https://github.com/teksi/wastewater/issues/75)
    * ...
 
