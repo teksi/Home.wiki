@@ -31,8 +31,6 @@ TEKSI datamodels are organized with different schemas simplifying comprehension,
 * txx_od : Ordinary data / Main objects of the concerned infrastructure
 * txx_vl : Value lists / 
 * txx_app : Application / necessary functions and mechanics
-* txx_import : Import
-* txx_export : Export
 * txx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
 * txx_custom : custom being any extension name (ex. tww_swmm) of the actual datamodel for any extension need
 
