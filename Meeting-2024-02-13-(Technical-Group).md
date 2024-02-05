@@ -32,6 +32,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Sustainability review**
  - [ ] [Developers guide]
+   * Discuss https://github.com/orgs/teksi/discussions/97
  - [ ] [Contributors Guide]
  - [ ] Providers guide: 
 
