@@ -56,7 +56,7 @@ TODO : Here comes a table with the different modules available, essential links 
 * TEKSI General Assembly 2024, March 13th, Aarau
 * Technical Group Meeting March 12th, 2024
 * Board Meeting March 11th, 2024, online
-* Technical Group Meeting February 13th, 2024
+* Technical Group Meeting [February 13th, 2024](https://github.com/teksi/Home/wiki/Meeting-2024-02-13-(Technical-Group))
 * Board Meeting January 5th, 2024, Morges
 * Board Meeting January 18th, 2024, online
 * Technical Group Meeting [January 16th, 2024 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2024-01-16-(Technical-Group))
