@@ -15,6 +15,16 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
  - [ ] VSA 2020 Tests and dev progress: 
    * ...
    * ...
+ - [ ] suggestions from @cymed: 
+   * https://github.com/teksi/wastewater/pull/36 How do we warn the user that no cover is created (Logs? QMessageBar?)
+   * https://github.com/teksi/wastewater/pull/42 How do we want to handle the 'minor' wastewater structures (1 or 2 views)
+   * https://github.com/teksi/wastewater/pull/85 _label fields should be separated from od classes. Where do we want to handle them? 
+        - separate table as in draft pull request?
+        - using tww_od.text_txt? (see also Interlis Export)
+   * https://github.com/teksi/wastewater/pull/142 Add tool to split reaches with node
+        - When splitting a reach by a wastewater structure, two new channels are created. How do we want to proceed for easy KEK compatibility? 
+        - When splitting a reach by a wastewater node, channel/ws attributes are kept. Do we create two new reaches or update one and keep one?
+        - Which fields should be kept from the previous vw_tww_reach when splitting with wn/ws?
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption: Work is progressing 
