@@ -26,6 +26,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
         - When splitting a reach by a wastewater node, channel/ws attributes are kept. Do we create two new reaches or update one and keep one?
         - Which fields should be kept from the previous vw_tww_reach when splitting with wn/ws?
    * https://github.com/teksi/wastewater/pull/120 clear functionality
+ - [ ] export to mike+ for VSA 2020: timetable, who, how
 
 **Features review**
  - [ ] Update on VSA-DSS 2020 Adaption: Work is progressing 
