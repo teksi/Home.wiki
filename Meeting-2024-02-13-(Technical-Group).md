@@ -11,6 +11,9 @@ Invited: Urs Kaufmann (Holinger Thun) (UK), Sandro Gassmann (geopoint lütolf AG
 
 **Organisation**
 
+* Goals for 2024
+https://github.com/orgs/teksi/discussions/99
+
 **Technical discussion**
 
 *** Update on VSA-DSS 2020 Adaption: 
