@@ -18,9 +18,11 @@ https://github.com/orgs/teksi/discussions/99
 
 *** Update on VSA-DSS 2020 Adaption: 
 
- - [ ] VSA 2020 Tests and dev progress: 
+ - [x] VSA 2020 Tests and dev progress: 
    * see  https://github.com/teksi/wastewater/issues
-   * Define what is to be finished till when
+   * Defined milestones:
+      + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs
+      + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
 
  - [ ] Additional suggestions from @cymed: 
    * https://github.com/teksi/wastewater/pull/36 How do we warn the user that no cover is created (Logs? QMessageBar?)
@@ -42,8 +44,8 @@ https://github.com/orgs/teksi/discussions/99
 
 *** New feature request AG64/AG96
  - [ ] [Extend TEKSI wastewater to support AG64/AG96](https://github.com/teksi/wastewater/issues/187)
- - [ ] Review by Technical group
- - [ ] 
+ - [ ] Review by Technical group so that in can be handed in to the board meeting in May
+ - [ ] ---
 
 **Sustainability review**
  - [ ] [Developers guide]
