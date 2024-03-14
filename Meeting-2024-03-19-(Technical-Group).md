@@ -35,17 +35,33 @@ https://github.com/orgs/teksi/discussions/99
         - When splitting a reach by a wastewater node, channel/ws attributes are kept. Do we create two new reaches or update one and keep one?
         - Which fields should be kept from the previous vw_tww_reach when splitting with wn/ws?
    * https://github.com/teksi/wastewater/pull/120 Add option for role management per database - clear functionality
- - [ ] export to mike+ for VSA 2020: timetable, who, how
+
 
 *** Release 1.6.1 
 - [ ] Define open steps to complete
 - [ ] Points to backport from VSA-DSS 2020 adaption - eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125)
 - [ ] Define timeline
 
-*** New feature request AG64/AG96
+** New feature request
+*** AG64/AG96
  - [ ] [Extend TEKSI wastewater to support AG64/AG96](https://github.com/teksi/wastewater/issues/187)
  - [ ] Review by Technical group so that in can be handed in to the board meeting in May
  - [ ] ---
+
+*** export to mike+ for VSA 2020
+ - [ ] timetable, who, how
+
+*** Steuerungskabel und Schutzrohr
+ - [ ] request raised a General Assembly 2024
+ - [ ] Define if integrated in each module or as an additional central module (pro / con)
+ - [ ] Datamodel available in SIA405 - translation to English needed
+ - [ ] SB can create SQL code for datamodel - make estimation of effort needed
+ - [ ] timetable, who, how
+
+*** VSA-DSS 2020 - phases 2 and 3
+ - [ ] update and write down project definition (take existing project definition and update and integrate feedback from Moritz Brennecke from testing - email)
+ - [ ] write down requirements document (who, until when)
+
 
 **Sustainability review**
  - [ ] [Developers guide]
