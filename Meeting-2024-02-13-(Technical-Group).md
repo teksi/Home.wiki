@@ -48,8 +48,7 @@ https://github.com/orgs/teksi/discussions/99
 
 **Diverse**
  - New staff in Lausanne
- - [ ] Inputs at GA in March from Technical group - slot available in the afternoon.
+ - [x] Inputs at GA in March from Technical group - slot available in the afternoon: Presentation of Developments VSA-DSS 2020 Adaption and planned Migration path
 
 Next meetings:
-To decide if we make a meeting or we skip because of the General assembly the day after
-[March 12th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-03-12-(Technical-Group))
+[March 19th, 2024 (moved from 12th)](https://github.com/teksi/Home/wiki/Meeting-2024-03-19-(Technical-Group))
