@@ -56,7 +56,9 @@ https://github.com/orgs/teksi/discussions/99
  - [ ] Define if integrated in each module or as an additional central module (pro / con)
  - [ ] Datamodel available in SIA405 - translation to English needed
  - [ ] SB can create SQL code for datamodel - make estimation of effort needed
+ - [ ] Import / Export
  - [ ] timetable, who, how
+
 
 *** VSA-DSS 2020 - phases 2 and 3
  - [ ] update and write down project definition (take existing project definition and update and integrate feedback from Moritz Brennecke from testing - email)
