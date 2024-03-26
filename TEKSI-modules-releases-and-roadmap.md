@@ -10,10 +10,16 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 | 2023.1       | 31.08.2023 | Minor        | 3.32.4              |postgres 14               |postgis 3.2               |
 | 2023.2       | 30.11.2023 | Minor        | 3.34.4              |postgres 15               |postgis 3.2               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
-| 2024.0       | 31.03.2024 | **Major**    | 3.34.4              |postgres 15               |postgis 3.3               |
-| 2024.1       | 31.08.2024 | Minor        | 3.38.4              |postgres 15               |postgis 3.3               |
-| 2024.2       | 30.11.2024 | Minor        | 3.40.4              |postgres 15               |postgis 3.3               |
+| 2024.0       | 31.03.2024 | **Major**    | 3.34.4              |postgres 15               |postgis 3.4               |
+| 2024.1       | 31.08.2024 | Minor        | 3.38.4              |postgres 15               |postgis 3.4               |
+| 2024.2       | 30.11.2024 | Minor        | 3.40.4              |postgres 15               |postgis 3.4               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+
+/!\ **QGIS** 3.34.4 LTR is out, please consider updating your QGIS version soon.
+
+/!\ **postgres** version 12 will not be updated after end of 2024, please consider upgrading
+
+/!\ **postgis** A bug was found and now fixed, please upgrade at least to the latest minor (3.2.7, 3.3.6, 3.4.2) /!\
 
 # TEKSI modules support policy
 
