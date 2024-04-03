@@ -8,7 +8,7 @@ We rely on similar git based development process as QGIS, see [here](https://doc
 
 ## Modules
 
-* TEKSI wastewater : under development (actual state is QGEP project : )
+* TEKSI wastewater & GEP : under development (actual state is QGEP project : )
 * TEKSI drinking water : waiting for TEKSI wastewater (actual state is QWAT project : )
 * TEKSI distant heating : Pilot project
 
