@@ -201,6 +201,10 @@ We strongly discourage users to create views **referencing other views**. This c
 **Note :**
 Always use [Trackable QGIS Project Plugin](https://plugins.qgis.org/plugins/trackable_project_files/) to develope QGIS projects - so the file is human readable.
 
+Project properties / datasources: 
+* transaction mode: **automatic transaction groups** 
+* set the option **Evaluate default values on provider side**
+
 Add new layers with a connection-definition: service = "pg_tww" ,  ssl_mode = "bevorzugen" (prefer?). Like this there will be no entry "sslmode=*" in the project-file and therefor, if automatic transaction is enabled, all tww-layers will toggle editing together.
 
 The .qgs project and related files are stored in the **project/** folder.
@@ -209,10 +213,11 @@ The `.qgs` project is configured with recent functionnalities developped and ava
 
 Guidelines around QGIS project choices are available here (TBD)
 * naming convention for qgis relations: names are optional. Use the referencing field/layer as name (normaly the fk_field). If there are two or more relations from the referencing field to different views, there can also the referenced layer be in the name
-* use relations only, if they are necessary (e.g. to create a connection to a record on the map). Otherwise use "Wertbeziehung", e.g. for vl-tables, attribut "owner", "dataowner" etc.
-* naming conventions for calculated fields
+* use relations only, if they are necessary (e.g. to create a connection to a record on the map). Otherwise use "Wertbeziehung", e.g. for vl-tables, attribut that are similar to valuelists like "owner", "dataowner", "pipe_profil".
+* naming conventions for calculated fields (not defined, no calculated fields in the tww-project)
 * naming conventions on views? Should be defined under 'views'?
 * project variables $variables: naming convention: tww_*
+* project colors: c_tww_*, for colors that are defined in the sia-Norm
 * views for subclasses - type attribute
 * Map templates
 * QGIS calculated fields
