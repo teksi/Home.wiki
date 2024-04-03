@@ -15,11 +15,11 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 | 2024.2       | 30.11.2024 | Minor        | 3.40.4              |postgres 15               |postgis 3.4               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
 
-/!\ **QGIS** 3.34.4 LTR is out, please consider updating your QGIS version soon.
+/!\ **QGIS** [3.34.5](https://www.qgis.org/de/site/forusers/download.html#) is out, please consider updating your QGIS version soon.
 
 /!\ **postgres** version 12 will not be updated after end of 2024, please consider upgrading
 
-/!\ **postgis** A bug was found and now fixed, please upgrade at least to the latest minor (3.2.7, 3.3.6, 3.4.2) /!\
+/!\ **postgis** A bug was found and now fixed, **please upgrade** at least to the latest minor (3.2.7, 3.3.6, 3.4.2) /!\
 
 # TEKSI modules support policy
 
@@ -31,7 +31,7 @@ Fixes provided by the TEKSI community will always concern the LTR versions, the 
 
 For QGIS this means in 2023 that tested versions are QGIS 3.22, 3.28, and current (3.30, 3.32, 3.24 (future LTR)).
 
-We strongly recommend to work on LTR releases for production environments and to update at least yearly the modules and their used softwares mentionned above.
+We strongly recommend to work on **LTR releases** for production environments and to update at least yearly the modules and their used softwares mentionned above.
 
 # TEKSI Functionnality roadmap
 
