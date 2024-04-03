@@ -40,7 +40,30 @@ Guidelines around datamodel choices are available here (TBD)
 
 ### Datamodel Generation
 
-How is the datamodel generated? (TBD)
+The datamodel is created with a [setup.sh](https://github.com/teksi/wastewater/blob/main/datamodel/scripts/setup.sh) script that covers the following points:
+* Header: `#!/bin/bash`
+* Description of what the script creates:
+`# This script will create a clean datastructure for the`
+`# TEKSI Wastewater`
+`# based on the VSA-DSS 2020 datamodel (see www.vsa.ch/model)`
+`# It will create new schemats tww_* in a postgres database.`
+* `set -e`
+* Definition of PGSERVICE and SRID (Coordination system reference ID):
+`PGSERVICE=${PGSERVICE:-pg_tww}`
+`SRID=2056`
+* Definition of DIR variable: `DIR=$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )/..`
+* Switching to defined directory `cd $DIR`
+* Running sql script for schema definition: `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/changelogs/0001/01_schema.sql`
+* Running sql script for sys schema and tables: `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/changelogs/0001/02_sys.sql`
+* Running sql script for oid generation function: `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/changelogs/0001/oid_generation.sql`
+* Running sql scripts for data model creation, extensions, adaptions and dictionaries: e.g. `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/changelogs/0001/03_tww_db_dss.sql -v SRID=$SRID`
+* Running sql scripts for app schema: `psql "service=${PGSERVICE}" -c "CREATE SCHEMA IF NOT EXISTS tww_app;"`
+* Running sql script for all functions: e.g. `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/app/symbology_functions.sql`
+* Running sql scripts for views creation: `${DIR}/app/view/create_views.py --pg_service ${PGSERVICE} --srid ${SRID}`
+* Running sql scripts for triggers creation: `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/app/triggers/network.sql`
+* Running sql scripts for roles creation: 
+`psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/12_0_roles.sql`
+`psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/12_1_roles.sql`
 
 ### Schemas
 
