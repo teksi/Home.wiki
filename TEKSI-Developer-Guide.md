@@ -32,7 +32,7 @@ We rely on similar git based development process as QGIS, see https://docs.qgis.
 
 The datamodel is based on SQL implementation on recent versions of postgreSQL / postgis.
 
-The datamodel structure uses English terms.
+The datamodel structure uses **English** terms.
 
 Files are stored in the **datamodel/** folder.
 
@@ -64,13 +64,13 @@ Examples from the different modules:
 
 The Tables display the relational version of the INTERLIS datamodel of the corresponding technical organisation (e.g. VSA, SVGW, ...) for this module
 
-Attribute name are in English.
+Attribute name are in **English**.
 
-#### Primary key attribute: obj_id with DEFAULT to generate_oid function
+#### Primary key attribute: `obj_id` with DEFAULT to generate_oid function
 
-TEKSI uses STANDARDOID with prefix (8 characters) and postfix (8 characters) as defined in INTERLIS.
+TEKSI uses `STANDARDOID` with prefix (8 characters) and postfix (8 characters) as defined in [INTERLIS](https://www.interlis.ch).
 
-The prefix is maintained in the txx_sys.prefix table
+The prefix is maintained in the `txx_sys.prefix` table
 
 Definition: `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('table_name_prefix'::text, 'table_name'::text),`
 
@@ -86,6 +86,8 @@ _**to define**_
 _* take convention from qgep with `usr_*` ? https://qgep.github.io/docs/admin-guide/db-customization/index.html#adding-fields_
 _* how to name additional fields that support the TEKSI functionality, but are not calculated? teksi_*_
 _* how to name additional classes that are not the current release of VSA-DSS. E.g. class _aquifier that is still needed from the 2015 model? Should it be dss2015_aquifier instead?_
+
+_TO DO: Integrate https://github.com/orgs/teksi/discussions/97_
 
 #### DB calculated fields
 * Fieldname starts with `_`: e.g. `_width`
@@ -112,15 +114,11 @@ Example: superclass of access_aid is structure_part
 `        ON UPDATE CASCADE`
 
 `        ON DELETE CASCADE`
-* Define DEFERRABLE for specific classes with possible circle relations where related data could be imported not in order of the model hierarchy:
+* Define DEFERRABLE INITIALLY DEFERRED for all classes (to avoid especially with possible circle relations where related data could be imported not in order of the model hierarchy):
 Example: wastewater_structure
-`ALTER TABLE tww_od.wastewater_structure ADD CONSTRAINT rel_wastewater_structure_owner FOREIGN KEY (fk_owner) REFERENCES tww_od.organisation(obj_id) ON UPDATE CASCADE ON DELETE set null DEFERRABLE;`
+`ALTER TABLE tww_od.wastewater_structure ADD CONSTRAINT rel_wastewater_structure_owner FOREIGN KEY (fk_owner) REFERENCES tww_od.organisation(obj_id) ON UPDATE CASCADE ON DELETE set null DEFERRABLE INITIALLY DEFERRED;`
 
-to do document complete list of classes and relations see
-https://github.com/teksi/wastewater/pull/23/commits/a7b637ee16d8998c8ffad5be1fe3386f4fbd89c0
-
-
-#### Subclass Table trigger update_last_modified_*
+#### Subclass Table trigger `update_last_modified_*`
 
 `CREATE TRIGGER update_last_modified_access_aid`
 
@@ -137,7 +135,7 @@ https://github.com/teksi/wastewater/pull/23/commits/a7b637ee16d8998c8ffad5be1fe3
 
 A value list table is usually defined as :
 
-* id / primary key
+* obj_id / primary key
 * code / unique integer
 * normcode / code for norm correspondance
 * value_en / english value
@@ -146,7 +144,7 @@ A value list table is usually defined as :
 * value_\*, value_short_\* and description_\* for additional languages
 * active / a boolean (true or false) to activate / deactivate a value usage
 
-Based on tww_sys.value_list_base
+Based on `tww_sys.value_list_base`
 
 Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> `manhole_material`
 
@@ -158,7 +156,7 @@ _Because there are a lot of vl_tables in the project, you have to scroll a lot t
 
 ### Views
 
-**ALL views are created in the txx_app schema.**
+**ALL views are created in the `txx_app` schema.**
 Scripts are store in the `datamodel/view` folder. The corresponding scripts should be named accordingly (`.sql`,`.yaml`,`.py`).
 
 **Naming convention :**
@@ -169,7 +167,7 @@ Scripts are store in the `datamodel/view` folder. The corresponding scripts shou
 - **Extension views** are prefixed with their extension name (example : `swmm_vw_conduits`)
 
 **Warning :**
-We strongly discourage users to create views referencing other views. This can lead to overly complicated upgrades when dealing with datamodel alterations (postgreSQL locks).
+We strongly discourage users to create views **referencing other views**. This can lead to overly complicated upgrades when dealing with datamodel alterations (postgreSQL locks).
 
 
 ### Functions
@@ -184,7 +182,7 @@ Add new layers with a connection-definition: service = "pg_tww" ,  ssl_mode = "b
 
 The .qgs project and related files are stored in the **project/** folder.
 
-The .qgs project is configured with recent functionnalities developped and available on 
+The `.qgs` project is configured with recent functionnalities developped and available on 
 
 Guidelines around QGIS project choices are available here (TBD)
 * naming convention for qgis relations: names are optional. Use the referencing field/layer as name (normaly the fk_field). If there are two or more relations from the referencing field to different views, there can also the referenced layer be in the name
@@ -215,8 +213,8 @@ It is so easy to define userspecific backgroundmaps as qlr-file and then just dr
 Files are stored in the **plugin/** folder.
 
 Guidelines around QGIS plugin choices are available here (TBD)
-* Swisslocator plugin
-* QGIS trackable plugin
+* [Swiss locator plugin](https://plugins.qgis.org/plugins/swiss_locator/)
+* [Trackable QGIS Project plugin](https://plugins.qgis.org/plugins/trackable_project_files/)
 
 ## Roles
 The following roles are supported:
@@ -226,6 +224,16 @@ The following roles are supported:
 - [x] txx_manager
 - [x] txx_admin
 
+Roles definition see https://github.com/teksi/wastewater/blob/main/datamodel/12_1_roles.sql
+
 ## Releases and CI/CD
 
 Any module used in production should have a tagged version (Release) which is identified by a release number. Numbering should be set in a similar way for all modules. As a matter of code quality assessment, a continuous integration (CI) process should conduct proper testing before getting into a continuous deployment (CD) process.
+
+# Roadmap
+Every **Major** Release is based on the Long Term Release (LTR) of any software used (QGIS, PostgreSQL, postgis, ...)
+
+**Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
+
+[Check the detailled roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported!
+
