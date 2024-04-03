@@ -5,10 +5,28 @@ We want TEKSI modules to be technically as similar and simple as possible to avo
 ## Development process
 We rely on similar git based development process as QGIS, see https://docs.qgis.org/latest/en/docs/developers_guide/git.html# for more informations about how to contribute using git.
 
+
 ## Modules
 
 * TEKSI wastewater : under development (actual state is QGEP project : )
 * TEKSI drinking water : waiting for TEKSI wastewater (actual state is QWAT project : )
+* TEKSI distant heating : Pilot project
+
+## Github organization : 
+- [X] TEKSI
+
+## Modules repositories :
+
+- [x] wastewater
+- [x] drinking_water
+- [x] distance_heating
+
+## Databases names
+
+- [x] wastewater
+- [x] drinking_water
+- [x] distance_heating
+
 
 ## Datamodel
 
@@ -33,6 +51,14 @@ TEKSI datamodels are organized with different schemas simplifying comprehension,
 * txx_app : Application / necessary functions and mechanics
 * txx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
 * txx_custom : custom being any extension name (ex. tww_swmm) of the actual datamodel for any extension need
+
+
+Examples from the different modules:
+
+- [x] tww_od, ww_vl, tww_app, tww_sys, tww_export, tww_network, tww_swmm
+- [x] tdw_od, tdw_vl, tdw_app, tdw_sys, tdw_export, tdw_network, tdw_sire, tdw_aquafri
+- [x] tdh_od, tdh_vl, tdh_app, tdh_sys, tdh_export, tdh_network
+
 
 ### Tables
 
@@ -191,6 +217,14 @@ Files are stored in the **plugin/** folder.
 Guidelines around QGIS plugin choices are available here (TBD)
 * Swisslocator plugin
 * QGIS trackable plugin
+
+## Roles
+The following roles are supported:
+
+- [x] txx_viewer
+- [x] txx_user
+- [x] txx_manager
+- [x] txx_admin
 
 ## Releases and CI/CD
 
