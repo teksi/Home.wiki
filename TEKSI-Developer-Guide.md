@@ -73,15 +73,16 @@ TEKSI datamodels are organized with different schemas simplifying comprehension,
 * txx_vl : Value lists / 
 * txx_app : Application / necessary functions and mechanics
 * txx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
-* txx_custom : custom being any extension name (ex. tww_swmm) of the actual datamodel for any extension need
 
+_Remark : txx_custom : custom being any extension name of the actual datamodel for any extension need (not used yet in profit of having as much as possible in the core to avoid high compatibility costs when upgrading core and not dependencies)_
 
 Examples from the different modules:
 
-- [x] tww_od, ww_vl, tww_app, tww_sys, tww_export, tww_network, tww_swmm
-- [x] tdw_od, tdw_vl, tdw_app, tdw_sys, tdw_export, tdw_network, tdw_sire, tdw_aquafri
-- [x] tdh_od, tdh_vl, tdh_app, tdh_sys, tdh_export, tdh_network
+- [x] tww_od, ww_vl, tww_app, tww_sys
+- [x] tdw_od, tdw_vl, tdw_app, tdw_sys
+- [x] tdh_od, tdh_vl, tdh_app, tdh_sys
 
+(import, export, network or extensions views or application mechanics are now available in txx_app)
 
 ### Tables
 
