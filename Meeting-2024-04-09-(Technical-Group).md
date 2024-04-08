@@ -11,9 +11,6 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
 
 **Organisation**
 
-* Goals for 2024
-https://github.com/orgs/teksi/discussions/99
-
 **Technical discussion**
 
 *** Update on VSA-DSS 2020 Adaption (AP): 
@@ -21,7 +18,7 @@ https://github.com/orgs/teksi/discussions/99
  - [x] VSA 2020 Tests and dev progress: 
    * see  https://github.com/teksi/wastewater/issues
    * Defined milestones:
-      + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opgenis
+      + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opengis
       + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
 
  - [x] Additional suggestions from @cymed: 
