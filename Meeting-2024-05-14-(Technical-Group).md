@@ -1,0 +1,60 @@
+Time: 13:30 - 15:00
+Place: Online
+
+Coordination:
+Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
+
+Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+
+
+**Agenda - please add your topics**
+
+**Organisation**
+
+**Technical discussion**
+
+*** Update on VSA-DSS 2020 Adaption (AP): 
+
+ - [x] VSA 2020 Tests and dev progress: 
+   * see  https://github.com/teksi/wastewater/issues
+   * Defined milestones:
+      + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opengis
+      + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
+
+*** Release 1.6.1 (AP)
+- [x] Define open steps to complete
+- [ ] Points to backport from VSA-DSS 2020 adaption - eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125)
+- [ ] Define timeline 31.3.2024
+
+*** Steuerungskabel und Schutzrohr
+ - [x] request raised a General Assembly 2024
+ - [ ] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) (SB), till April technical meeting
+ - [ ] Make short project description and requirements document (SB), till April technical meeting
+ - [ ] [Datamodel available in SIA405](https://405.sia.ch/models/) - translation to English needed 
+ - [ ] SB can create SQL code for datamodel - make estimation of effort needed, till April technical meeting
+ - [ ] Integrate INTERLIS Import / Export
+ - [ ] who (SB), timetable (Q2 project description, review and board, Q3 development and implementation)
+
+
+*** VSA-DSS 2020 - phases 2 and 3
+ - [ ] update and write down project definition (take existing project definition and update and integrate feedback from Moritz Brennecke from testing - email)
+ - [ ] write down requirements document (who would like to take care of that?, until when)
+
+*** Additional modules from Zermatt - offer to integrate in TEKSI
+ - [ ] Invite Zermatt to present developed module
+   + Strassenzustanderfassung: Wir haben nach Norm ein Model aufgebaut der Strassenzustandserfassung inkl. Interlis. 
+   + Grabengesuch: Wir haben eine Fachschale gebaut mit Interlis wo Grabengesuche erfasst werden können welche zeitterminiert farblich reagieren. Es können automatisch Bewilligungen als pdf gedruckt werden mit Unterschriften und allem hinterlegt nach den Usern.
+   + Strassenbeleuchtung: Wir erarbeiten ein Model für die Strassenbeleuchtung in diesem Jahr. Ebenfalls mit Interlis etc. Habt Ihr da Interesse daran, das wir Euch einbinden? Gegebenenfalls können wir euch das auch am Ende weitergeben? 
+
+ - [ ] decide prios
+ - [ ] write down project documents
+
+
+**Sustainability review**
+ - [ ] [Developers guide]
+   * Discuss https://github.com/orgs/teksi/discussions/97
+ - [ ] [Contributors Guide]
+ - [ ] Providers guide: 
+
+Next meetings:
+[June 11th, 2024 13:30 - 15:00] - conflicts with [QGIS User Day 2024 in Berne](https://www.qgis.ch/2024/03/11/save-the-date-reunion-des-utilisateurs-2024.html)
