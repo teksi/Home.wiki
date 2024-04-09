@@ -1,13 +1,15 @@
-Time: 13:30 - 15:00
+Time: 13:30 - 15:10
 Place: Online
 
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+Present: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP)
+
+Excused: Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 
-**Agenda - please add your topics**
+**Protocol**
 
 **Organisation**
 
@@ -19,16 +21,16 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
    * see  https://github.com/teksi/wastewater/issues
    * Defined milestones:
       + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opengis
-      + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
+      + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024 (overdue)
 
 *** Release 1.6.1 (AP)
 - [x] Define open steps to complete
 - [ ] Points to backport from VSA-DSS 2020 adaption - eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125)
-- [ ] Define timeline 31.3.2024
+- [ ] Define timeline 31.3.2024 (overdue)
 
 *** Steuerungskabel und Schutzrohr
  - [x] request raised a General Assembly 2024
- - [ ] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) (SB), till April technical meeting
+ - [x] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) -> decision to start with integration per module
  - [ ] Make short project description and requirements document (SB), till April technical meeting
  - [ ] [Datamodel available in SIA405](https://405.sia.ch/models/) - translation to English needed 
  - [ ] SB can create SQL code for datamodel - make estimation of effort needed, till April technical meeting
@@ -37,7 +39,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
 
 
 *** VSA-DSS 2020 - phases 2 and 3
- - [ ] update and write down project definition (take [existing project definition](https://github.com/QGEP/QGEP/issues/634) definition and update and integrate feedback from Moritz Brennecke from testing - email)
+ - [x] update and write down [project definition](https://github.com/orgs/teksi/discussions/101) (take [existing project definition](https://github.com/QGEP/QGEP/issues/634) definition and update and integrate feedback from Moritz Brennecke from testing - email)
  - [ ] write down requirements document (who would like to take care of that?, until when)
 
 *** Additional modules from Zermatt - offer to integrate in TEKSI
@@ -46,8 +48,8 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
    + Grabengesuch: Wir haben eine Fachschale gebaut mit Interlis wo Grabengesuche erfasst werden können welche zeitterminiert farblich reagieren. Es können automatisch Bewilligungen als pdf gedruckt werden mit Unterschriften und allem hinterlegt nach den Usern.
    + Strassenbeleuchtung: Wir erarbeiten ein Model für die Strassenbeleuchtung in diesem Jahr. Ebenfalls mit Interlis etc. Habt Ihr da Interesse daran, das wir Euch einbinden? Gegebenenfalls können wir euch das auch am Ende weitergeben? 
 
- - [ ] decide prios
- - [ ] write down project documents
+ - [ ] decide prios: Strassenbeleuchtung could be interesting, as under development
+ - [ ] write down project documents (asked Zermatt to do so)
 
 
 **Sustainability review**
@@ -59,4 +61,4 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
 Next meetings:
 [May 14th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-05-14-(Technical-Group))
 
-June 11th, 2024 13:30 - 15:00 - conflicts with [QGIS User Day 2024 in Berne](https://www.qgis.ch/2024/03/11/save-the-date-reunion-des-utilisateurs-2024.html)
+Changed to June 4th, 2024 13:30 - 15:00 - as June 11th conflicts with [QGIS User Day 2024 in Berne](https://www.qgis.ch/2024/03/11/save-the-date-reunion-des-utilisateurs-2024.html)
