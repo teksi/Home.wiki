@@ -28,10 +28,10 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
 
 *** Steuerungskabel und Schutzrohr
  - [x] request raised a General Assembly 2024
- - [ ] Define if integrated in each module or as an additional central module (pro / con) (SB), till April technical meeting
+ - [ ] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) (SB), till April technical meeting
  - [ ] Make short project description and requirements document (SB), till April technical meeting
- - [ ] Datamodel available in SIA405 - translation to English needed 
- - [ ] SB can create SQL code for datamodel - make estimation of effort needed, , till April technical meeting
+ - [ ] [Datamodel available in SIA405](https://405.sia.ch/models/) - translation to English needed 
+ - [ ] SB can create SQL code for datamodel - make estimation of effort needed, till April technical meeting
  - [ ] Integrate INTERLIS Import / Export
  - [ ] who (SB), timetable (Q2 project description, review and board, Q3 development and implementation)
 
