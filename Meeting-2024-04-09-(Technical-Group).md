@@ -28,6 +28,9 @@ Excused: Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und P
 - [ ] Points to backport from VSA-DSS 2020 adaption - eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125)
 - [ ] Define timeline 31.3.2024 (overdue)
 
+** Preparation for migration QGEP -> TEKSI Wastewater & GEP (SB)
+At the TEKSI General Assembly Stefan Burckhardt presented the planned migration path for switching from qgep (VSA-DSS 2015) to TEKSI wastewater & GEP (VSA-DSS 2020). The slides with additional hints on how to already prepare (adapting of organisations, analysis of extra data, testing) are [available in a new discussion](https://github.com/orgs/teksi/discussions/102). It will be the basis for a detailled migration workshop at the TEKSI User Day 2024 in September. You can already start testing the instructions and add additional hints for other members. Or describe needs for additional tests or tools that would help.
+
 *** Steuerungskabel und Schutzrohr
  - [x] request raised a General Assembly 2024
  - [x] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) -> decision to start with integration per module
