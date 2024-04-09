@@ -47,6 +47,7 @@ TODO : Here comes a table with the different modules available, essential links 
 * Board Meeting December 2nd, 2024, Clarens
 * Board Meeting October 31th, 2024, online
 * Board Meeting September 26th, 2024, online
+* [TEKSI User Day September 2nd, 2024, La Chaux-de-Fonds](https://www.teksi.ch/2-septembre-2024-atelier-national-teksi-reservez-la-date/)
 * Board Meeting August 26th, 2024, Lausanne (morning with Group secretaries)
 * Board Meeting June 27th, 2024, online
 * [QGIS User Day 2024, Berne](https://www.qgis.ch/2024/03/11/save-the-date-anwendertreffen-2024.html)
