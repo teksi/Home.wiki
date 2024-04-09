@@ -37,7 +37,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
 
 
 *** VSA-DSS 2020 - phases 2 and 3
- - [ ] update and write down project definition (take existing project definition and update and integrate feedback from Moritz Brennecke from testing - email)
+ - [ ] update and write down project definition (take [existing project definition](https://github.com/QGEP/QGEP/issues/634) definition and update and integrate feedback from Moritz Brennecke from testing - email)
  - [ ] write down requirements document (who would like to take care of that?, until when)
 
 *** Additional modules from Zermatt - offer to integrate in TEKSI
