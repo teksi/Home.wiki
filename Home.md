@@ -49,6 +49,7 @@ TODO : Here comes a table with the different modules available, essential links 
 * Board Meeting September 26th, 2024, online
 * Board Meeting August 26th, 2024, Lausanne (morning with Group secretaries)
 * Board Meeting June 27th, 2024, online
+* Technical Group Meeting June 4th, 2024, online (QGIS User Day is on 2024-06-04)
 * Board Meeting May 29th, 2024, Pully
 * Technical Group Meeting [May 14th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-05-14-(Technical-Group))
 * Board Meeting April 29th, 2024, online
