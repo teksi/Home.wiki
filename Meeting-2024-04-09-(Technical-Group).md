@@ -15,7 +15,7 @@ Excused: Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und P
 
 **Technical discussion**
 
-*** Update on VSA-DSS 2020 Adaption (AP): 
+***Update on VSA-DSS 2020 Adaption (AP):***
 
  - [x] VSA 2020 Tests and dev progress: 
    * see  https://github.com/teksi/wastewater/issues
@@ -23,15 +23,15 @@ Excused: Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und P
       + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opengis
       + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024 (overdue)
 
-*** Release 1.6.1 (AP)
+***Release 1.6.1 (AP)***
 - [x] Define open steps to complete
 - [ ] Points to backport from VSA-DSS 2020 adaption - eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125)
 - [ ] Define timeline 31.3.2024 (overdue)
 
-** Preparation for migration QGEP -> TEKSI Wastewater & GEP (SB)
+***Preparation for migration QGEP -> TEKSI Wastewater & GEP (SB)***
 At the TEKSI General Assembly Stefan Burckhardt presented the planned migration path for switching from qgep (VSA-DSS 2015) to TEKSI wastewater & GEP (VSA-DSS 2020). The slides with additional hints on how to already prepare (adapting of organisations, analysis of extra data, testing) are [available in a new discussion](https://github.com/orgs/teksi/discussions/102). It will be the basis for a detailled migration workshop at the TEKSI User Day 2024 in September. You can already start testing the instructions and add additional hints for other members. Or describe needs for additional tests or tools that would help.
 
-*** Steuerungskabel und Schutzrohr
+***Steuerungskabel und Schutzrohr (cable de communication à distance et tube de protection)***
  - [x] request raised a General Assembly 2024
  - [x] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) -> decision to start with integration per module
  - [ ] Make short project description and requirements document (SB), till April technical meeting
@@ -41,11 +41,11 @@ At the TEKSI General Assembly Stefan Burckhardt presented the planned migration 
  - [ ] who (SB), timetable (Q2 project description, review and board, Q3 development and implementation)
 
 
-*** VSA-DSS 2020 - phases 2 and 3
+***VSA-DSS 2020 - phases 2 and 3***
  - [x] update and write down [project definition](https://github.com/orgs/teksi/discussions/101) (take [existing project definition](https://github.com/QGEP/QGEP/issues/634) definition and update and integrate feedback from Moritz Brennecke from testing - email)
  - [ ] write down requirements document (who would like to take care of that?, until when)
 
-*** Additional modules from Zermatt - offer to integrate in TEKSI
+***Additional modules from Zermatt - offer to integrate in TEKSI***
  - [ ] Invite Zermatt to present developed module
    + Strassenzustanderfassung: Wir haben nach Norm ein Model aufgebaut der Strassenzustandserfassung inkl. Interlis. 
    + Grabengesuch: Wir haben eine Fachschale gebaut mit Interlis wo Grabengesuche erfasst werden können welche zeitterminiert farblich reagieren. Es können automatisch Bewilligungen als pdf gedruckt werden mit Unterschriften und allem hinterlegt nach den Usern.
