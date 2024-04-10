@@ -25,7 +25,8 @@ Excused: Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und P
 
 ***Release 1.6.1 (AP)***
 - [x] Define open steps to complete
-- [ ] Points to backport from VSA-DSS 2020 adaption - eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125)
+- [ ] Points to backport from VSA-DSS 2020 adaption
+   * eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125) - [ALTER CONSTRAINTS is possible since Postgres 9.4 ](https://www.depesz.com/2013/06/30/waiting-for-9-4-alter-table-alter-constraint-for-fks/) and https://www.postgresql.org/docs/current/sql-altertable.html
 - [ ] Define timeline 31.3.2024 (overdue)
 
 ***Preparation for migration QGEP -> TEKSI Wastewater & GEP (SB)***
