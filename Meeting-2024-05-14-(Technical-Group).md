@@ -20,6 +20,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
    * Defined milestones:
       + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opengis
       + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
+ - [ ] Dependency found with QGIS for digitizing: Actio digitizing does not work https://github.com/teksi/wastewater/issues/195 - fix is pending
 
 ### Release 1.6.1 (AP)
 Was published two weeks ago!
