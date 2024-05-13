@@ -7,13 +7,13 @@ Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 
-**Agenda - please add your topics**
+# Agenda - please add your topics
 
-**Organisation**
+## Organisation*
 
-**Technical discussion**
+## Technical discussion
 
-*** Update on VSA-DSS 2020 Adaption (AP): 
+### Update on VSA-DSS 2020 Adaption (AP): 
 
  - [x] VSA 2020 Tests and dev progress: 
    * see  https://github.com/teksi/wastewater/issues
@@ -21,14 +21,14 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
       + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opengis
       + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
 
-*** Release 1.6.1 (AP)
+### Release 1.6.1 (AP)
 Was published two weeks ago!
 * [QGEP Plugin 1.6.2](https://github.com/QGEP/qgepplugin/releases/tag/1.6.2) 
 * with  [Datamodel 1.6.1](https://github.com/QGEP/datamodel/releases/tag/1.6.1)
 * [Project file v11.0](https://github.com/QGEP/QGEP/releases/tag/v11.0.0)
 - [ ] Known bugs see https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3Abug
 
-*** Release 1.6.3 (AP)
+### Release 1.6.3 (AP)
 Points to backport from VSA-DSS 2020 adaption:
 - [ ] DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125) - SB has drafted pull request https://github.com/QGEP/datamodel/pull/235
 - [ ] others?
@@ -36,23 +36,30 @@ Points to backport from VSA-DSS 2020 adaption:
 - [ ] Define new features, e.g. duplicate of identifier check (UK) - VSA-DSS 2020 requires all identifiers to be unique. Where to check? Optional pre-check on export?
 - [ ] Define timeline 
 
-*** Steuerungskabel und Schutzrohr
+### Steuerungskabel und Schutzrohr
  - [x] request raised a General Assembly 2024
- - [ ] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) (SB), till April technical meeting
- - [ ] Make short project description and requirements document (SB), till April technical meeting
+ - [x] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) -> integrated in module
+ - [ ] Make short project description and requirements document (SB), till May technical meeting
  - [ ] [Datamodel available in SIA405](https://405.sia.ch/models/) - translation to English needed 
  - [ ] SB can create SQL code for datamodel - make estimation of effort needed, till April technical meeting
  - [ ] Integrate INTERLIS Import / Export
  - [ ] who (SB), timetable (Q2 project description, review and board, Q3 development and implementation)
 
 
-*** VSA-DSS 2020 - phases 2 and 3
+### VSA-DSS 2020 - phases 2 and 3
  - [ ] update and write down project definition (take existing project definition and update and integrate feedback from Moritz Brennecke from testing - email)
  - [ ] write down requirements document (who would like to take care of that?, until when)
 
-**Sustainability and publication mechanism project**
-- AP has discussed wishes and possible tasks with opengis
-- SB has made draft of project description
+### Sustainability and publication mechanism project
+* AP has discussed wishes and possible tasks with opengis
+* SB has made draft of project description
+* Urgent first step is datamodel tool for TEKSI wastewater
+* other points:
+ - [ ] Update mechanism for TEKSI - concept, implementation, infrastructur
+ - [ ] Pre-releases and releases
+ - [ ] Publication in qgis plugin repository
+ - [ ] other
+Integration of
  - [ ] [Developers guide]
    * Discuss https://github.com/orgs/teksi/discussions/97
  - [ ] [Contributors Guide]
