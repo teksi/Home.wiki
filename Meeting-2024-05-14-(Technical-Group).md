@@ -22,9 +22,16 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
       + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
 
 *** Release 1.6.1 (AP)
-- [x] Define open steps to complete
+Was published two weeks ago!
+* [QGEP Plugin 1.6.2](https://github.com/QGEP/qgepplugin/releases/tag/1.6.2) 
+* with  [Datamodel 1.6.1](https://github.com/QGEP/datamodel/releases/tag/1.6.1)
+* [Project file v11.0](https://github.com/QGEP/QGEP/releases/tag/v11.0.0)
+- [ ] Known bugs see https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3Abug
+
+*** Release 1.6.3 (AP)
 - [ ] Points to backport from VSA-DSS 2020 adaption - eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125)
-- [ ] Define timeline 31.3.2024
+- [ ] Select bugs to be fixed
+- [ ] Define timeline 
 
 *** Steuerungskabel und Schutzrohr
  - [x] request raised a General Assembly 2024
