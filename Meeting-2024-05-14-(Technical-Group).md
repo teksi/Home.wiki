@@ -29,8 +29,11 @@ Was published two weeks ago!
 - [ ] Known bugs see https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3Abug
 
 *** Release 1.6.3 (AP)
-- [ ] Points to backport from VSA-DSS 2020 adaption - eg. DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125)
-- [ ] Select bugs to be fixed
+Points to backport from VSA-DSS 2020 adaption:
+- [ ] DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125) - SB has drafted pull request https://github.com/QGEP/datamodel/pull/235
+- [ ] others?
+- [ ] Select bugs to be fixed (see above)
+- [ ] Define new features, e.g. duplicate of identifier check (UK) - VSA-DSS 2020 requires all identifiers to be unique. Where to check? Optional pre-check on export?
 - [ ] Define timeline 
 
 *** Steuerungskabel und Schutzrohr
@@ -47,21 +50,20 @@ Was published two weeks ago!
  - [ ] update and write down project definition (take existing project definition and update and integrate feedback from Moritz Brennecke from testing - email)
  - [ ] write down requirements document (who would like to take care of that?, until when)
 
+**Sustainability and publication mechanism project**
+- AP has discussed wishes and possible tasks with opengis
+- SB has made draft of project description
+ - [ ] [Developers guide]
+   * Discuss https://github.com/orgs/teksi/discussions/97
+ - [ ] [Contributors Guide]
+ - [ ] Providers guide: 
+
 *** Additional modules from Zermatt - offer to integrate in TEKSI
  - [ ] Invite Zermatt to present developed module
    + Strassenzustanderfassung: Wir haben nach Norm ein Model aufgebaut der Strassenzustandserfassung inkl. Interlis. 
    + Grabengesuch: Wir haben eine Fachschale gebaut mit Interlis wo Grabengesuche erfasst werden können welche zeitterminiert farblich reagieren. Es können automatisch Bewilligungen als pdf gedruckt werden mit Unterschriften und allem hinterlegt nach den Usern.
    + Strassenbeleuchtung: Wir erarbeiten ein Model für die Strassenbeleuchtung in diesem Jahr. Ebenfalls mit Interlis etc. Habt Ihr da Interesse daran, das wir Euch einbinden? Gegebenenfalls können wir euch das auch am Ende weitergeben? 
 
- - [ ] decide prios
- - [ ] write down project documents
-
-
-**Sustainability review**
- - [ ] [Developers guide]
-   * Discuss https://github.com/orgs/teksi/discussions/97
- - [ ] [Contributors Guide]
- - [ ] Providers guide: 
 
 Next meetings:
 [June 11th, 2024 13:30 - 15:00] - conflicts with [QGIS User Day 2024 in Berne](https://www.qgis.ch/2024/03/11/save-the-date-reunion-des-utilisateurs-2024.html)
