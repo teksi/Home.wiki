@@ -9,7 +9,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
 
 # Agenda - please add your topics
 
-## Organisation*
+## Organisation
 
 ## Technical discussion
 
