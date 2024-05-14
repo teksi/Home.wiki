@@ -10,12 +10,18 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 | 2023.1       | 31.08.2023 | Minor        | 3.32.4              |postgres 14               |postgis 3.2               |
 | 2023.2       | 30.11.2023 | Minor        | 3.34.4              |postgres 15               |postgis 3.2               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
-| 2024.0       | 31.03.2024 | **Major**    | 3.34.4              |postgres 15               |postgis 3.4               |
+| 2024.0       | 31.03.2024 | **Major**    | 3.34.7*              |postgres 15               |postgis 3.4               |
 | 2024.1       | 31.08.2024 | Minor        | 3.38.4              |postgres 15               |postgis 3.4               |
-| 2024.2       | 30.11.2024 | Minor        | 3.40.4              |postgres 15               |postgis 3.4               |
+| 2024.2       | 30.11.2024 | Minor        | 3.40.4              |postgres 16               |postgis 3.5               |
+|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+| 2025.0       | 31.03.2025 | **Major**    | 3.40.4              |postgres 16               |postgis 3.5               |
+| 2025.1       | 31.08.2025 | Minor        | 3.42.4              |postgres 16               |postgis 3.5               |
+| 2025.2       | 30.11.2025 | Minor        | 3.44.4              |postgres 17               |postgis 3.6               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
 
-/!\ **QGIS** [3.34.5](https://www.qgis.org/de/site/forusers/download.html#) is out, please consider updating your QGIS version soon.
+/!\ **QGIS** [3.30] and newer break the digitize action for QGEP and TEKSI Wastewater!!!
+
+/!\ **QGIS** [3.34.7](https://www.qgis.org/de/site/forusers/download.html#) should fix digitize action soon.
 
 /!\ **postgres** version 12 will not be updated after end of 2024, please consider upgrading
 
