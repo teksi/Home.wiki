@@ -78,7 +78,7 @@ Integration of
  - [ ] [Contributors Guide]
  - [ ] Providers guide
 
-*** Additional modules from Zermatt - offer to integrate in TEKSI
+### Additional modules from Zermatt - offer to integrate in TEKSI
    + Strassenzustanderfassung: Wir haben nach Norm ein Model aufgebaut der Strassenzustandserfassung inkl. Interlis. 
    + Grabengesuch: Wir haben eine Fachschale gebaut mit Interlis wo Grabengesuche erfasst werden können welche zeitterminiert farblich reagieren. Es können automatisch Bewilligungen als pdf gedruckt werden mit Unterschriften und allem hinterlegt nach den Usern.
    + Strassenbeleuchtung: Wir erarbeiten ein Model für die Strassenbeleuchtung in diesem Jahr. Ebenfalls mit Interlis etc. Habt Ihr da Interesse daran, das wir Euch einbinden? Gegebenenfalls können wir euch das auch am Ende weitergeben? 
@@ -87,6 +87,10 @@ Integration of
  - [ ] Ask JD to also present current status of Distance Heating project
  - [ ] Decision to invite a larger group of technically interested TEKSI Members for this meeting 
  - [ ] SB writes invitation and sends out to the members of the three theme groups
+
+### Various
+* Strange behaviour if adding a geopackage layer to qgep project (UK) - https://github.com/QGEP/QGEP/issues/835. Please try to reproduce and give feedback.
+* Testing with Postgres 16 - https://github.com/orgs/teksi/discussions/103: AP explained concept behind roadmap and invites Yverdon to do the testing (involvment of members)
 
 Next meetings:
 [June 4th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-06-04-(Technical-Group)) - one week earlier than usual 
