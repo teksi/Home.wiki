@@ -7,7 +7,7 @@ Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 
-# Agenda - please add your topics
+# Protocol
 
 ## Organisation
 TP was certified as New TEKSI Service provider for iggroup last month by the certification commitee of the Service provider group. Congratulations!
@@ -50,9 +50,13 @@ Points to backport from VSA-DSS 2020 adaption:
  - [ ] who (SB datamodel, xx INTERLIS), timetable (Q2 project description, review and board, Q3 development and implementation)
 
 
-### VSA-DSS 2020 - phases 2 and 3
- - [ ] update and write down project definition (take [existing project definition]() and update and integrate feedback from Moritz Brennecke from testing - email)
- - [ ] write down requirements document (who would like to take care of that?, until when)
+### VSA-DSS 2020 - phases 2ff
+TEKSI wastewater and GEP Release 2024.0 builds on VSA-DSS 2020.1 Release. But in that release not all new classes are supported yet and can be easily used for GEP mandates
+ - [ ] update and write down project definition for implementation of the missing parts of the data model such as Measures (Massnahmen), Log Cards (Stammkarten) and ALR
+ - [ ] take [existing project definition](https://github.com/teksi/wastewater/discussions/240) and update and integrate feedback from Moritz Brennecke from testing - email
+ - [ ] Please read and comment with your priorities, so we can define phases for implementation!
+ - [ ] write down requirements document
+ - [ ] who would like to take care of that?, until when?
 
 ### Sustainability and publication mechanism project
 * AP has discussed wishes and possible tasks with opengis
