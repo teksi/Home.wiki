@@ -62,18 +62,22 @@ Points to backport from VSA-DSS 2020 adaption:
  - [ ] Pre-releases and releases
  - [ ] Publication in qgis plugin repository
  - [ ] other
+
 Integration of
  - [ ] [Developers guide]
    * Discuss https://github.com/orgs/teksi/discussions/97
  - [ ] [Contributors Guide]
- - [ ] Providers guide: 
+ - [ ] Providers guide
 
 *** Additional modules from Zermatt - offer to integrate in TEKSI
- - [ ] Invite Zermatt to present developed module in July meeting (SB)
    + Strassenzustanderfassung: Wir haben nach Norm ein Model aufgebaut der Strassenzustandserfassung inkl. Interlis. 
    + Grabengesuch: Wir haben eine Fachschale gebaut mit Interlis wo Grabengesuche erfasst werden können welche zeitterminiert farblich reagieren. Es können automatisch Bewilligungen als pdf gedruckt werden mit Unterschriften und allem hinterlegt nach den Usern.
    + Strassenbeleuchtung: Wir erarbeiten ein Model für die Strassenbeleuchtung in diesem Jahr. Ebenfalls mit Interlis etc. Habt Ihr da Interesse daran, das wir Euch einbinden? Gegebenenfalls können wir euch das auch am Ende weitergeben? 
-
+ - [x] Decision to Invite Zermatt to present developed module in July meeting
+ - [ ] SB connects with Kay and asks him for a presentation
+ - [ ] Ask JD to also present current status of Distance Heating project
+ - [ ] Decision to invite a larger group of technically interested TEKSI Members for this meeting 
+ - [ ] SB writes invitation and sends out to the members of the three theme groups
 
 Next meetings:
 [June 4th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-06-04-(Technical-Group)) - one week earlier than usual 
