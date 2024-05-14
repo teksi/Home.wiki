@@ -4,20 +4,22 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+Present: Urs Kaufmann (Holinger Thun) (UK), Stefan Burckhardt,  Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Peter Zamudio (eopoint lütolf AG)
 
+Excused: Sandro Gassmann (geopoint lütolf AG) (SG), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 # Protocol
 
 ## Organisation
-TP was certified as New TEKSI Service provider for iggroup last month by the certification commitee of the Service provider group. Congratulations!
+* TP (iggroup) was certified as [New TEKSI Service provider](https://www.teksi.ch/modules/#prestataires) last month by the certification commitee of the Service provider group. Congratulations!
+* A next date for certification will be defined by the Service provider group - please get in contact if you are interested to be certified also.
 
 ## Technical discussion
 
 ### Update on VSA-DSS 2020 Adaption (AP): 
 
  - [x] VSA 2020 Tests and dev progress: 
-   * [Pre-release 20204.0rc1](https://github.com/teksi/wastewater/releases/tag/2024.0.rc1) was published last month, in the meantime 123 commits have been added. It displays the work that has been done up to now for the coming 2024.0 Release.
+   * [**Pre-release 20204.0rc1**](https://github.com/teksi/wastewater/releases/tag/2024.0.rc1) was published last month, in the meantime 123 commits have been added. It displays the work that has been done up to now for the coming 2024.0 Release.
    * There are still some open issues see  https://github.com/teksi/wastewater/issues
    * Defined milestones:
       + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) intergration open issues is progressing, do testing and fix bugs - AP coordinates with opengis. Various members have tested and given additional feedbacks, that led to new issues and fixes.
@@ -25,7 +27,7 @@ TP was certified as New TEKSI Service provider for iggroup last month by the cer
  - [ ] Dependency found with QGIS for [digitizing: Action digitizing does not work #195](github.com/teksi/wastewater/issues/195)https:// - fix is pending for 3.38 and 3.34.7 (backporting). Possible workaround with Digitize drainage channel.
 
 ### Release 1.6.1 (AP)
-Was published two weeks ago!
+**Was published two weeks ago!**
 * [QGEP Plugin 1.6.2](https://github.com/QGEP/qgepplugin/releases/tag/1.6.2) 
 * with  [Datamodel 1.6.1](https://github.com/QGEP/datamodel/releases/tag/1.6.1)
 * [Project file v11.0](https://github.com/QGEP/QGEP/releases/tag/v11.0.0)
@@ -46,11 +48,12 @@ Points to backport from VSA-DSS 2020 adaption:
  - [x] Make short project description and requirements document (SB), till May technical meeting - SB has handed in offer to APM for model and dictionary creation including translation to English.
  - [x] [Datamodel available in SIA405](https://405.sia.ch/models/)
  - [x] SB can create SQL code for datamodel - make estimation of effort needed, till April technical meeting
+ - [x] Decision to not backport these models on qgep / qwat
  - [ ] Define how to Integrate in INTERLIS Import / Export - a) just add two additional models in selection b) integrate in selection of existing models?
  - [ ] who (SB datamodel, xx INTERLIS), timetable (Q2 project description, review and board, Q3 development and implementation)
 
 
-### VSA-DSS 2020 - phases 2ff
+### VSA-DSS 2020 Adaption - integration of missing QGEP support (old phases 2-5)
 TEKSI wastewater and GEP Release 2024.0 builds on VSA-DSS 2020.1 Release. But in that release not all new classes are supported yet and can be easily used for GEP mandates
  - [ ] update and write down project definition for implementation of the missing parts of the data model such as Measures (Massnahmen), Log Cards (Stammkarten) and ALR
  - [ ] take [existing project definition](https://github.com/teksi/wastewater/discussions/240) and update and integrate feedback from Moritz Brennecke from testing - email
