@@ -17,10 +17,11 @@ TP was certified as New TEKSI Service provider for iggroup last month by the cer
 ### Update on VSA-DSS 2020 Adaption (AP): 
 
  - [x] VSA 2020 Tests and dev progress: 
-   * see  https://github.com/teksi/wastewater/issues
+   * [Pre-release 20204.0rc1](https://github.com/teksi/wastewater/releases/tag/2024.0.rc1) was published last month, in the meantime 123 commits have been added. It displays the work that has been done up to now for the coming 2024.0 Release.
+   * There are still some open issues see  https://github.com/teksi/wastewater/issues
    * Defined milestones:
-      + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opengis
-      + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
+      + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) intergration open issues is progressing, do testing and fix bugs - AP coordinates with opengis. Various members have tested and given additional feedbacks, that led to new issues and fixes.
+      + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): has been planned for 31.3.2024 -> waiting for QGIS - see next point.
  - [ ] Dependency found with QGIS for [digitizing: Action digitizing does not work #195](github.com/teksi/wastewater/issues/195)https:// - fix is pending for 3.38 and 3.34.7 (backporting). Possible workaround with Digitize drainage channel.
 
 ### Release 1.6.1 (AP)
@@ -33,19 +34,20 @@ Was published two weeks ago!
 ### Release 1.6.2 (AP)
 Points to backport from VSA-DSS 2020 adaption:
 - [x] DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125) - SB has drafted pull request https://github.com/QGEP/datamodel/pull/235
+- [ ] [QGEP 1.62 Export DSS with selection #856](https://github.com/QGEP/QGEP/issues/856) - missing filter criteria for related classes, e.g. pipe_profile. Check with implementation done in TEKSI Wastewater and backport where possible. Define concept for missing related classe also for TEKSI Wastewater (see https://github.com/teksi/wastewater/issues/154)
 - [ ] others?
 - [ ] Select bugs to be fixed (see above)
 - [ ] Define new features, e.g. duplicate of identifier check (UK) - VSA-DSS 2020 requires all identifiers to be unique. Where to check? Optional pre-check on export?
 - [ ] Define timeline 
 
-### Steuerungskabel und Schutzrohr
+### Protection tube and distant control cables (Schutzrohr und Steuerungskabel)
  - [x] request raised a General Assembly 2024
  - [x] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) -> integrated in module
- - [x] Make short project description and requirements document (SB), till May technical meeting
- - [ ] [Datamodel available in SIA405](https://405.sia.ch/models/) - translation to English needed 
+ - [x] Make short project description and requirements document (SB), till May technical meeting - SB has handed in offer to APM for model and dictionary creation including translation to English.
+ - [x] [Datamodel available in SIA405](https://405.sia.ch/models/)
  - [x] SB can create SQL code for datamodel - make estimation of effort needed, till April technical meeting
  - [ ] Define how to Integrate in INTERLIS Import / Export - a) just add two additional models in selection b) integrate in selection of existing models?
- - [ ] who (SB), timetable (Q2 project description, review and board, Q3 development and implementation)
+ - [ ] who (SB datamodel, xx INTERLIS), timetable (Q2 project description, review and board, Q3 development and implementation)
 
 
 ### VSA-DSS 2020 - phases 2 and 3
