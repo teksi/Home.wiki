@@ -10,6 +10,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
 # Agenda - please add your topics
 
 ## Organisation
+TP was certified as New TEKSI Service provider for iggroup last month by the certification commitee of the Service provider group. Congratulations!
 
 ## Technical discussion
 
@@ -20,7 +21,7 @@ Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geow
    * Defined milestones:
       + [TEKSI Wastewater VSA DSS 2020 Part 1](https://github.com/teksi/wastewater/milestone/2) as soon as possible intergrate open issues, do testing and fix bugs - AP coordinates with opengis
       + [TEKSI Wastewater 2024.0](https://github.com/teksi/wastewater/milestone/1): 31.3.2024
- - [ ] Dependency found with QGIS for digitizing: Actio digitizing does not work https://github.com/teksi/wastewater/issues/195 - fix is pending
+ - [ ] Dependency found with QGIS for [digitizing: Action digitizing does not work #195](github.com/teksi/wastewater/issues/195)https:// - fix is pending for 3.38 and 3.34.7 (backporting). Possible workaround with Digitize drainage channel.
 
 ### Release 1.6.1 (AP)
 Was published two weeks ago!
@@ -29,9 +30,9 @@ Was published two weeks ago!
 * [Project file v11.0](https://github.com/QGEP/QGEP/releases/tag/v11.0.0)
 - [ ] Known bugs see https://github.com/QGEP/QGEP/issues?q=is%3Aissue+is%3Aopen+label%3Abug
 
-### Release 1.6.3 (AP)
+### Release 1.6.2 (AP)
 Points to backport from VSA-DSS 2020 adaption:
-- [ ] DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125) - SB has drafted pull request https://github.com/QGEP/datamodel/pull/235
+- [x] DEFERABLE (to avoid import errors such as https://github.com/QGEP/qgepqwat2ili/issues/125) - SB has drafted pull request https://github.com/QGEP/datamodel/pull/235
 - [ ] others?
 - [ ] Select bugs to be fixed (see above)
 - [ ] Define new features, e.g. duplicate of identifier check (UK) - VSA-DSS 2020 requires all identifiers to be unique. Where to check? Optional pre-check on export?
@@ -40,20 +41,21 @@ Points to backport from VSA-DSS 2020 adaption:
 ### Steuerungskabel und Schutzrohr
  - [x] request raised a General Assembly 2024
  - [x] [Define if integrated in each module or as an additional central module (pro / con)](https://github.com/orgs/teksi/discussions/100) -> integrated in module
- - [ ] Make short project description and requirements document (SB), till May technical meeting
+ - [x] Make short project description and requirements document (SB), till May technical meeting
  - [ ] [Datamodel available in SIA405](https://405.sia.ch/models/) - translation to English needed 
- - [ ] SB can create SQL code for datamodel - make estimation of effort needed, till April technical meeting
- - [ ] Integrate INTERLIS Import / Export
+ - [x] SB can create SQL code for datamodel - make estimation of effort needed, till April technical meeting
+ - [ ] Define how to Integrate in INTERLIS Import / Export - a) just add two additional models in selection b) integrate in selection of existing models?
  - [ ] who (SB), timetable (Q2 project description, review and board, Q3 development and implementation)
 
 
 ### VSA-DSS 2020 - phases 2 and 3
- - [ ] update and write down project definition (take existing project definition and update and integrate feedback from Moritz Brennecke from testing - email)
+ - [ ] update and write down project definition (take [existing project definition]() and update and integrate feedback from Moritz Brennecke from testing - email)
  - [ ] write down requirements document (who would like to take care of that?, until when)
 
 ### Sustainability and publication mechanism project
 * AP has discussed wishes and possible tasks with opengis
-* SB has made draft of project description
+* SB has made draft of [project description](https://github.com/orgs/teksi/discussions/98)
+* **Please review and add your feedbacks** (missing points / confirmation of issues / priorities)
 * Urgent first step is datamodel tool for TEKSI wastewater
 * other points:
  - [ ] Update mechanism for TEKSI - concept, implementation, infrastructur
@@ -67,11 +69,12 @@ Integration of
  - [ ] Providers guide: 
 
 *** Additional modules from Zermatt - offer to integrate in TEKSI
- - [ ] Invite Zermatt to present developed module
+ - [ ] Invite Zermatt to present developed module in July meeting (SB)
    + Strassenzustanderfassung: Wir haben nach Norm ein Model aufgebaut der Strassenzustandserfassung inkl. Interlis. 
    + Grabengesuch: Wir haben eine Fachschale gebaut mit Interlis wo Grabengesuche erfasst werden können welche zeitterminiert farblich reagieren. Es können automatisch Bewilligungen als pdf gedruckt werden mit Unterschriften und allem hinterlegt nach den Usern.
    + Strassenbeleuchtung: Wir erarbeiten ein Model für die Strassenbeleuchtung in diesem Jahr. Ebenfalls mit Interlis etc. Habt Ihr da Interesse daran, das wir Euch einbinden? Gegebenenfalls können wir euch das auch am Ende weitergeben? 
 
 
 Next meetings:
-[June 11th, 2024 13:30 - 15:00] - conflicts with [QGIS User Day 2024 in Berne](https://www.qgis.ch/2024/03/11/save-the-date-reunion-des-utilisateurs-2024.html)
+[June 4th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-06-04-(Technical-Group)) - one week earlier than usual 
+so to not conflicts with [QGIS User Day 2024 in Berne](https://www.qgis.ch/2024/03/11/save-the-date-reunion-des-utilisateurs-2024.html). Registration is possible now!
