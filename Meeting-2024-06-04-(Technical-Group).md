@@ -1,15 +1,27 @@
-Time: 13:30 - 15:00
+Time: 13:30 - 14:45
 Place: Online
 
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited: Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+Invited: 
+* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+* and all members of the user and service provider group 
+* and any other technically interested TEKSI member
 
-and all members of the user and service provider group 
-and any other technically interested TEKSI member
+# Agenda
 
-# Agenda - please add your topics
+13:30 Welcome (Arnaud Poncet)
+13:35 Presentation of the work on the district heating module:
+      * Creating the data model according to TEKSI specifications (Stefan Burckhardt) 5'
+      * Work on the QGIS project and import of test data (Jean-Pierre Dupey) 10'
+      * Discussion and questions
+
+14:05 Structure of the specialized shell street lighting (from standard to demand) Vision (Kay Korrodi) 20'
+      Discussion and questions 10'
+
+14:35 TEKSI Wastewater developments (Arnaud Poncet) 10'
+
 
 ## Organisation
 
