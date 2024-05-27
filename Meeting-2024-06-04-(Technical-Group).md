@@ -10,9 +10,10 @@ Invited:
 * and any other technically interested TEKSI member
 
 # Agenda
+The technical group would like to give insight to it's work and developments to a wider range of TEKSI members this time and therefore opens participation also to all members of the user and service provider group and any other technically interested TEKSI member.
 
 13:30 Welcome (Arnaud Poncet)
-13:35 Presentation of the work on the district heating module:
+13:35 Presentation of the work on the future District Heating Module (Pilot project Morges / Nyon):
       * Creating the data model according to TEKSI specifications (Stefan Burckhardt) 5'
       * Work on the QGIS project and import of test data (Jean-Pierre Dupey) 10'
       * Discussion and questions
@@ -22,11 +23,6 @@ Invited:
 
 14:35 TEKSI Wastewater developments (Arnaud Poncet) 10'
 
-
-## Organisation
-
-
-## Technical discussion
 
 Next meetings:
 * [QGIS User Day 2024 in Berne](https://www.qgis.ch/2024/03/11/save-the-date-reunion-des-utilisateurs-2024.html)
