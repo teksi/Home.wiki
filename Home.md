@@ -44,9 +44,13 @@ TODO : Here comes a table with the different modules available, essential links 
 
 ### Planned
 2024
+* [Technical Group Meeting December 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group))
 * Board Meeting December 2nd, 2024, Clarens
+* [Technical Group Meeting November 12th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-11-12-(Technical-Group))
 * Board Meeting October 31th, 2024, online
+* [Technical Group Meeting October 8th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-10-08-(Technical-Group))
 * Board Meeting September 26th, 2024, online
+* [Technical Group Meeting September 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-09-10-(Technical-Group))
 * [TEKSI User Day September 2nd, 2024, La Chaux-de-Fonds](https://www.teksi.ch/2-septembre-2024-atelier-national-teksi-reservez-la-date/)
 * Board Meeting August 26th, 2024, Lausanne (morning with Group secretaries)
 * Board Meeting June 27th, 2024, online
