@@ -14,11 +14,12 @@ The technical group would like to give insight to it's work and developments to 
 
 13:30 Welcome (Arnaud Poncet)
 13:35 Presentation of the work on the future District Heating Module (Pilot project Morges / Nyon):
+
       * Creating the data model according to TEKSI specifications (Stefan Burckhardt) 5'
       * Work on the QGIS project and import of test data (Jean-Pierre Dupey) 10'
       * Discussion and questions
 
-14:05 Structure of the specialized shell street lighting (from standard to demand) Vision (Kay Korrodi) 20'
+14:05 Structure of the specialized shell street lighting (from standard to demand) Vision (Kay Korrodi, Zermatt) 20'
       Discussion and questions 10'
 
 14:35 TEKSI Wastewater developments (Arnaud Poncet) 10'
