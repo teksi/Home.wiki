@@ -5,7 +5,7 @@ Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
 Present:
-* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Gérard Sollberger, Dardan Jashari (Senn Ingenieuere AG), Cyril Meder-Graf (Waldburger Ingenieure AG), Adrian Matter, Rémi Bovard (Vevey), Marion Nappez & Gabriela Mutu (Newis), Alexandre Mérillart (Triform), Kay Korrodi (Zermatt), Tom Meppiel (Märki AG), François (SIL Lausanne)
+* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Gérard Sollberger (HKD Géomatique Vaud SA), Dardan Jashari (Senn Ingenieuere AG), Cyril Meder-Graf (Waldburger Ingenieure AG), Adrian Matter, Rémi Bovard (Vevey), Marion Nappez & Gabriela Mutu (Newis), Alexandre Mérillart (Triform), Kay Korrodi (Zermatt), Tom Meppiel (Märki AG), François (SIL Lausanne)
 
 # Protocol
 The technical group would like to give insight to it's work and developments to a wider range of TEKSI members this time and therefore opens participation also to all members of the user and service provider group and any other technically interested TEKSI member. AP greets the 18 members present and thanks everyone for joining.
