@@ -213,8 +213,9 @@ Like this there will be no entry "sslmode=*" in the project-file and therefore, 
 For more information QGIS Docs [Creating a stored Connection](https://docs.qgis.org/3.34/en/docs/user_manual/managing_data_source/opening_data.html#creating-a-stored-connection) 
 
 **Notes :**
-See this background article about the [PostgresSQL Connection service (pgconf service)](https://www.opengis.ch/2024/05/28/the-postgresql-connection-service-file-and-why-we-love-it/)
-And the new [QGIS plugin PG service parser](https://plugins.qgis.org/plugins/pg_service_parser/) that helps you define and manage PostgresSQL Connections easily
+See this background article about the [PostgresSQL Connection service (pgconf service)](https://www.opengis.ch/2024/05/28/the-postgresql-connection-service-file-and-why-we-love-it/).
+
+And the new [QGIS plugin PG service parser](https://plugins.qgis.org/plugins/pg_service_parser/) that helps you define and manage PostgresSQL Connections easily.
 
 
 The .qgs project and related files are stored in the **project/** folder.
