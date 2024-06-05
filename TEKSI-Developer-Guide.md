@@ -208,6 +208,11 @@ Project properties / datasources:
 
 Add new layers with a connection-definition: service = "pg_tww" ,  ssl_mode = "bevorzugen" (prefer?). Like this there will be no entry "sslmode=*" in the project-file and therefor, if automatic transaction is enabled, all tww-layers will toggle editing together.
 
+**Note: **
+See this background article about the [PostgresSQL Connection service (pgconf service)](https://www.opengis.ch/2024/05/28/the-postgresql-connection-service-file-and-why-we-love-it/)
+And the new [QGIS plugin PG service parser](https://plugins.qgis.org/plugins/pg_service_parser/) that helps you define and manage PostgresSQL Connections easily
+
+
 The .qgs project and related files are stored in the **project/** folder.
 
 The `.qgs` project is configured with recent functionalities developped and available with each release
