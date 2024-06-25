@@ -21,7 +21,7 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 
 /!\ **QGIS** [3.30] and newer break the digitize action for QGEP and TEKSI Wastewater!!!
 
-/!\ **QGIS** [3.34.7](https://www.qgis.org/de/site/forusers/download.html#) should fix digitize action soon.
+/!\ **QGIS** [3.34.8](https://www.qgis.org/de/site/forusers/download.html#) fix digitize action and is required for TEKSI wastewater.
 
 /!\ **postgres** version 12 will not be updated after end of 2024, please consider upgrading
 
