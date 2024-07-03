@@ -35,7 +35,7 @@ Please indicate your interest in development a module street lighting by email t
 14:45 Closing
 
 Next meetings:
-* [QGIS User Day 2024 in Berne](https://www.qgis.ch/2024/03/11/save-the-date-reunion-des-utilisateurs-2024.html)
+* [QGIS User Day 2024 in Berne](https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2024.html)
 * [Technical group Meeting July 9th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-07-09-(Technical-Group))
 * Summer break in August
 * TEKSI User Day 2. September 2024 in La Chaux-de-Fonds
