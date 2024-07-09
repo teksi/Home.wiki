@@ -13,6 +13,9 @@ Invited:
 
 
 ## Technical discussion
+* Presentation of the project : Outils et processus d’installation, de gestion et  de mise à jour des modules TEKSI by T. Produit (IG Group SA)
+* Update on release 2024.0 (A. Poncet)
+* ...
 
 Next meetings:
 * Summer break in August
