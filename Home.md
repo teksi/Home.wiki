@@ -22,6 +22,9 @@ And about QGIS :
 * [TEKSI Module for wastewater network management (QGEP Project)](https://github.com/QGEP/QGEP)
 * [Module Architecture](https://github.com/teksi/Home/wiki/Module-architecture)
 
+## open source Community
+* [TEKSI open source Community](https://github.com/teksi/Home/wiki/Community)
+
 ## Links
 * [WIKI](https://github.com/teksi/Home/wiki)
 * [Meetings](https://github.com/teksi/Home/wiki#meetings)
