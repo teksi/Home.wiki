@@ -54,12 +54,13 @@ TODO : Here comes a table with the different modules available, essential links 
 * [Technical Group Meeting October 8th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-10-08-(Technical-Group))
 * Board Meeting September 26th, 2024, online
 * [Technical Group Meeting September 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-09-10-(Technical-Group))
-* [TEKSI User Day September 2nd, 2024, La Chaux-de-Fonds](https://www.teksi.ch/2-septembre-2024-atelier-national-teksi-reservez-la-date/)
+* [TEKSI User Day September 2nd, 2024, La Chaux-de-Fonds - register now](https://www.teksi.ch/de/teksi-anwendertag-2-september-2024-anmeldung-offen/)
 * Board Meeting August 26th, 2024, Lausanne (morning with Group secretaries)
-* [Technical group Meeting July 9th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-07-09-(Technical-Group))
+
 
 ### Past events (and protocols)
 2024
+* [Technical group Meeting July 9th, 2024 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2024-07-09-(Technical-Group))
 * Board Meeting June 27th, 2024, online
 * [User Group Meeting June 26th, 2024, 13:30 - 14:30](https://github.com/teksi/Home/wiki/Meeting-2024-06-26-(User-Group))
 * [QGIS User Day 2024, Berne](https://www.qgis.ch/2024/03/11/save-the-date-anwendertreffen-2024.html)
