@@ -13,7 +13,7 @@ Invited:
 
 
 ## Technical discussion
-* Add Basket to data models https://github.com/teksi/wastewater/pull/327 (Cyril)
+* ...
 
 Next meetings:
 * [Technical Group Meeting December 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group))
