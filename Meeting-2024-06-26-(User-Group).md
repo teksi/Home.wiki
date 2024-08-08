@@ -20,7 +20,7 @@
 
 * Les réunions seront principalement Online par équipes projet pour rédiger une description de demande de  nouvelle fonctionnalité mais un moins une 1x par année tous les membres du groupe utilisateurs de manière physique pour une vision de l'avancé de l'ensemble des projets en cours.
 
-**Fixer la régularité des séances (Fabien)**
+**Fixer la régularité des séances**
 
 Les séances seront agendées 4x par année par groupe projet (donc une au moins avec tous les membres du groupe utilisateurs).
 
