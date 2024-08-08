@@ -22,7 +22,7 @@ Les réunions seront principalement Online par équipes projet pour rédiger une
  - Création d'une documentation du processus de saisie sur QGEP
  - Architecture Export modèles cantonaux (GWP, SIRE, Aquafri -> MGDM, RAEPA)
  - Import des inspections caméras des canalisations
- - Qfied
+ - Qfied avec TEKSI
 
 
   * Fixer la régularité des séances (bimestriel, 4 x par année, durant la journée utilisateurs du 02.09.2024) (Fabien)
