@@ -14,7 +14,7 @@
 
 4. Discussion des prochaines étapes (Fabien) 35’
 
-  * Bref résumé de la feuille de route (Stefan) -> voir slip power-point
+  4.1 Bref résumé de la feuille de route (Stefan) -> voir slip power-point
 
   * Discussion du mode de fonctionnement
 
