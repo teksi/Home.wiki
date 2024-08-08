@@ -33,7 +33,7 @@
 
 Les séances seront agendées 4x par année par groupe projet (donc une au moins avec tous les membres du groupe utilisateurs).
 
-**Esquisser les besoins et les tâches des utilisateurs
+**Esquisser les besoins et les tâches des utilisateurs**
 
   * Création d'une documentation du processus de saisie sur QGEP
 
