@@ -36,7 +36,9 @@
 
     * Qfied avec TEKSI
 
- idées supplémentaires comme l’échange pratique des utilisateur QWAT)
+**Divers**
+
+Organiser une journée d’échange pratique des utilisateur QWAT
 
 **Prochaine date(s)**
 
