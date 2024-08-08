@@ -29,12 +29,26 @@
 
   * Qfied avec TEKSI
 
-
 **Fixer la régularité des séances (Fabien)**
-Les séances seront agendées 4x par année
-**Esquisser les besoins et les tâches des utilisateurs (montrer la liste des nouvelles fonctions de la dernière journée utilisateur, idées supplémentaires comme l’échange pratique des utilisateur QWAT)**
+
+Les séances seront agendées 4x par année par groupe projet (donc une au moins avec tous les membres du groupe utilisateurs).
+
+**Esquisser les besoins et les tâches des utilisateurs
+
+  * Création d'une documentation du processus de saisie sur QGEP
+
+  * Architecture Export modèles cantonaux (GWP, SIRE, Aquafri -> MGDM, RAEPA)
+
+  * Import des inspections caméras des canalisations
+
+  * Qfied avec TEKSI
+
+ idées supplémentaires comme l’échange pratique des utilisateur QWAT)
+
 **Prochaine date(s)**
+
 02.09.2024 Atelier national 2024 à La Chaux-de-Fond
 
 ### 5. Clôture de la séance
+
 14h30 : Fin de la séance
