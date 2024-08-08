@@ -28,16 +28,13 @@ Les séances seront agendées 4x par année par groupe projet (donc une au moins
 
 *  Proposition des groupes projets : 
 
-* 
+    * Création d'une documentation du processus de saisie sur QGEP
 
+    * Architecture Export modèles cantonaux (GWP, SIRE, Aquafri -> MGDM, RAEPA)
 
-  * Création d'une documentation du processus de saisie sur QGEP
+    * Import des inspections caméras des canalisations
 
-  * Architecture Export modèles cantonaux (GWP, SIRE, Aquafri -> MGDM, RAEPA)
-
-  * Import des inspections caméras des canalisations
-
-  * Qfied avec TEKSI
+    * Qfied avec TEKSI
 
  idées supplémentaires comme l’échange pratique des utilisateur QWAT)
 
