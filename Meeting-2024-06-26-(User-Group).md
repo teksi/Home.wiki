@@ -30,10 +30,10 @@
   * Qfied avec TEKSI
 
 
-  * Fixer la régularité des séances (bimestriel, 4 x par année, durant la journée utilisateurs du 02.09.2024) (Fabien)
+### Fixer la régularité des séances (bimestriel, 4 x par année, durant la journée utilisateurs du 02.09.2024) (Fabien)
 Les séances seront agendées 4x par année
-  * Esquisser les besoins et les tâches des utilisateurs (montrer la liste des nouvelles fonctions de la dernière journée utilisateur, idées supplémentaires comme l’échange pratique des utilisateur QWAT)
-  * Prochaine date(s)
+###   * Esquisser les besoins et les tâches des utilisateurs (montrer la liste des nouvelles fonctions de la dernière journée utilisateur, idées supplémentaires comme l’échange pratique des utilisateur QWAT)
+###   * Prochaine date(s)
 02.09.2024 Atelier national 2024 à La Chaux-de-Fond
 
 ### 5. Clôture de la séance
