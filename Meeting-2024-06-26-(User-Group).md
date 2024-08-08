@@ -30,6 +30,9 @@ Les séances seront agendées 4x par année par groupe projet (donc une au moins
 
 * Création d'une documentation du processus de saisie sur QGEP
 
+
+  * Création d'une documentation du processus de saisie sur QGEP
+
   * Architecture Export modèles cantonaux (GWP, SIRE, Aquafri -> MGDM, RAEPA)
 
   * Import des inspections caméras des canalisations
