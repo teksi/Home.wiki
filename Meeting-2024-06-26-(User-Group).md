@@ -1,10 +1,10 @@
 # Protocol
 
 13h30 : Début de la séance
-1. Accueil et introduction (Stefan / Fabien) 5’ 
+## 1. Accueil et introduction (Stefan / Fabien) 5’ 
 
 
-2. Présentation des candidats (candidats)
+## 2. Présentation des candidats (candidats)
 
    [Slides user group meeting](https://www.teksi.ch/wp-content/uploads/20240626_TEKSI-User-Group-FINAL.pdf)
 
@@ -14,7 +14,7 @@
 
 4. Discussion des prochaines étapes (Fabien) 35’
 
-### ## 4.1 Bref résumé de la feuille de route (Stefan) -> voir slip power-point
+4.1 Bref résumé de la feuille de route (Stefan) -> voir slip power-point
 
   * Discussion du mode de fonctionnement
 
