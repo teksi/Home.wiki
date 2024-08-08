@@ -1,18 +1,18 @@
 # Protocol
 
 13h30 : Début de la séance
-## 1. Accueil et introduction (Stefan / Fabien) 5’ 
+### 1. Accueil et introduction (Stefan / Fabien) 5’ 
 
 
-## 2. Présentation des candidats (candidats)
+### 2. Présentation des candidats (candidats)
 
    [Slides user group meeting](https://www.teksi.ch/wp-content/uploads/20240626_TEKSI-User-Group-FINAL.pdf)
 
-3. Vote du nouveau secrétaire (Stefan)
+### 3. Vote du nouveau secrétaire (Stefan)
 
   * Fabien Cattin est nommé nouveau secrétaire du groupe utilisateurs.
 
-4. Discussion des prochaines étapes (Fabien) 35’
+### 4. Discussion des prochaines étapes (Fabien) 35’
 
 4.1 Bref résumé de la feuille de route (Stefan) -> voir slip power-point
 
@@ -31,5 +31,5 @@ Les séances seront agendées 4x par année
   * Prochaine date(s)
 02.09.2024 Atelier national 2024 à La Chaux-de-Fond
 
-5. Clôture de la séance
+### 5. Clôture de la séance
 14h30 : Fin de la séance
