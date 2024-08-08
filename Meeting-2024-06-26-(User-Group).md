@@ -38,11 +38,11 @@
 
 **Divers**
 
-Organiser une journée d’échange pratique des utilisateur QWAT
+ * Organiser une journée d’échange pratique des utilisateur QWAT
 
-**Prochaine date(s)**
+**Prochaine date**
 
-02.09.2024 Atelier national 2024 à La Chaux-de-Fond
+ * 02.09.2024 Atelier national 2024 à La Chaux-de-Fond
 
 ### 5. Clôture de la séance
 
