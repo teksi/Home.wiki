@@ -13,9 +13,18 @@
   * Fabien Cattin est nommé nouveau secrétaire du groupe utilisateurs.
 
 4. Discussion des prochaines étapes (Fabien) 35’
+
   * Bref résumé de la feuille de route (Stefan) -> voir slip power-point
+
   * Discussion du mode de fonctionnement
-Les réunions seront principalement Online par équipes projet mais un moins une 1x par année tous ensemble de manière physique.
+
+Les réunions seront principalement Online par équipes projet pour rédiger une description de demande de  nouvelle fonctionnalité mais un moins une 1x par année tous ensemble de manière physique pour une vision de l'avancé des thème identifiés.
+ * Création d'une documentation du processus de saisie sur QGEP
+ * Architecture Export modèles cantonaux (GWP, SIRE, Aquafri -> MGDM, RAEPA)
+ * Import des inspections caméras des canalisations
+ * Qfied
+
+
   * Fixer la régularité des séances (bimestriel, 4 x par année, durant la journée utilisateurs du 02.09.2024) (Fabien)
 Les séances seront agendées 4x par année
   * Esquisser les besoins et les tâches des utilisateurs (montrer la liste des nouvelles fonctions de la dernière journée utilisateur, idées supplémentaires comme l’échange pratique des utilisateur QWAT)
