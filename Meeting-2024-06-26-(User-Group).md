@@ -38,7 +38,7 @@
 
 **Divers**
 
- * Organiser une journée d’échange pratique des utilisateur QWAT
+ * Organiser une journée d’échange pratique des utilisateurs QWAT
 
 **Prochaine date**
 
