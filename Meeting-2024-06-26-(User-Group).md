@@ -10,10 +10,10 @@
 
 3. Vote du nouveau secrétaire (Stefan)
 
-Fabien Cattin est nommé nouveau secrétaire du groupe utilisateurs.
+  * Fabien Cattin est nommé nouveau secrétaire du groupe utilisateurs.
 
 4. Discussion des prochaines étapes (Fabien) 35’
-  * Bref résumé de la feuille de route (Stefan)
+  * Bref résumé de la feuille de route (Stefan) -> voir slip power-point
   * Discussion du mode de fonctionnement
 Les réunions seront principalement Online par équipes projet mais un moins une 1x par année tous ensemble de manière physique.
   * Fixer la régularité des séances (bimestriel, 4 x par année, durant la journée utilisateurs du 02.09.2024) (Fabien)
