@@ -6,7 +6,7 @@ Coordination:
 Fabien Cattin (user Group Secretary) (FC)
 
 Present: 
-* Stefan Burckhardt (coordinateur) (SB), Urs Kaufmann (Holinger Thun) (UK),
+* Stefan Burckhardt (coordinateur) (SB), Urs Kaufmann (Holinger Thun) (UK), Ayoub Ismaïl (Ville de Pully) (AI), Romain Mabillard (Ville de Pully) (RM)
 
 Excused:
 Valentine Arrieta (Géoconseils) (VA), Jean-Pierre Dupuy (Morges) (JD), Gildas Allaz (La Chaux-de-Fonds) (GA), Marion Nappez (Newis) (MN),
