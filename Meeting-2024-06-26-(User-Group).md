@@ -9,7 +9,7 @@ Present:
 * Stefan Burckhardt (coordinateur) (SB), Linda Viguet (Lausanne) (LV), Rémi Bovard (Vevey) (RB), Yann Gilliéron (Romanel-sur-Lausanne) (YG), Urs Kaufmann (Holinger Thun) (UK), Ayoub Ismaïl (Pully) (AI), Romain Mabillard (Pully) (RM), Gérard Sollberger (HKD Géomatique Vaud) (GS), Florian Drändle (Gruner AG) (FD), Gabriela Mutu (Newis) (GM)
 
 Excused:
-* Valentine Arrieta (Géoconseils) (VA), Jean-Pierre Dupuy (Morges) (JD), Gildas Allaz (La Chaux-de-Fonds) (GA), Marion Nappez (Newis) (MN),
+* Valentine Arrieta (Géoconseils) (VA), Jean-Pierre Dupuy (Morges) (JD), Gildas Allaz (La Chaux-de-Fonds) (GA), Marion Nappez (Newis) (MN), Timothée Produit (IG group) (TP)
 
 # Protocol
 
