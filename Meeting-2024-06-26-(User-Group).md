@@ -14,7 +14,7 @@ Valentine Arrieta (Géoconseils) (VA), Jean-Pierre Dupuy (Morges) (JD), Gildas A
 # Protocol
 
 13h30 : Début de la séance
-### 1. Accueil et introduction (Stefan / Fabien) 5’ 
+### 1. Accueil et introduction (Stefan / Fabien)
 
 
 ### 2. Présentation des candidats (candidats)
@@ -25,9 +25,9 @@ Valentine Arrieta (Géoconseils) (VA), Jean-Pierre Dupuy (Morges) (JD), Gildas A
 
   * Fabien Cattin est nommé nouveau secrétaire du groupe utilisateurs.
 
-### 4. Discussion des prochaines étapes (Fabien) 35’
+### 4. Discussion des prochaines étapes (Fabien)
 
-**Bref résumé de la feuille de route (Stefan) -> voir slip power-point**
+**Bref résumé de la feuille de route (Stefan) -> voir slide power-point**
 
 **Discussion du mode de fonctionnement**
 
