@@ -3,13 +3,13 @@ Time: 13:30 - 14:30
 Place: Online
 
 Coordination:
-Fabien Cattin (user Group Secretary) (FCN)
+Fabien Cattin (user Group Secretary) (FC)
 
 Present: 
-* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP)
+* Stefan Burckhardt (coordinateur) (SB), Urs Kaufmann (Holinger Thun) (UK),
 
 Excused:
-Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+Valentine Arrieta (Géoconseils) (VA), Jean-Pierre Dupuy (Morges) (JD), Gildas Allaz (La Chaux-de-Fonds) (GA), Marion Nappez (Newis) (MN),
 
 # Protocol
 
