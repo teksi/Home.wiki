@@ -9,7 +9,16 @@ Coordination:
 Valentine Arrieta (Service Providers Group Secretary)
 
 Present:
-Valentine Arrieta (VA), Stefan Burckhardt (SB), Moritz Brenecke (MB), Cyril Meder-Graf (CM), Arnaud Poncet (AP), Gerard Sollberger (GS)
+Valentine Arrieta (VA), Frederic Bonzon (FB), Stefan Burckhardt (SB), Cyril Meder-Graf (CM), Gerard Sollberger (GS)
 
 
 Topics:
+Accueil et introduction (Valentine)
+Présentation des candidats (candidats)
+Vote du nouveau secrétaire (Stefan) 10’ 
+Discussion des prochaines étapes (Valentine) 35’
+Esquisser les besoins et les tâches du groupe – Thèmes pour workshop D a la journée des utilisateurs
+Prochaines dates / Certifications
+Clôture de la séance
+
+
