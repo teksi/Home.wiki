@@ -9,17 +9,18 @@ Coordination:
 Valentine Arrieta (Service Providers Group Secretary)
 
 Present:
-Valentine Arrieta (VA), Frederic Bonzon (FB), Stefan Burckhardt (SB), Cyril Meder-Graf (CM), Gerard Sollberger (GS)
+Valentine Arrieta (VA), Frederic Bonzon (FB), Moritz Brennecke (MB), Stefan Burckhardt (SB), Cyril Meder-Graf (CM), Gerard Sollberger (GS)
 
 
 Topics:
 * Accueil et introduction (Valentine)
 Bienvenu é Frederic Bonzon qui joint pour la première foi
 
-* Présentation des candidats (candidats)
+* Présentation des candidats (candidats) / Vote du nouveau secrétaire (Stefan) 10’ 
 No response for a new secretaire up to now. 
 
-Reminder on goals of the group - see https://github.com/teksi/Home/wiki/Meeting-2022-08-23-(Providers-Group)
+[Reminder on goals of the group](https://github.com/teksi/Home/wiki/Meeting-2022-08-23-(Providers-Group)
+)
 
 Add certification sur site web: https://www.teksi.ch/modules/
 Share details of 9 competeces. link google for group
@@ -28,7 +29,6 @@ Share details of 9 competeces. link google for group
 
 Valentine presents the tasks of a secretary.
 
-* Vote du nouveau secrétaire (Stefan) 10’ 
 * Discussion des prochaines étapes (Valentine) 35’
 Esquisser les besoins et les tâches du groupe – Thèmes pour workshop D a la journée des utilisateurs
 
