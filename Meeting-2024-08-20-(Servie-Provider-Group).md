@@ -13,12 +13,14 @@ Valentine Arrieta (VA), Frederic Bonzon (FB), Stefan Burckhardt (SB), Cyril Mede
 
 
 Topics:
-Accueil et introduction (Valentine)
-Présentation des candidats (candidats)
-Vote du nouveau secrétaire (Stefan) 10’ 
-Discussion des prochaines étapes (Valentine) 35’
+* Accueil et introduction (Valentine)
+* Présentation des candidats (candidats)
+* Vote du nouveau secrétaire (Stefan) 10’ 
+* Discussion des prochaines étapes (Valentine) 35’
 Esquisser les besoins et les tâches du groupe – Thèmes pour workshop D a la journée des utilisateurs
-Prochaines dates / Certifications
-Clôture de la séance
+
+* Prochaines dates / Certifications (Cyril)
+
+* Clôture de la séance
 
 
