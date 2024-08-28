@@ -8,33 +8,34 @@ We rely on similar git based development process as QGIS, see [here](https://doc
 
 ## Modules
 
-* TEKSI wastewater & GEP : under development (actual state is QGEP project : )
+* TEKSI wastewater & GWMP : Pre release is out, we are on the final testing phase (actual state is QGEP project : )
 * TEKSI drinking water : waiting for TEKSI wastewater (actual state is QWAT project : )
 * TEKSI distant heating : Pilot project
 
 ## Github organization : 
 - [X] TEKSI
 
-## Modules repositories :
+## Modules repositories and abbreviations:
 
-- [x] wastewater
-- [x] drinking_water
-- [x] distance_heating
+- [x] wastewater / TWW
+- [x] drinking_water / TDW
+- [x] district_heating / TDH
 
 ## Databases names
 
 - [x] wastewater
 - [x] drinking_water
-- [x] distance_heating
+- [x] district_heating
 
 
 ## Datamodel
 
-The datamodel is based on SQL implementation on recent versions of postgreSQL / postgis.
+The datamodel :
+* is based on an SQL implementation on recent versions of postgreSQL / postgis.
+* uses **English** terms.
+* uses lowercase and underscores as naming convention (as proposed [here](https://stackoverflow.com/questions/2878248/postgresql-naming-conventions))
 
-The datamodel structure uses **English** terms.
-
-Files are stored in the **datamodel/** folder.
+Files used for the datamodel generation and upgrade are stored in the **datamodel/** folder.
 
 Guidelines around datamodel choices are available here (TBD)
 
