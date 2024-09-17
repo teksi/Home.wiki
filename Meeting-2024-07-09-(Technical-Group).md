@@ -24,4 +24,5 @@ Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsb√
 Next meetings:
 * Summer break in August
 * [TEKSI User Day September 2nd, 2024, La Chaux-de-Fonds](https://www.teksi.ch/2-septembre-2024-atelier-national-teksi-reservez-la-date/)
-* [Technical Group Meeting September 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-09-10-(Technical-Group))
+* [Technical Group Meeting September 10th, 2024, 13:30 - 15:00 online] cancelled due to too many absences
+* [Technical Group Meeting October 8th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-10-08-(Technical-Group)))
