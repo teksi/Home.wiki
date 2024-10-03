@@ -18,6 +18,7 @@ Release 2024.0
   - https://github.com/teksi/wastewater/issues/348#issuecomment-2389490812
   - https://github.com/teksi/wastewater/issues/398 (Arnaud)
 * Overview of issues: https://github.com/teksi/wastewater/milestone/1 - define prios and timeline
+  * Audit: https://github.com/teksi/wastewater/pull/249
 * New [pre-releasae 2024.0.2](https://github.com/teksi/wastewater/releases/tag/2024.0.2) for testing available
 
 qgep improvments
