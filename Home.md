@@ -46,6 +46,10 @@ TODO : Here comes a table with the different modules available, essential links 
 ## Meetings
 
 ### Planned
+2025
+* TEKSI User Day 2025, Autumn 2025 (September or November) - more infos will follow
+* TEKSI General Assembly 2025, Save the date March 25th, 2025 in Morges
+
 2024
 * [Technical Group Meeting December 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group))
 * Board Meeting December 2nd, 2024, Clarens
@@ -54,11 +58,11 @@ TODO : Here comes a table with the different modules available, essential links 
 * Board Meeting October 31th, 2024, online
 * Service Provider Group - Certification of TEKSI Service providers - Hand in applications until October 30th to V. Arrieta (for more information contact info@teksi.ch)
 * [Technical Group Meeting October 8th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-10-08-(Technical-Group))
-* Board Meeting September 26th, 2024, online
 
 
 ### Past events (and protocols)
 2024
+* Board Meeting September 26th, 2024, online
 * [Technical Group Meeting September 10th, 2024, 13:30 - 15:00 online] was cancelled due to too many abscences
 * [TEKSI User Day September 2nd, 2024, La Chaux-de-Fonds - register now](https://www.teksi.ch/de/teksi-anwendertag-2-september-2024-anmeldung-offen/)
 * Board Meeting August 26th, 2024, Lausanne (morning with Group secretaries)
