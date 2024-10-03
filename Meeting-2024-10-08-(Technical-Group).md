@@ -20,6 +20,9 @@ Release 2024.0
 * Overview of issues: https://github.com/teksi/wastewater/milestone/1 - define prios and timeline
 * New [pre-releasae 2024.0.2](https://github.com/teksi/wastewater/releases/tag/2024.0.2) for testing available
 
+qgep improvments
+* INTERLIS Import / Export Testdata https://github.com/QGEP/QGEP/issues/871 - subclass error wastewater structure
+
 Release 2024.1
 * Add Basket to data models https://github.com/teksi/wastewater/pull/327 (Cyril)
 * Overview of issues: https://github.com/teksi/wastewater/milestone/5
