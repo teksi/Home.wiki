@@ -13,8 +13,16 @@ Invited:
 
 
 ## Technical discussion
-* Translation of TEKSI wastewater project - status and if needed assigning tasks for finishing quickly https://github.com/teksi/wastewater/issues/398 (Arnaud)
+Release 2024.0
+* Translation of TEKSI wastewater project - status and if needed assigning tasks for finishing quickly
+  - https://github.com/teksi/wastewater/issues/348#issuecomment-2389490812
+  - https://github.com/teksi/wastewater/issues/398 (Arnaud)
+* Overview of issues: https://github.com/teksi/wastewater/milestone/1 - define prios and timeline
+* New [pre-releasae 2024.0.2](https://github.com/teksi/wastewater/releases/tag/2024.0.2) for testing available
+
+Release 2024.1
 * Add Basket to data models https://github.com/teksi/wastewater/pull/327 (Cyril)
+* Overview of issues: https://github.com/teksi/wastewater/milestone/5
 
 Next meetings:
 * [Technical Group Meeting November 12th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-11-12-(Technical-Group))
