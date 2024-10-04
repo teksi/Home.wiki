@@ -10,7 +10,13 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
-
+* Direct communication
+  - New Discord : https://discord.gg/bsBJ3XHUKq
+  - Share new releases informations
+  - Share bug discoveries
+  - Share bug fixes
+  - Share new features
+Open to : any TEKSI user / contributor / developer
 
 ## Technical discussion
 Release 2024.0
