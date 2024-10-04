@@ -24,6 +24,7 @@ And about QGIS :
 
 ## open source Community
 * [TEKSI open source Community](https://github.com/teksi/Home/wiki/Community)
+* [Chat with us on Discord](https://discord.gg/bsBJ3XHUKq)
 
 ## Links
 * [WIKI](https://github.com/teksi/Home/wiki)
