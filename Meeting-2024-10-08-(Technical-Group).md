@@ -4,19 +4,24 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited: 
-* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+Present: 
+* Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP)
 
-# Agenda - please add your topics
+Excused:
+* Urs Kaufmann (Holinger Thun) (UK), Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
+
+# Protocol
 
 ## Organisation
-* Direct communication
+* Direct communication: AP presents a new way of information:
   - New Discord : https://discord.gg/bsBJ3XHUKq
   - Share new releases informations
   - Share bug discoveries
   - Share bug fixes
   - Share new features
 Open to : any TEKSI user / contributor / developer
+To join click on the link and register.
+Easy way to share things on development and bugs. No github account needed. Let us know what you think about and if this helps you to keep track on what is going on.
 
 ## Technical discussion
 Release 2024.0
@@ -37,6 +42,9 @@ qgep improvments
   - subclass error wastewater structure - this is not a bug, but a data error. 
   - SB has added new checks so that missing betreiberref / eigentuemerref will be checked and a summary is given before export starts really. This has to be corrected before an export is possible. Dito for datenherrref and datenlieferantref - here only as warning - but export will proceed. But needs to be adapted before importing VSA-DSS 2020 as there these two references are MANDATORY (see also updated documentation (pull request https://github.com/QGEP/docs/pull/228)
 
+![](https://raw.githubusercontent.com/QGEP/docs/44c97b1d1a60ed4a78bbdbfaf70b88b4d19a1b44/en/admin-guide/interlis-io/images/export_check_fk_owner_null.png)
+
+![](https://raw.githubusercontent.com/QGEP/docs/44c97b1d1a60ed4a78bbdbfaf70b88b4d19a1b44/en/admin-guide/interlis-io/images/export_check_fk_owner_null_details.png)
 
 Planned Release 2024.1 - preparations
 * Add Basket to data models https://github.com/teksi/wastewater/pull/327 (Cyril)
