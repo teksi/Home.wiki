@@ -258,9 +258,30 @@ It is so easy to define userspecific backgroundmaps as qlr-file and then just dr
 
 Files are stored in the **plugin/** folder.
 
+Minimal requirements for python libraries should be stored in xxx (to be defined)
+
+
+TWW:
+Module plugin to add functionality for 
+* Creating wastewater structures and reaches (Wizard)
+* Network following
+* Check production readyness
+* INTERLIS Import / Export (planned to be moved to an extra plugin for all TEKSI modules (TEKSI INTERLIS Transfer (TIT) plugin, planned development)
+
+TDH:
+No module plugin. All functionalities use QGIS functions.
+
+TIT:
+Future plugin for all TEKSI modules to handle INTERLIS Import / Export including Protection tubes / Control cables 
+
+TMT:
+TEKSI Mangement Plugin (planned development)
+ 
+
 Guidelines around QGIS plugin choices are available here (TBD)
 * [Swiss locator plugin](https://plugins.qgis.org/plugins/swiss_locator/)
 * [Trackable QGIS Project plugin](https://plugins.qgis.org/plugins/trackable_project_files/)
+* [QGIS plugin PG service parser](https://plugins.qgis.org/plugins/pg_service_parser/)
 
 ## Roles
 The following roles are supported:
