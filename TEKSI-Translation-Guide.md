@@ -23,6 +23,10 @@ To ease translation and improve quality, [glossaries](https://help.transifex.com
 
 https://docs.google.com/spreadsheets/d/1qeoCVwdOLyhdLHqVKsOzZ5zyle3iiQd1pVTFKU_rbGU/edit?usp=sharing
 
+In Transifex, it can be seen like that :
+
+![image](https://github.com/user-attachments/assets/095480b2-05ef-4dc0-b232-c59f358e363f)
+
 ## Translations rules and good practices
 
 Use official terms when possible as first rule. And take care about specific details of attention listed here under.
