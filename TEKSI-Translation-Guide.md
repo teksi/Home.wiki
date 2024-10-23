@@ -26,6 +26,8 @@ https://docs.google.com/spreadsheets/d/1qeoCVwdOLyhdLHqVKsOzZ5zyle3iiQd1pVTFKU_r
 In Transifex, it can be seen like that :
 
 ![image](https://github.com/user-attachments/assets/095480b2-05ef-4dc0-b232-c59f358e363f)
+![image](https://github.com/user-attachments/assets/c9e87f6e-1cef-4385-a24d-9e1ad76c0e48)
+
 
 ## Translations rules and good practices
 
