@@ -13,7 +13,7 @@ https://explore.transifex.com/teksi/
 
 Here you will be able to join any "project" you want to help to translate (just after your account is created and your joining request is accepted) :
 
-![image](https://github.com/user-attachments/assets/4ac4887a-0e6d-4487-b53f-eef095beff43)
+![image](https://github.com/user-attachments/assets/09a7f9d7-8b1e-4f56-9399-3b70fe95596f)
 
 Old organisations are still available for [QWAT](https://explore.transifex.com/qwat/) and [QGEP](https://explore.transifex.com/qgep/)
 
