@@ -50,3 +50,20 @@ these blue value_en should keep his name.
 **Do not translate field aliases of value list!.**
 
 Value lists are tables with name "classname"_"fieldname". In the example: class reach_point, field elevation_accuracy
+
+## Translation automation and update mechanisms
+
+Translations assets (documentation, project, plugin) are provided and updated by the CI using Transifex API and GitHub actions.
+
+In a general way :
+* Documentation translation is updated every day
+* Project translation is done every release or triggered manually
+* Plugin translation is done every release
+
+### How to trigger a translation update
+
+1. Go to the corresponding workflow https://github.com/teksi/wastewater/actions/workflows/project-translation.yml
+2. Click run workflow (you have to be member of TEKSI GitHub organisation to do it)
+3. Refresh the page
+4. Once the workflow is done (about 2m30s) click on it and click on summary
+5. Here you will find the translated project file available to download
