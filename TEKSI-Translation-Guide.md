@@ -51,6 +51,14 @@ these blue value_en should keep his name.
 
 Value lists are tables with name "classname"_"fieldname". In the example: class reach_point, field elevation_accuracy
 
+### Value-map field widgets
+
+Database `type` items/attributes (like ws_type) can only be translated manually (translate Description and not Value!) 
+
+![image](https://github.com/user-attachments/assets/a7e84627-5f7d-4180-b925-5cdc0594540b)
+
+See https://github.com/teksi/wastewater/issues/60 for more information about that.
+
 ## Translation automation and update mechanisms
 
 Translations assets (documentation, project, plugin) are provided and updated by the CI using Transifex API and GitHub actions.
