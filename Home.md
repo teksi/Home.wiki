@@ -62,7 +62,9 @@ TODO : Here comes a table with the different modules available, essential links 
 
 ### Past events (and protocols)
 2024
+* Board Meeting October 31th, 2024, online
 * Service Provider Group - Certification of TEKSI Service providers - Hand in applications until October 30th to V. Arrieta (for more information contact info@teksi.ch)
+* Webinar QGIS / DJANGO October 28th, 2024, Online, 
 * [Technical Group Meeting October 8th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-10-08-(Technical-Group))
 * Board Meeting September 26th, 2024, online
 * [Technical Group Meeting September 10th, 2024, 13:30 - 15:00 online] was cancelled due to too many abscences
