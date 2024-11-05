@@ -37,6 +37,8 @@ QGEP 1.6.4 Testing - Feedbacks on
 * and ARA Bauwerk: https://github.com/QGEP/qgepqwat2ili/pull/178
 * Model Baker / t_basket for VSA-KEK Export: https://github.com/QGEP/qgepqwat2ili/pull/160
 
+If solved then a 1.6.5 will be published (within 3 weeks)
+
 ## Information
 * Project Kickoff 9A/9B is planned on November 07th and will aim to start the conception phase for TEKSI Modules release management, installation and update
 * Next provider group is planned on November 19th in Lausanne
