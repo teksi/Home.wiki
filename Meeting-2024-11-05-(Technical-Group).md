@@ -10,7 +10,7 @@ Present:
 Excused:
  Jean-Pierre Dupuy (Morges) (JD), Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
-# Agenda - please add your topics
+# Agenda
 
 ## Organisation
 * Next year meetings
