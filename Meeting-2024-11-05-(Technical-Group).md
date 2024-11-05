@@ -27,6 +27,9 @@ Excused: Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 * Final release - what is blocking? Close all Critical bugs then ok
   + Separate application and symbology triggers: https://github.com/teksi/wastewater/issues/485 - review and adapt. Can be added with 2024.1
   + Provide extra sql script to delete all data as temporary solution (SB)
+  + Several styles in project: only the first one is translated to other language https://github.com/teksi/wastewater/issues/481 (QGIS Upstream issue)
+    - On QGIS side this will not be available before March 2025 (LTR)
+    - Workaround: Make documentation how to copy part of the styles to get valid de / fr projects - provide version on github for download so not everyone has to make it on it's own.
 
 QGEP 1.6.4 Testing - Feedbacks on 
 * error messages https://github.com/QGEP/qgepqwat2ili/issues/176
