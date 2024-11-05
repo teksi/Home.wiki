@@ -20,8 +20,9 @@ Excused: Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
 ## Technical discussion
 * Pre-Release 2024.0.3 https://github.com/teksi/wastewater/releases
-* Check if further error messages should be displayed: https://github.com/teksi/wastewater/pull/457
-* 2024-10-30-fix-loosing-coordinates-interlis-import https://github.com/teksi/wastewater/pull/484
+* Errors found and fixed:
+  + Check if further error messages should be displayed: https://github.com/teksi/wastewater/pull/457
+  + 2024-10-30-fix-loosing-coordinates-interlis-import https://github.com/teksi/wastewater/pull/484
 * Is another Pre-release needed?
 * Final release - what is blocking?
 
