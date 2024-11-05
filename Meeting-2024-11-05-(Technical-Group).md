@@ -50,6 +50,7 @@ _At the TEKSI User Day the migration process from qgep (VSA-DSS / SIA405 Wastewa
 _To support you on questions regarding this migration step by step we would like to offer an online Q & A Session for the next 2-4 months where you can raise your pending questions concerning application in your organization and environment._
 _Arnaud Poncet-Montanges (Technical Secretary) and Stefan Burckhardt (Coordinator) will be present to respond to you and share experiences and hurdles found (and solved)._
 _Please send in your specific question 2 days beforehand so we can prepare well._
+* 26.11. / 17.12.2024, dates in January and February to be defined.
 
 Next meetings:
 * [Technical Group Meeting December 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group))
