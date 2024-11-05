@@ -32,9 +32,7 @@ QGEP 1.6.4 Testing - Feedbacks on
 _Dear TEKSI Members_
 _At the TEKSI User Day the migration process from qgep (VSA-DSS / SIA405 Wastewater 2015) to TEKSI Wastewater (VSA-DSS / SIA405 Wastewater 2020.1) was presented in a workshop._
 _To support you on questions regarding this migration step by step we would like to offer an online Q & A Session for the next 2-4 months where you can raise your pending questions concerning application in your organization and environment._
-
 _Arnaud Poncet-Montanges (Technical Secretary) and Stefan Burckhardt (Coordinator) will be present to respond to you and share experiences and hurdles found (and solved)._
-
 _Please send in your specific question 2 days beforehand so we can prepare well._
 
 Next meetings:
