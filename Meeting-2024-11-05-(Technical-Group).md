@@ -30,6 +30,7 @@ Excused: Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
   + Several styles in project: only the first one is translated to other language https://github.com/teksi/wastewater/issues/481 (QGIS Upstream issue)
     - On QGIS side this will not be available before March 2025 (LTR) - AP opens issue on QGIS side (high priority)
     - Workaround: Make documentation how to copy part of the styles to get valid de / fr projects - provide version on github for download so not everyone has to make it on it's own.
+    - Add UK to the French translation group and / or provide Excel to AP
 
 QGEP 1.6.4 Testing - Feedbacks on 
 * error messages https://github.com/QGEP/qgepqwat2ili/issues/176
