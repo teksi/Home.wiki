@@ -12,7 +12,10 @@ Excused: Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 # Agenda
 
 ## Organisation
-* Next year meetings
+* Next year meetings: Technical focus Migration 2015 -> 2020.1 / First Version of District Heating / Developments on CI and Tools
+* 2nd Tuesday of the month - still ok? 8-10 meetings with a summer break (July? / August)
+* AP will provide new invitations
+* Marion Nappez, up to now with Newis will join Geoconseils SA. She will join the technical group from 2025 on.
 
 ## Technical discussion
 * Pre-Release 2024.0.3 https://github.com/teksi/wastewater/releases
