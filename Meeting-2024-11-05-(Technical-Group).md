@@ -41,6 +41,7 @@ If solved then a 1.6.5 will be published (within 3 weeks)
 
 ## Information
 * Project Kickoff 9A/9B is planned on November 07th and will aim to start the conception phase for TEKSI Modules release management, installation and update
+* Offer for 9C geowerkstatt should be handed in this week
 * Next provider group is planned on November 19th in Lausanne
 * Migration support: Offered by A. Poncet and S. Burckhardt on: 
 QGEP -> TEKSI TWW Migration Q & A Session: 
