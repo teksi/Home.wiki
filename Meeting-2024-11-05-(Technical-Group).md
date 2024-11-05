@@ -42,8 +42,8 @@ If solved then a 1.6.5 will be published (within 3 weeks)
 ## Information
 * Project Kickoff 9A/9B is planned on November 07th and will aim to start the conception phase for TEKSI Modules release management, installation and update
 * Next provider group is planned on November 19th in Lausanne
-* Migration support: Offered by A. Poncet and S. Burckhardt on 
-* QGEP -> TEKSI TWW Migration Q & A Session: 
+* Migration support: Offered by A. Poncet and S. Burckhardt on: 
+QGEP -> TEKSI TWW Migration Q & A Session: 
 _Dear TEKSI Members_
 _At the TEKSI User Day the migration process from qgep (VSA-DSS / SIA405 Wastewater 2015) to TEKSI Wastewater (VSA-DSS / SIA405 Wastewater 2020.1) was presented in a workshop._
 _To support you on questions regarding this migration step by step we would like to offer an online Q & A Session for the next 2-4 months where you can raise your pending questions concerning application in your organization and environment._
