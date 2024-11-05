@@ -23,8 +23,10 @@ Excused: Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 * Errors found and fixed:
   + Check if further error messages should be displayed: https://github.com/teksi/wastewater/pull/457
   + 2024-10-30-fix-loosing-coordinates-interlis-import https://github.com/teksi/wastewater/pull/484
-* Is another Pre-release needed?
-* Final release - what is blocking?
+* Is another Pre-release needed? No
+* Final release - what is blocking? Close all Critical bugs then ok
+  + Separate application and symbology triggers: https://github.com/teksi/wastewater/issues/485 - review and adapt. Can be added with 2024.1
+  + Provide extra sql script to delete all data as temporary solution (SB)
 
 QGEP 1.6.4 Testing - Feedbacks on 
 * error messages https://github.com/QGEP/qgepqwat2ili/issues/176
