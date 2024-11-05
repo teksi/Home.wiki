@@ -9,7 +9,7 @@ Present:
 
 Excused: Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
-# Agenda
+# Protocol:
 
 ## Organisation
 * Next year meetings: Technical focus Migration 2015 -> 2020.1 / First Version of District Heating / Developments on CI and Tools
