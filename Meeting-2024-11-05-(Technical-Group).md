@@ -23,7 +23,7 @@ Excused: Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 * Errors found and fixed:
   + Check if further error messages should be displayed: https://github.com/teksi/wastewater/pull/457
   + 2024-10-30-fix-loosing-coordinates-interlis-import https://github.com/teksi/wastewater/pull/484
-* Is another Pre-release needed? No
+* Is another Pre-release needed? Yes 2024.0.4 - please test and if within 2 weeks there are no critical bugs a Release 2024.0 will be published!
 * Final release - what is blocking? Close all Critical bugs then ok
   + Separate application and symbology triggers: https://github.com/teksi/wastewater/issues/485 - review and adapt. Can be added with 2024.1
   + Provide extra sql script to delete all data as temporary solution (SB)
