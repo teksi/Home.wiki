@@ -39,6 +39,12 @@ QGEP 1.6.4 Testing - Feedbacks on
 
 If solved then a 1.6.5 will be published (within 3 weeks)
 
+## Different Numbering system for in- and outlet channels 
+* In qgep Inlets / Outlet are numbered starting from North and then clockwise 
+* Geopoint Lütolf has a numbering system starting with the outlet as starting point and then clockwise. If there are several outlets than a primary outlet has to be defined. 
+* SG opens a feature request and documents the difference and their needs. Also add special cases that would have to be considered (several outlets, how to interpret field notes in a few years, ...). Can we really synchronize field notes and display in a map?
+
+
 ## Information
 * Project Kickoff 9A/9B is planned on November 07th and will aim to start the conception phase for TEKSI Modules release management, installation and update
 * Offer for 9C geowerkstatt should be handed in this week
