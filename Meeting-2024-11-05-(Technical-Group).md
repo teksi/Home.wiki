@@ -16,6 +16,7 @@ Excused: Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 * 2nd Tuesday of the month - still ok? 8-10 meetings with a summer break (July? / August)
 * AP will provide new invitations
 * Marion Nappez, up to now with Newis will join Geoconseils SA. She will join the technical group from 2025 on.
+* AP talks with Saeid if he interested in further invitations.
 
 ## Technical discussion
 * Pre-Release 2024.0.3 https://github.com/teksi/wastewater/releases
