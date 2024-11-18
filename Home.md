@@ -55,7 +55,7 @@ TODO : Here comes a table with the different modules available, essential links 
 2024
 * [Technical Group Meeting December 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group))
 * Board Meeting December 2nd, 2024, Clarens
-* Service Provider Group - Next meeting planned in Lausanne on November 18th, 2024 
+* Service Provider Group - Lausanne on November 18th, 2024 10.00 - 12:00
 
 
 ### Past events (and protocols)
