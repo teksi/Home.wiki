@@ -1,4 +1,4 @@
-# Agenda Tuesday August 20th, 2024
+# Agenda Monday November 18th, 2024
 Focus: Service Providers Group Meeting 
 
 Time: 10:00 - 12:00
