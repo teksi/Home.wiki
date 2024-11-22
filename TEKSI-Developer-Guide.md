@@ -199,6 +199,46 @@ We strongly discourage users to create views **referencing other views**. This c
 
 ### Triggers
 
+
+## Delta files
+To be able to updgrade adaptions to the datam model each change needs to be accompied with a delta sql.
+
+This has to integrate 
+* the new parts of the data model
+* It should support checking on the used SRID 
+* UPDATE statements, if content of data has to be modified
+
+Delta files have to be placed in the respective delta folder of each module:
+* [tdh](https://github.com/teksi/district_heating/tree/main/datamodel/update) - no delta folder yet
+* [tww](https://github.com/teksi/wastewater/tree/main/datamodel/update) - no delta folder yet
+* [qgep](https://github.com/QGEP/datamodel/tree/master/delta)
+* [qwat](https://github.com/qwat/qwat-data-model/tree/master/update/delta)
+
+
+### SRID in CREATE Statements
+
+Use the following code as wrapper and add SQL statements with 
+
+DO $$
+DECLARE
+    srid_value INTEGER;
+`BEGIN`
+    `-- Récupérer la valeur SRID depuis la table qwat_sys.settings`
+    `SELECT value INTO srid_value FROM qwat_sys.settings WHERE name = 'srid';`
+
+    `...`
+
+`END $$;`
+
+Instead of for example:
+`ALTER TABLE qwat_od.sia405pt_protection_tube ADD COLUMN geometry3d_geometry geometry('COMPOUNDCURVEZ', :SRID);`
+
+use:
+
+-- Construire et exécuter la commande ALTER TABLE avec la valeur SRID récupérée
+`EXECUTE format('ALTER TABLE qwat_od.sia405pt_protection_tube ADD COLUMN geometry3d_geometry geometry(''COMPOUNDCURVEZ'', %s)', srid_value);`
+
+
 ## QGIS project
 **Note :**
 Always use [Trackable QGIS Project Plugin](https://plugins.qgis.org/plugins/trackable_project_files/) to develope QGIS projects - so the file is human readable.
