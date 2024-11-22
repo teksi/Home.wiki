@@ -219,11 +219,16 @@ Delta files have to be placed in the respective delta folder of each module:
 
 Use the following code as wrapper and add SQL statements with 
 
-DO $$
-DECLARE
-    srid_value INTEGER;
+`DO $$`
+
+`DECLARE`
+
+`    srid_value INTEGER;`
+
 `BEGIN`
+
     `-- Récupérer la valeur SRID depuis la table qwat_sys.settings`
+
     `SELECT value INTO srid_value FROM qwat_sys.settings WHERE name = 'srid';`
 
     `...`
@@ -231,12 +236,15 @@ DECLARE
 `END $$;`
 
 Instead of for example:
+
 `ALTER TABLE qwat_od.sia405pt_protection_tube ADD COLUMN geometry3d_geometry geometry('COMPOUNDCURVEZ', :SRID);`
 
 use:
 
--- Construire et exécuter la commande ALTER TABLE avec la valeur SRID récupérée
+`-- Construire et exécuter la commande ALTER TABLE avec la valeur SRID récupérée`
+
 `EXECUTE format('ALTER TABLE qwat_od.sia405pt_protection_tube ADD COLUMN geometry3d_geometry geometry(''COMPOUNDCURVEZ'', %s)', srid_value);`
+
 
 
 ## QGIS project
