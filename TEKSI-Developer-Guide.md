@@ -195,13 +195,16 @@ Scripts are store in the `datamodel/view` folder. The corresponding scripts shou
 We strongly discourage users to create views **referencing other views**. This can lead to overly complicated upgrades when dealing with datamodel alterations (postgreSQL locks).
 
 
-### Functions
+### Functions and Triggers
 
-### Triggers
+Functions and triggers are stored in the `tww_app` schema.
 
+They can be removed and recreated easily.
+
+They include the business logic of the application and interact with the datamodel other schema to insert data at the expected place.
 
 ## Delta files
-To be able to updgrade adaptions to the datam model each change needs to be accompied with a delta sql.
+To be able to updgrade adaptions to the data model each change needs to be accompied with a delta sql.
 
 This has to integrate 
 * the new parts of the data model
