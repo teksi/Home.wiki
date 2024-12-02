@@ -17,14 +17,15 @@ Topics:
 MB will share the role of secretary with VA. He will be responsible for preparing meetings based on requests from other members of the group and for writing the report. He will also take part in board meetings. VA will still be in charge of certifications, of linking technical and user groups, and monitoring training.
 
 # Training for service providers (Valentine and Moritz) 40’ 
-These training sessions will only be available to Teksi members, at a frequency of half a day per year. The financial aspect has to be discussed at the next board meeting.
+These training sessions will only be available to TEKSImembers, at a frequency of half a day per year. The financial aspect has to be discussed at the next board meeting.
 
-GS has volunteered to be responsible for these training sessions, which will take place in the form of a webinar. Coordination with the technical group will be necessary so they can deliver certain presentations. The following topics have been proposed: IT provider, server administration, module installation, and basic configuration.
+GS has volunteered to be responsible for these training sessions, which will take place in the form of a **webinar**. Coordination with the technical group will be necessary so they can deliver certain presentations. The following topics have been proposed: IT provider, server administration, module installation, and basic configuration.
 
 # Training for users (Valentine and Moritz) 40’
-Someone from the user group should take charge of organizing these training sessions, at a frequency of half a day per year per module and in coordination with Lucie Nicolier for the provider group.
+Someone from the user group should take charge of organizing these training sessions, at a frequency of **half a day per year per module** and in coordination with Lucie Nicolier for the provider group.
  
 Users will need to meet certain prerequisites:
+
 	1. have basic knowledge of QGIS
 	2. have completed VSA courses 2 and 3
 
@@ -34,7 +35,7 @@ The idea of setting up a help desk is currently on hold. It has been agreed that
 # Miscellaneous 15'
 FB needs to provide feedback regarding the crowdfunding campaign.
 
-The Discord channel created to ask questions to the TEKSI community has been presented. Its use and availability to the general public through the website have not been deemed necessary at this time.
+The [Discord channel](https://discord.gg/bsBJ3XHUKq) created to ask questions to the TEKSI community has been presented. Its use and availability to the general public through the website have not been deemed necessary at this time.
 
 To ensure the quality of certified providers, a satisfaction survey could be submitted to users.
 
