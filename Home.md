@@ -60,6 +60,7 @@ TODO : Here comes a table with the different modules available, essential links 
 
 ### Past events (and protocols)
 2024
+* [Service provider group Meeting Novenber 18th, 2024 10:00 - 12:00](https://github.com/teksi/Home/wiki/Meeting-2024-11-18-(Service-Provider-Group))
 * Service Provider Group - Certification of TEKSI Service providers online: November 13th, 2024. Hand in applications until October 30th to V. Arrieta (for more information contact info@teksi.ch)
 * [Technical Group Meeting November 05th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-11-05-(Technical-Group))
 * Board Meeting October 31th, 2024, online
