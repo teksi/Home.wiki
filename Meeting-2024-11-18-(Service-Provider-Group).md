@@ -27,7 +27,6 @@ Someone from the user group should take charge of organizing these training sess
 Users will need to meet certain prerequisites:
 	1. have basic knowledge of QGIS
 	2. have completed VSA courses 2 and 3
-	3. 
 
 # Help Desk 20'
 The idea of setting up a help desk is currently on hold. It has been agreed that users should contact the providers when they encounter a problem, and the providers will escalate the issue via GitHub if necessary. However, a knowledge base could be set up later if needed.
