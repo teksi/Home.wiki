@@ -17,6 +17,9 @@ Invited:
 * TEKSI Wastewater pre-release 2020.0.4: missing issues for release 2020.1
 
 * qgep missing issues for release 1.6.5
+  - t_basket for VSA-KEK (Damiano) https://github.com/QGEP/qgepqwat2ili/pull/183 
+  - fix ARA Bauwerk export (Stefan) https://github.com/QGEP/qgepqwat2ili/pull/178
+
 
 Next meetings:
 * to be defined - continue to use 2nd Tuesday in the month?
