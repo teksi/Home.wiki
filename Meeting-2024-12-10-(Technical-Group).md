@@ -31,6 +31,7 @@ Excused:
   - Disable / Enable Symbology Triggers on tww - should be backported to qgep also?
   - Advanced import options on INTERLIS Import - Update / append, selection / deselection of full classes and/or datasets
   - Description and offers for 9C TEKSI INTERLIS Tools (TIT)
+  - 
   - ...
 
 ## Technical discussion
@@ -50,6 +51,10 @@ Excused:
 * Qt6 compatibility
   - see hints in https://github.com/orgs/teksi/discussions/105
 
+* New member: Marion Nappez, geoconseils SA will join from January
 
 Next meetings:
-* to be defined - continue to use 2nd Tuesday in the month?
+* continue to use 2nd Tuesday in the month
+* AP sends invitations
+* Exception January - 3rd Tuesday
+
