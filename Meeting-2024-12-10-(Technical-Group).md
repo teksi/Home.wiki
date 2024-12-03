@@ -13,7 +13,9 @@ Invited:
 
 
 ## Technical discussion
-* ...
+* TEKSI Wastewater pre-release 2020.0.4: missing issues for release 2020.1
+
+* qgep missing issues for release 1.6.5
 
 Next meetings:
 * to be defined - continue to use 2nd Tuesday in the month?
