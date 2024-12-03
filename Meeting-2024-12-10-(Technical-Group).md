@@ -11,6 +11,7 @@ Invited:
 
 ## Organisation
 
+* List of small wins in 2024?
 
 ## Technical discussion
 * TEKSI Wastewater pre-release 2020.0.4: missing issues for release 2020.1
