@@ -44,6 +44,9 @@ Invited:
   - multi-edit
   - Urs provides issues as description
 
+* Qt6 compatibility
+  - see hints in https://github.com/orgs/teksi/discussions/105
+
 
 Next meetings:
 * to be defined - continue to use 2nd Tuesday in the month?
