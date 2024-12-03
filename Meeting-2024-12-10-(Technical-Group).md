@@ -32,10 +32,17 @@ Invited:
 
 ## Technical discussion
 * TEKSI Wastewater pre-release 2020.0.4: missing issues for release 2020.1
+  - QGIS translation process - some work needed there to be able to fully translate the new tww project
+  - Adaption in project file: Bio_ecol_assesment - new class prefix out of datamodel change: 
 
 * qgep missing issues for release 1.6.5
   - t_basket for VSA-KEK (Damiano) https://github.com/QGEP/qgepqwat2ili/pull/183 
   - fix ARA Bauwerk export (Stefan) https://github.com/QGEP/qgepqwat2ili/pull/178
+
+* QGIS Switzerland enhancement proposal
+  - dxf export special character
+  - multi-edit
+  - Urs provides issues as description
 
 
 Next meetings:
