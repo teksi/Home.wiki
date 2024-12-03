@@ -13,7 +13,7 @@ Invited:
 
 * List of small wins in 2024?
   - Possibility of INTERLIS Import
-  - Efforts for the future on how to evolve - Projects 9A CI
+  - Efforts for the future on how to evolve - Projects 9A CI and 9B TMMT: first results December 18th, presentation mid January 15th (final results of conception phase for 9A and 9B)
   - New options of QGIS implemented in the project - constraints, styles, symbology, variables
   - Improved documentation for how to translate, re-implement translation system also to TEKSI District heating https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide
   - QGIS enhancement proposals out of the work of TEKSI - blank spaces in relations (new there is a warning), translation of project, ...
@@ -27,6 +27,7 @@ Invited:
   - Improved selection options on export (not yet 100%)
   - Disable / Enable Symbology Triggers on tww - should be backported to qgep also?
   - Advanced import options on INTERLIS Import - Update / append, selection / deselection of full classes and/or datasets
+  - Description and offers for 9C TEKSI INTERLIS Tools (TIT)
   - ...
 
 ## Technical discussion
