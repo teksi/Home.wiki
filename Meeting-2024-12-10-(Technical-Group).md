@@ -44,7 +44,7 @@ Excused:
   - fix ARA Bauwerk export (Stefan) https://github.com/QGEP/qgepqwat2ili/pull/178
 
 * QGIS Switzerland enhancement proposal
-  - dxf export special character
+  - dxf export special character  (Sorry, tried with the encoding ISO-8859-1 (works not), but with cp1250 or cp1252 it's ok for ‰ or for ä)
   - multi-edit
   - Urs provides issues as description: Multiedit https://github.com/qgis/QGIS/issues/51623, https://github.com/QGEP/QGEP/issues/739
 
