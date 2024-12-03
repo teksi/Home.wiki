@@ -18,6 +18,8 @@ Invited:
   - Improved documentation for how to translate, re-implement translation system also to TEKSI District heating https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide
   - QGIS enhancement proposals out of the work of TEKSI - blank spaces in relations (new there is a warning), translation of project, ...
   - Protoype for TEKSI District Heating
+  - POC that a new TEKSI module can be built on the same architecture principales and definitions in the Developers guide
+  - Identification of harmonization needs - and starting to implement - also on qwat
   - Improved Development Guide https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide
   - TEKSI Wastewater - all the pre-releases - variables in the project file
   - Check on production readyness of tww - prefix, Default values for dataowner / provider
