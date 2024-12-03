@@ -55,5 +55,5 @@ Excused:
 Next meetings:
 * continue to use 2nd Tuesday in the month
 * AP sends invitations
-* Exception January - 3rd Tuesday
+* Exception January - 3rd Tuesday - 20.1.2025 instead of 13.1.
 
