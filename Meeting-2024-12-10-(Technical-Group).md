@@ -46,7 +46,7 @@ Excused:
 * QGIS Switzerland enhancement proposal
   - dxf export special character
   - multi-edit
-  - Urs provides issues as description
+  - Urs provides issues as description: Multiedit https://github.com/qgis/QGIS/issues/51623, https://github.com/QGEP/QGEP/issues/739
 
 * Qt6 compatibility
   - see hints in https://github.com/orgs/teksi/discussions/105
