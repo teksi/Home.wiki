@@ -12,6 +12,20 @@ Invited:
 ## Organisation
 
 * List of small wins in 2024?
+  - Possibility of INTERLIS Import
+  - Efforts for the future on how to evolve - Projects 9A CI
+  - New options of QGIS implemented in the project - constraints, styles, symbology, variables
+  - Improved documentation for how to translate, re-implement translation system also to TEKSI District heating https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide
+  - QGIS enhancement proposals out of the work of TEKSI - blank spaces in relations (new there is a warning), translation of project, ...
+  - Protoype for TEKSI District Heating
+  - Improved Development Guide https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide
+  - TEKSI Wastewater - all the pre-releases - variables in the project file
+  - Check on production readyness of tww - prefix, Default values for dataowner / provider
+  - Improved INTERLIS import / export speed
+  - Improved selection options on export (not yet 100%)
+  - Disable / Enable Symbology Triggers on tww - should be backported to qgep also?
+  - Advanced import options on INTERLIS Import - Update / append, selection / deselection of full classes and/or datasets
+  - ...
 
 ## Technical discussion
 * TEKSI Wastewater pre-release 2020.0.4: missing issues for release 2020.1
