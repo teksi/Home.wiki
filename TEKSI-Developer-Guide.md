@@ -261,10 +261,11 @@ Project properties / datasources:
 * transaction mode: **automatic transaction groups** 
 * set the option **Evaluate default values on provider side**
 
-Add new layers with a connection-definition: 
-service = `pg_tww` ,  ssl_mode = `prefer`. 
+Add new layers with a connection-definition:
+tww: service = `pg_tww` ,  ssl_mode = `prefer`. 
+tdh: service = `pg_tdh` ,  ssl_mode = `prefer`. 
 
-Like this there will be no entry "sslmode=*" in the project-file and therefore, if automatic transaction is enabled, all tww-layers will toggle editing together.
+Like this there will be no entry "sslmode=*" in the project-file and therefore, if automatic transaction is enabled, all layers will toggle editing together.
 For more information QGIS Docs [Creating a stored Connection](https://docs.qgis.org/3.34/en/docs/user_manual/managing_data_source/opening_data.html#creating-a-stored-connection) 
 
 **Notes :**
