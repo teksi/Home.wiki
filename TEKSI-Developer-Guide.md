@@ -278,8 +278,9 @@ The .qgs project and related files are stored in the **project/** folder.
 
 The `.qgs` project is configured with recent functionalities developped and available with each release
 
-Translation:
-The TEKSI .qgs project should be edited in English and not translate any data model objects, layers, value lists etc. to another language.
+**Translation:**
+
+The TEKSI .qgs project should be edited in **English **and not translate any data model objects, layers, value lists etc. to another language.
 This will be managed with a connected CI workflow that generates a ts file (background see https://www.opengis.ch/de/2018/09/11/qgis-speaks-a-lot-of-languages/), that then will be used to make the translation of the elements on transifex and then automatically create the language *_xx.qm (e.g. German *_de.qm) for the available languages.
 * Example for setting up of transifex see [https://github.com/teksi/wastewater/tree/main/docs#translation-process](https://github.com/teksi/wastewater/tree/main/docs#translation-process)
 * [Start Demo project with translation](https://teksi.github.io/wastewater/installation-guide/workstation.html#install-the-demo-project)
