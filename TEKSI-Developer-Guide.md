@@ -317,7 +317,10 @@ Example: all relations to organisation, pipe_profile for reach
 
 ![image](https://github.com/user-attachments/assets/78071d29-3531-485c-b15e-55194f647598)
 
-FK-fields that refer to tables with many records (> 100?) should not be configured as value relation for performance reasons. Use then relation reference 
+![20241206_attributformular_beziehung_fk_operator](https://github.com/user-attachments/assets/f55500b1-7ddb-42d5-a4d6-9f28645c56f7)
+
+
+FK-fields that refer to tables with many records (> 100?) **should not be configured as value relation** for performance reasons. Use then **relation reference** !
 
 
 Background maps
