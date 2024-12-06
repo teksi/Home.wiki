@@ -285,28 +285,35 @@ This will be managed with a connected CI workflow that generates a ts file (back
 * Example for setting up of transifex see [https://github.com/teksi/wastewater/tree/main/docs#translation-process](https://github.com/teksi/wastewater/tree/main/docs#translation-process)
 * [Start Demo project with translation](https://teksi.github.io/wastewater/installation-guide/workstation.html#install-the-demo-project)
 
-* Be aware: QGIS 3.34.10 has several restrictions concerning translations: **no translation** of map theme names, style names, labels of a symbology, field-alias just in one style (!!), layergroup name inside a layergroup, variables, value map descriptions
+* Be aware: QGIS 3.34.10 has several restrictions concerning translations: 
+
+**no translation** of map theme names, style names, labels of a symbology, field-alias just in one style (!!), layergroup name inside a layergroup, variables, value map descriptions
 
 
 Guidelines around QGIS project choices are available here (TBD)
 * naming convention for qgis relations: names are optional. Use the referencing field/layer as name (normaly the fk_field). If there are two or more relations from the referencing field to different views, there can also the referenced layer be in the name
+
+![20241206_projekteigenschaften_beziehungen](https://github.com/user-attachments/assets/ac97e579-e7dd-480a-a4c6-aae8b8ca7e4b)
+
 * use relations only, if they are necessary (e.g. to create a connection to a record on the map). Otherwise use "Wertbeziehung", e.g. for vl-tables, attribut that are similar to valuelists like "owner", "dataowner", "pipe_profil".
 * naming conventions for calculated fields (not defined, no calculated fields in the tww-project)
 * naming conventions on views? Should be defined under 'views'?
-* project variables $variables: naming convention: tww_*
-* project colors: c_tww_*, for colors that are defined in the sia-Norm
+* project variables `$variables`: naming convention: `tww_*`
+* project colors: `c_tww_*`, for colors that are defined in the sia-Norm
 * views for subclasses - type attribute
 * Map templates
 * QGIS calculated fields
 * How to deal with custom symbologies
-* See also https://github.com/QGEP/QGEP/issues/772
+* See also [https://github.com/QGEP/QGEP/issues/772](https://github.com/QGEP/QGEP/issues/772)
 * ...
 
-Valuelists: attributes with valuelists are configured with value relations
+Valuelists: attributes with valuelists are configured with **value relations**
 
 ![image](https://github.com/user-attachments/assets/9a849a9f-77a7-4de2-ae39-fd3f8865fb48)
 
-FK-fields (foregin key) should also be configured as value relations if there is no need to add objects in the related table or to choose an object on the map. Advantage: no problem with multiedit. Example: all relations to organisation, pipe_profile for reach
+FK-fields (foregin key) should also be configured as **value relations** if there is no need to add objects in the related table or to choose an object on the map. Advantage: no problem with multiedit. 
+
+Example: all relations to organisation, pipe_profile for reach
 
 ![image](https://github.com/user-attachments/assets/78071d29-3531-485c-b15e-55194f647598)
 
