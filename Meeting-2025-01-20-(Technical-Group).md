@@ -11,7 +11,24 @@ Invited:
 
 ## Organisation
 
-
+## QGIS new features
+These new features might be of interest for TEKSI modules
+* [Feature: Add “Linear Referencing” symbol layer type](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-add-linear-referencing-symbol-layer-type) - interesting new feature to visualize channel damages from VSA-KEK import on reach (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog340/images/entries/ac3d8027aaa1dce55a600831bbe0a51d890f9206)
+* [Feature: Introduce stacked diagrams ](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-introduce-stacked-diagrams) - e.g. to display public and private length of sewer system per community (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog340/images/entries/798c8f7ffe9acd928e7df5820212b39f22ef42fd.png)
+* [Feature: Allow users to save expression functions in QGIS project file](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-allow-users-to-save-expression-functions-in-qgis-project-file) - to discuss if this would facilitate certain things. (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog340/images/entries/fb459ca9362a65771713ed9b571b12a265e0b45d)
+* [Feature: Add circles intersection digitizing tool](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-add-circles-intersection-digitizing-tool) - supports now construction of points with two measure
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog340/images/entries/990ee4bd78f0d0732ca02562ce953bed4c9443a8.png)
+* [Feature: Add maximum distance setting for point labels](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-maximum-distance-setting-for-point-labels) - might be used to improve placement of labels (since ([3.38](https://www.qgis.org/project/visual-changelogs/visualchangelog338))
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/cf8223309d9bf77cf5634a7166706e3b9841bda9.png)
+* [Feature: Add z range filter option for layout maps](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-z-range-filter-option-for-layout-maps) - could allow to easily find out if canalisation is in the groundwater or not (since ([3.38](https://www.qgis.org/project/visual-changelogs/visualchangelog338))
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/c7f2cc35cfaf4a101ee2be654688142fb83ac055.gif)
+* see also [Feature: Add @map_z_range variables reflecting the map’s z range values](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-map_z_range-variables-reflecting-the-maps-z-range-values)
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/ab7a53d114337665cded7fd178658144222d1962.gif)
+* [Feature: Duplicate policy on fields when duplicating features](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-duplicate-policy-on-fields-when-duplicating-features) - to better specify if an attribute should be copied or not when beeing duplicated (e.g. when cutting reaches - see [https://github.com/teksi/wastewater/issues/422](https://github.com/teksi/wastewater/issues/422)) (since ([3.38](https://www.qgis.org/project/visual-changelogs/visualchangelog338))
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/76e7f27309a07b9bb7e61a074efa81c1340bfbed)
 
 ## Technical discussion
 
