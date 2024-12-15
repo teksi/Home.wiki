@@ -35,8 +35,10 @@ These new features might be of interest for TEKSI modules
 ![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/28e6ac14aac9b118efadc23167f795da2bc0c19c.png)
 * [Feature: Import/ Export ‘DXF Export’ dialog settings](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-import-export-dxf-export-dialog-settings) - and saving Import / Export settings is now also implemented! All features sponsored by QGIS Switzerland
 ![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/7f343b6a090823e6a090f4a33423cdd52fb655a8)
-* [Feature: Add elevation range to project properties](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-elevation-range-to-project-properties) - project definition of elevation range - easy way to secure that z values are within z range of community
+* [Feature: Improved Export Layers to DXF algorithm](https://www.qgis.org/project/visual-changelogs/visualchangelog336/#feature-improved-export-layers-to-dxf-algorithm) - and more options (already since ([3.36](https://www.qgis.org/project/visual-changelogs/visualchangelog336))
+* [Feature: Add elevation range to project properties](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-elevation-range-to-project-properties) - project definition of elevation range - easy way to secure that z values are within z range of community (since ([3.38](https://www.qgis.org/project/visual-changelogs/visualchangelog338))
 ![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/c9f0765306562047cdba7a675587d484d5a7ce51.png)
+* [Feature: Python support in Qt6 builds](https://www.qgis.org/project/visual-changelogs/visualchangelog336/#feature-python-support-in-qt6-builds) - QGIS 3.36 brings support for running Python under Qt 6 builds, and enables use of the PyQGIS library within Qt 6. This is a significant milestone in our ongoing journey towards full support for Qt 6! - see [also end of life qt5 Discussion](https://github.com/orgs/teksi/discussions/105)
 
 ## Technical discussion
 
