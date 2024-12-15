@@ -29,13 +29,22 @@ Excused:
   - Identification of harmonization needs - and starting to implement - also on qwat
   - Improved Development Guide https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide
   - TEKSI Wastewater - all the pre-releases - variables in the project file
-  - Check on production readyness of tww - prefix, Default values for dataowner / provider
+  - Check on production readyness of tww - check if prefix is set, check if Default values for metaattributes are set
+![grafik](https://github.com/user-attachments/assets/2162e9ba-7f97-4cc3-a1c4-5d0563a17532)
+![grafik](https://github.com/user-attachments/assets/bffe05cd-5bca-40e4-a7d3-5877e35a7499)
+  - Default values for dataowner / provider
+  - Update Symbology button
+![grafik](https://github.com/user-attachments/assets/37c78196-d381-43f6-b45f-268274bf6aaa)
+![grafik](https://github.com/user-attachments/assets/dc996f2b-c0a6-477f-bbdd-4aba5095d19b)
+  - Disable / Enable Symbology triggers
+![grafik](https://github.com/user-attachments/assets/e47e999a-714c-41d3-8ac0-be9c65acd44a)
   - Improved INTERLIS import / export speed
   - Improved selection options on export (not yet 100%)
   - Disable / Enable Symbology Triggers on tww - should be backported to qgep also?
   - Advanced import options on INTERLIS Import - Update / append, selection / deselection of full classes and/or datasets
   - Description and offers for 9C TEKSI INTERLIS Tools (TIT)
-  - 
+  - [TWW Extension Guide](https://teksi.github.io/wastewater/extensions-guide/index.html)
+  - [AG64/96 Extension](https://teksi.github.io/wastewater/extensions-guide/agxx/index.html)
   - ...
 
 ## Technical discussion
