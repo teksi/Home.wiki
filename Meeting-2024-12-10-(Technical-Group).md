@@ -36,12 +36,12 @@ Excused:
   - Update Symbology button
 ![grafik](https://github.com/user-attachments/assets/37c78196-d381-43f6-b45f-268274bf6aaa)
 ![grafik](https://github.com/user-attachments/assets/dc996f2b-c0a6-477f-bbdd-4aba5095d19b)
-  - Disable / Enable Symbology triggers
-![grafik](https://github.com/user-attachments/assets/e47e999a-714c-41d3-8ac0-be9c65acd44a)
-  - Improved INTERLIS import / export speed
-  - Improved selection options on export (not yet 100%)
   - Disable / Enable Symbology Triggers on tww - should be backported to qgep also?
-  - Advanced import options on INTERLIS Import - Update / append, selection / deselection of full classes and/or datasets
+![grafik](https://github.com/user-attachments/assets/e47e999a-714c-41d3-8ac0-be9c65acd44a)
+  - Improved INTERLIS import / export speed!
+  - Improved selection options on export (not yet 100%)
+  - [Advanced import options on INTERLIS Import](https://teksi.github.io/wastewater/admin-guide/interlis-io/index.html#interlis-import) - Update / append, selection / deselection of full classes and/or datasets
+![grafik](https://github.com/user-attachments/assets/81a9c0d9-e5d0-4c7f-a51d-09728e9fc786)
   - Description and offers for 9C TEKSI INTERLIS Tools (TIT)
   - [TWW Extension Guide](https://teksi.github.io/wastewater/extensions-guide/index.html)
   - [AG64/96 Extension](https://teksi.github.io/wastewater/extensions-guide/agxx/index.html)
