@@ -17,9 +17,13 @@ Excused:
 * List of small wins in 2024?
   - Possibility of INTERLIS Import
   - Efforts for the future on how to evolve - Projects 9A CI and 9B TMMT: first results December 18th, presentation mid January 15th (final results of conception phase for 9A and 9B)
-  - New options of QGIS implemented in the project - constraints, styles, symbology, variables
+  - New options of QGIS implemented in the project - constraints, [styles/colors](https://teksi.github.io/wastewater/user-guide/layerexplanations/twwproject.html#styles-project-colors), [map themes](https://teksi.github.io/wastewater/user-guide/layerexplanations/twwproject.html#map-themes), [project variables](https://teksi.github.io/wastewater/user-guide/layerexplanations/twwproject.html#variables)
+![](https://teksi.github.io/wastewater/_images/properties_projectcolors.jpg)
+![](https://teksi.github.io/wastewater/_images/mapthemes.jpg)
+![](https://teksi.github.io/wastewater/_images/properties_variables.jpg)
+  - [Geometry synchronization](https://teksi.github.io/wastewater/user-guide/digitizing/digitizingwastewaterstructures.html#geometry-synchronization) - If a cover level changes, the Z value of the cover’s geometry will be adjusted. When the geometry changes, the co_level attribut is adjusted as well. If both values change, the level takes precedence ...
   - Improved documentation for how to translate, re-implement translation system also to TEKSI District heating https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide
-  - QGIS enhancement proposals out of the work of TEKSI - blank spaces in relations (new there is a warning), translation of project, ...
+  - QGIS enhancement proposals out of the work of TEKSI - blank spaces in relations (new there is a warning), [Add an option to copy and paste widget configuration settings](https://github.com/qgis/QGIS/issues/58971), [Show widget type](https://github.com/qgis/QGIS/issues/58973) [translation of project](https://github.com/qgis/QGIS/issues/59609), [Use of autocomplete / dropdown widget for layers lists in QGIS](https://github.com/qgis/QGIS/issues/54957)
   - [Protoype for TEKSI District Heating](https://github.com/teksi/district_heating)
   - POC that a new TEKSI module can be built on the same architecture principales and definitions in the Developers guide
   - Identification of harmonization needs - and starting to implement - also on qwat
