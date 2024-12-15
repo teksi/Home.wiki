@@ -21,6 +21,7 @@ Excused:
 ![](https://teksi.github.io/wastewater/_images/properties_projectcolors.jpg)
 ![](https://teksi.github.io/wastewater/_images/mapthemes.jpg)
 ![](https://teksi.github.io/wastewater/_images/properties_variables.jpg)
+
   - [Geometry synchronization](https://teksi.github.io/wastewater/user-guide/digitizing/digitizingwastewaterstructures.html#geometry-synchronization) - If a cover level changes, the Z value of the cover’s geometry will be adjusted. When the geometry changes, the co_level attribut is adjusted as well. If both values change, the level takes precedence ...
   - Improved documentation for how to translate, re-implement translation system also to TEKSI District heating https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide
   - QGIS enhancement proposals out of the work of TEKSI - blank spaces in relations (new there is a warning), [Add an option to copy and paste widget configuration settings](https://github.com/qgis/QGIS/issues/58971), [Show widget type](https://github.com/qgis/QGIS/issues/58973) [translation of project](https://github.com/qgis/QGIS/issues/59609), [Use of autocomplete / dropdown widget for layers lists in QGIS](https://github.com/qgis/QGIS/issues/54957)
@@ -32,16 +33,22 @@ Excused:
   - Check on production readyness of tww - check if prefix is set, check if Default values for metaattributes are set
 ![grafik](https://github.com/user-attachments/assets/2162e9ba-7f97-4cc3-a1c4-5d0563a17532)
 ![grafik](https://github.com/user-attachments/assets/bffe05cd-5bca-40e4-a7d3-5877e35a7499)
+
   - Default values for dataowner / provider
   - Update Symbology button
 ![grafik](https://github.com/user-attachments/assets/37c78196-d381-43f6-b45f-268274bf6aaa)
 ![grafik](https://github.com/user-attachments/assets/dc996f2b-c0a6-477f-bbdd-4aba5095d19b)
+
   - Disable / Enable Symbology Triggers on tww - should be backported to qgep also?
 ![grafik](https://github.com/user-attachments/assets/e47e999a-714c-41d3-8ac0-be9c65acd44a)
+
   - Improved INTERLIS import / export speed!
   - Improved selection options on export (not yet 100%)
   - [Advanced import options on INTERLIS Import](https://teksi.github.io/wastewater/admin-guide/interlis-io/index.html#interlis-import) - Update / append, selection / deselection of full classes and/or datasets
 ![grafik](https://github.com/user-attachments/assets/81a9c0d9-e5d0-4c7f-a51d-09728e9fc786)
+![grafik](https://github.com/user-attachments/assets/2a4d05f4-f346-43b6-aacd-aab1f796305f)
+![grafik](https://github.com/user-attachments/assets/b78ff0fc-1784-4b28-bff0-5f689001c7f6)
+
   - Description and offers for 9C TEKSI INTERLIS Tools (TIT)
   - [TWW Extension Guide](https://teksi.github.io/wastewater/extensions-guide/index.html)
   - [AG64/96 Extension](https://teksi.github.io/wastewater/extensions-guide/agxx/index.html)
