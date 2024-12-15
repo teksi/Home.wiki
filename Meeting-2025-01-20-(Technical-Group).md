@@ -29,6 +29,14 @@ These new features might be of interest for TEKSI modules
 ![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/ab7a53d114337665cded7fd178658144222d1962.gif)
 * [Feature: Duplicate policy on fields when duplicating features](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-duplicate-policy-on-fields-when-duplicating-features) - to better specify if an attribute should be copied or not when beeing duplicated (e.g. when cutting reaches - see [https://github.com/teksi/wastewater/issues/422](https://github.com/teksi/wastewater/issues/422)) (since ([3.38](https://www.qgis.org/project/visual-changelogs/visualchangelog338))
 ![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/76e7f27309a07b9bb7e61a074efa81c1340bfbed)
+* [Feature: Allow users to override the layer names exported to DXF](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-allow-users-to-override-the-layer-names-exported-to-dxf) - sponsored by QGIS Switzerland (initiated by Urs(?))
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/83f65d9f8afbd45ecc0fa6b2804a7981f6192e7e.png)
+* [Feature: Add option ‘Use only selected features’ to DXF export [¶](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-option-use-only-selected-features-to-dxf-export)](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-option-use-only-selected-features-to-dxf-export) - now selection is also supported with dxf export!
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/28e6ac14aac9b118efadc23167f795da2bc0c19c.png)
+* [Feature: Import/ Export ‘DXF Export’ dialog settings](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-import-export-dxf-export-dialog-settings) - and saving Import / Export settings is now also implemented! All features sponsored by QGIS Switzerland
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/7f343b6a090823e6a090f4a33423cdd52fb655a8)
+* [Feature: Add elevation range to project properties](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-elevation-range-to-project-properties) - project definition of elevation range - easy way to secure that z values are within z range of community
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/c9f0765306562047cdba7a675587d484d5a7ce51.png)
 
 ## Technical discussion
 
