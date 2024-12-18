@@ -10,7 +10,7 @@ Invited:
 
 ## Organisation
 
-### GOALS FOR 2025
+## GOALS FOR 2025
 
 ## QGIS new features
 These new features might be of interest for TEKSI modules
