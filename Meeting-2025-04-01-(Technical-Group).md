@@ -1,4 +1,4 @@
-Time: 13:30 - 14:30
+Time: 13:30 - 15:00
 Place: Online
 
 Coordination:
