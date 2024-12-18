@@ -18,5 +18,5 @@ Invited:
 
 
 Next meetings:
-* [October 14th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
+* [October 14th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-10-14-(Technical-Group))
 
