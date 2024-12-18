@@ -12,6 +12,12 @@ Invited:
 * Protocol of December meeting was illustrated with [images of results achieved in 2024.](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group)#organisation).
 
 ## GOALS FOR 2025
+In 2025 we aim to ...
+
+* Meet once every month to
+    * Discuss and tackle technical issues regarding TEKSI Modules and QGIS
+    * 
+*
 
 ## QGIS new features
 These new features might be of interest for TEKSI modules
