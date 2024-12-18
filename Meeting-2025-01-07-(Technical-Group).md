@@ -16,7 +16,7 @@ In 2025 we aim to ...
 
 * Meet once every month to
     * Discuss and tackle technical issues regarding TEKSI Modules and QGIS
-    * 
+    * Exchange ideas and improvements for TEKSI Modules and QGIS
 *
 
 ## QGIS new features
