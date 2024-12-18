@@ -49,10 +49,15 @@ TODO : Here comes a table with the different modules available, essential links 
 
 ### Planned
 2025
+* [Technical Group Meeting December 2nd, 2024, 13:30 - 15:00 online]
+* [Technical Group Meeting November 11th, 2024, 13:30 - 15:00 online]
 * TEKSI User Day 2025, November 4th, 2025, eawag Dübendorf - more infos will follow
+* [Technical Group Meeting October 14th, 2024, 13:30 - 15:00 online]
 * Board meeting September 29th, 2025, online
+* [Technical Group Meeting September 09th, 2024, 13:30 - 15:00 online]
 * Board meeting August 22nd, 2025, Aarau
 * Board meeting June 26th, 2025, online
+* [Technical Group Meeting June 10th, 2024, 13:30 - 15:00 online]
 * Board meeting May 19th, 2025, Lausanne
 * [Technical Group Meeting May 13th, 2024, 13:30 - 15:00 online]
 * Board meeting April 28th, 2025, online
