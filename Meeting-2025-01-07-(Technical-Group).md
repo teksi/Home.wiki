@@ -11,6 +11,8 @@ Invited:
 
 ## Organisation
 
+### GOALS FOR 2025
+
 ## QGIS new features
 These new features might be of interest for TEKSI modules
 * [Feature: Add “Linear Referencing” symbol layer type](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-add-linear-referencing-symbol-layer-type) - interesting new feature to visualize channel damages from VSA-KEK import on reach (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
@@ -41,8 +43,6 @@ These new features might be of interest for TEKSI modules
 * [Feature: Python support in Qt6 builds](https://www.qgis.org/project/visual-changelogs/visualchangelog336/#feature-python-support-in-qt6-builds) - QGIS 3.36 brings support for running Python under Qt 6 builds, and enables use of the PyQGIS library within Qt 6. This is a significant milestone in our ongoing journey towards full support for Qt 6! - see [also end of life qt5 Discussion](https://github.com/orgs/teksi/discussions/105)
 
 ## Technical discussion
-
-
 
 Next meetings:
 * [February 11th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-02-11-(Technical-Group))
