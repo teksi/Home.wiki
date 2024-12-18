@@ -10,7 +10,7 @@ Present:
 Excused:
 * Saeid Rezvani (Sutter Ingenieur- und Planungsbüro AG)(SR)
 
-# Agenda - please add your topics
+# Agenda
 
 ## Organisation
 
