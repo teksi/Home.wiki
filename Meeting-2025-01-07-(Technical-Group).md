@@ -20,6 +20,10 @@ In 2025 we aim to ...
     * Exchange ideas and improvements for TEKSI Modules and QGIS
 *
 
+## Work in Progress
+
+* 9A/B/C Project : Tools and processes for installing, managing and updating TEKSI modules
+
 ## QGIS new features
 These new features might be of interest for TEKSI modules
 * [Feature: Add “Linear Referencing” symbol layer type](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-add-linear-referencing-symbol-layer-type) - interesting new feature to visualize channel damages from VSA-KEK import on reach (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
