@@ -9,6 +9,7 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
+* Welcome to Marion Nappez from Geoconseils SA
 * Protocol of December meeting was illustrated with [images of results achieved in 2024.](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group)#organisation).
 
 ## GOALS FOR 2025
