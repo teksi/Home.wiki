@@ -31,15 +31,20 @@ Excused:
   - Improved Development Guide https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide
   - TEKSI Wastewater - all the pre-releases - variables in the project file
   - Check on production readyness of tww - check if prefix is set, check if Default values for metaattributes are set
+
 ![grafik](https://github.com/user-attachments/assets/2162e9ba-7f97-4cc3-a1c4-5d0563a17532)
+
 ![grafik](https://github.com/user-attachments/assets/bffe05cd-5bca-40e4-a7d3-5877e35a7499)
 
   - Default values for dataowner / provider
   - Update Symbology button
+
 ![grafik](https://github.com/user-attachments/assets/37c78196-d381-43f6-b45f-268274bf6aaa)
+
 ![grafik](https://github.com/user-attachments/assets/dc996f2b-c0a6-477f-bbdd-4aba5095d19b)
 
   - Disable / Enable Symbology Triggers on tww - should be backported to qgep also?
+
 ![grafik](https://github.com/user-attachments/assets/e47e999a-714c-41d3-8ac0-be9c65acd44a)
 
   - Improved INTERLIS import / export speed!
