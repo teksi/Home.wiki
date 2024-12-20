@@ -4,6 +4,7 @@
 ## Developers
 * [OpenGIS](https://www.opengis.ch/)
 * [SJIB](https://www.sjib.ch/)
+* [geowerkstatt](https://www.geowerkstatt.ch/)
 * @cymed
 * @tproduit
 
