@@ -18,7 +18,7 @@ In 2025 we aim to ...
 * Meet once every month to
     * Discuss and tackle technical issues regarding TEKSI Modules and QGIS
     * Exchange ideas and improvements for TEKSI Modules and QGIS
-*
+* [Data in water distribution](https://github.com/orgs/teksi/discussions/116) - SVGW / SSIG Technical day november 2023 - basis for TEKSI water developments
 
 ## Work in Progress
 
