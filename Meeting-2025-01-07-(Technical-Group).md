@@ -28,7 +28,7 @@ In 2025 we aim to ...
 ## QGIS new features
 These new features might be of interest for TEKSI modules
 * [Feature: Add “Linear Referencing” symbol layer type](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-add-linear-referencing-symbol-layer-type) - interesting new feature to visualize channel damages from VSA-KEK import on reach (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
-![](https://www.qgis.org/project/visual-changelogs/visualchangelog340/images/entries/ac3d8027aaa1dce55a600831bbe0a51d890f9206)
+![](https://www.qgis.org/project/visual-changelogs/visualchangelog340/images/entries/ac3d8027aaa1dce55a600831bbe0a51d890f9206.png)
 * [Feature: Introduce stacked diagrams ](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-introduce-stacked-diagrams) - e.g. to display public and private length of sewer system per community (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
 ![](https://www.qgis.org/project/visual-changelogs/visualchangelog340/images/entries/798c8f7ffe9acd928e7df5820212b39f22ef42fd.png)
 * [Feature: Allow users to save expression functions in QGIS project file](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-allow-users-to-save-expression-functions-in-qgis-project-file) - to discuss if this would facilitate certain things. (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
