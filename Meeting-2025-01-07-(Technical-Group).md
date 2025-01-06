@@ -10,7 +10,8 @@ Invited:
 
 ## Organisation
 * Welcome to Marion Nappez from Geoconseils SA
-* Protocol of December meeting was illustrated with [images of results achieved in 2024.](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group)#organisation).
+* Protocol of December meeting was illustrated with [images of results achieved in 2024.](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group)#organisation) and some of these are also posted on www.teksi.ch
+* Newsletter was sent out with overview of results achieved in 2024
 
 ## GOALS FOR 2025
 In 2025 we aim to ...
@@ -22,7 +23,7 @@ In 2025 we aim to ...
 
 ## Work in Progress
 
-* 9A/B/C Project : Tools and processes for installing, managing and updating TEKSI modules
+* 9A/B/C Project : Tools and processes for installing, managing and updating TEKSI modules - next presentation mid January, steering commitee
 
 ## QGIS new features
 These new features might be of interest for TEKSI modules
@@ -54,6 +55,10 @@ These new features might be of interest for TEKSI modules
 * [Feature: Python support in Qt6 builds](https://www.qgis.org/project/visual-changelogs/visualchangelog336/#feature-python-support-in-qt6-builds) - QGIS 3.36 brings support for running Python under Qt 6 builds, and enables use of the PyQGIS library within Qt 6. This is a significant milestone in our ongoing journey towards full support for Qt 6! - see [also end of life qt5 Discussion](https://github.com/orgs/teksi/discussions/105)
 
 ## Technical discussion
+* adding descriptions de, fr, en, it to value list tables and dictionary tables
+  - qwat: https://github.com/qwat/qwat-data-model/issues/389
+  - tww: https://github.com/teksi/wastewater/issues/510
+  - tdh: https://github.com/teksi/district_heating/issues/52
 
 Next meetings:
 * [February 11th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-02-11-(Technical-Group))
