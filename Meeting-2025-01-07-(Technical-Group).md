@@ -4,7 +4,7 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited:
+Present:
 * Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
 # Agenda - please add your topics
 
@@ -58,7 +58,7 @@ These new features might be of interest for TEKSI modules
 ![](https://vault.featureos.app/uploads/attachment/upload/thumb-8c5ec8a5ba2248428064f88e443436bc.png)
 
 ## Technical discussion
-* adding descriptions de, fr, en, it to value list tables and dictionary tables and a display value
+* adding descriptions and an extra display value (that includes special characters and spaces) de, fr, en, it to value list tables and dictionary tables 
   - qwat: https://github.com/qwat/qwat-data-model/issues/389
   - tww: https://github.com/teksi/wastewater/issues/510
   - tdh: https://github.com/teksi/district_heating/issues/52
