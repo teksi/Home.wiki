@@ -64,5 +64,7 @@ These new features might be of interest for TEKSI modules
   - tdh: https://github.com/teksi/district_heating/issues/52
 
 Next meetings:
+* Q & A Migration 22.1. 9:00 -10:00
 * [February 11th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-02-11-(Technical-Group))
+* Q & A Migration 25.2 13:30 - 14:30
 
