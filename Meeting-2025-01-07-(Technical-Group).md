@@ -22,6 +22,8 @@ In 2025 we aim to ...
     * Discuss and tackle technical issues regarding TEKSI Modules and QGIS
     * Exchange ideas and improvements for TEKSI Modules and QGIS
 * [Data in water distribution](https://github.com/orgs/teksi/discussions/116) - SVGW / SSIG Technical day november 2023 - basis for TEKSI water developments - expected for 2025 / 2026
+* qwat maintenance as end of life is delayed to end of 2026.
+* Ease release process and code integration (CI) 9A project (AP)
 * Migrate from qgep to tww (Pully, Holinger, geoconseils, ig group, geopoint lütolf)
 * New datamodel tool (9B)
 * New TEKSI INTERLIS Tools (TIT) - 9C
@@ -33,7 +35,6 @@ In 2025 we aim to ...
 * Migration Geonis to twww (Morges)
 * Support construction permit process with QGIS and geocity application (Morges)
 * Integrate qfield for communities with modules tww / qgep (ig group)
-
 
 ## Work in Progress
 
@@ -79,7 +80,8 @@ These new features might be of interest for TEKSI modules
   - tdh: https://github.com/teksi/district_heating/issues/52
 
 Next meetings:
-* Q & A Migration 22.1. 9:00 -10:00
+* Q & A Migration 22.1. 9:00 -10:00  - SB will send out invitation with link to workshop slides from User Day 2024.
 * [February 11th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-02-11-(Technical-Group))
 * Q & A Migration 25.2 13:30 - 14:30
+* Save the date: [Journée Romand de la geoinformation 13.11.2025](https://georomandie.com/) - TEKSI will be present in some forms (booth, maybe talk - see call for proposals)
 
