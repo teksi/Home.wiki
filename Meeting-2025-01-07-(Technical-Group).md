@@ -20,6 +20,7 @@ In 2025 we aim to ...
     * Discuss and tackle technical issues regarding TEKSI Modules and QGIS
     * Exchange ideas and improvements for TEKSI Modules and QGIS
 * [Data in water distribution](https://github.com/orgs/teksi/discussions/116) - SVGW / SSIG Technical day november 2023 - basis for TEKSI water developments
+* ...
 
 ## Work in Progress
 
@@ -53,6 +54,8 @@ These new features might be of interest for TEKSI modules
 * [Feature: Add elevation range to project properties](https://www.qgis.org/project/visual-changelogs/visualchangelog338/#feature-add-elevation-range-to-project-properties) - project definition of elevation range - easy way to secure that z values are within z range of community (since ([3.38](https://www.qgis.org/project/visual-changelogs/visualchangelog338))
 ![](https://www.qgis.org/project/visual-changelogs/visualchangelog338/images/entries/c9f0765306562047cdba7a675587d484d5a7ce51.png)
 * [Feature: Python support in Qt6 builds](https://www.qgis.org/project/visual-changelogs/visualchangelog336/#feature-python-support-in-qt6-builds) - QGIS 3.36 brings support for running Python under Qt 6 builds, and enables use of the PyQGIS library within Qt 6. This is a significant milestone in our ongoing journey towards full support for Qt 6! - see [also end of life qt5 Discussion](https://github.com/orgs/teksi/discussions/105)
+* [Order entries in value relation widget](https://wishlist.merginmaps.com/changelog/order-entries-in-value-relation-widget)
+![](https://vault.featureos.app/uploads/attachment/upload/thumb-8c5ec8a5ba2248428064f88e443436bc.png)
 
 ## Technical discussion
 * adding descriptions de, fr, en, it to value list tables and dictionary tables
