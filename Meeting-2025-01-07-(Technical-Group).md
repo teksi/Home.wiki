@@ -58,7 +58,7 @@ These new features might be of interest for TEKSI modules
 ![](https://vault.featureos.app/uploads/attachment/upload/thumb-8c5ec8a5ba2248428064f88e443436bc.png)
 
 ## Technical discussion
-* adding descriptions de, fr, en, it to value list tables and dictionary tables
+* adding descriptions de, fr, en, it to value list tables and dictionary tables and a display value
   - qwat: https://github.com/qwat/qwat-data-model/issues/389
   - tww: https://github.com/teksi/wastewater/issues/510
   - tdh: https://github.com/teksi/district_heating/issues/52
