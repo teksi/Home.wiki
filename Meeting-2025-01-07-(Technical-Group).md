@@ -6,7 +6,7 @@ Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
 Present:
 * Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
-# Agenda - please add your topics
+# Topics
 
 ## Organisation
 * Welcome to Marion Nappez from Geoconseils SA
@@ -14,19 +14,34 @@ Present:
 * Newsletter was sent out with overview of results achieved in 2024
 
 ## GOALS FOR 2025
+The technical group members share their goals for this year:
+
 In 2025 we aim to ...
 
 * Meet once every month to
     * Discuss and tackle technical issues regarding TEKSI Modules and QGIS
     * Exchange ideas and improvements for TEKSI Modules and QGIS
-* [Data in water distribution](https://github.com/orgs/teksi/discussions/116) - SVGW / SSIG Technical day november 2023 - basis for TEKSI water developments
-* ...
+* [Data in water distribution](https://github.com/orgs/teksi/discussions/116) - SVGW / SSIG Technical day november 2023 - basis for TEKSI water developments - expected for 2025 / 2026
+* Migrate from qgep to tww (Pully, Holinger, geoconseils, ig group, geopoint lütolf)
+* New datamodel tool (9B)
+* New TEKSI INTERLIS Tools (TIT) - 9C
+* Batch export INTERLIS from tww to geoportal (geopoint lütolf) - needs re-implementation of batch export (as was available in qgepqwat2ili)
+* Integrate new data models Protection tube and Control cables in qwat, tww and tdh
+* Use VSA-DSS and VSA-KEK classes and new features such as linear referencing
+* First release of TEKSI District Heating (Morges)
+* Export SIRE and History Viewer integration on qwat / tww (geoconseils)
+* Migration Geonis to twww (Morges)
+* Support construction permit process with QGIS and geocity application (Morges)
+* Integrate qfield for communities with modules tww / qgep (ig group)
+
 
 ## Work in Progress
 
-* 9A/B/C Project : Tools and processes for installing, managing and updating TEKSI modules - next presentation mid January, steering commitee
+* 9A/B/C Project : Tools and processes for installing, managing and updating TEKSI modules - next presentations 8.1 and 16.1. (to steering commitee)
 
 ## QGIS new features
+New LTR ahead: [3.40](https://qgis.org/resources/roadmap/)
+
 These new features might be of interest for TEKSI modules
 * [Feature: Add “Linear Referencing” symbol layer type](https://www.qgis.org/project/visual-changelogs/visualchangelog340/#feature-add-linear-referencing-symbol-layer-type) - interesting new feature to visualize channel damages from VSA-KEK import on reach (since ([3.40](https://www.qgis.org/project/visual-changelogs/visualchangelog340))
 ![ac3d8027aaa1dce55a600831bbe0a51d890f9206](https://github.com/user-attachments/assets/fe3bda0e-fbb9-4a94-b988-991de08cd6a0)
