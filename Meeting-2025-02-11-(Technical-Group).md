@@ -14,7 +14,7 @@ Invited:
 
 
 ## Technical discussion
-* Roles and schemas: https://github.com/teksi/wastewater/issues/522
+* Roles and schemas - naming conventinos: https://github.com/teksi/wastewater/issues/522 and https://github.com/teksi/wastewater/blob/main/docs/en/user-guide/layerexplanations/namingconventions.rst and https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#schemas
 
 
 Next meetings:
