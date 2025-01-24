@@ -14,7 +14,7 @@ Invited:
 
 
 ## Technical discussion
-
+* Roles and schemas: https://github.com/teksi/wastewater/issues/522
 
 
 Next meetings:
