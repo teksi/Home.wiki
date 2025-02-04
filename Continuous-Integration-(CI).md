@@ -6,7 +6,14 @@ We use GitHub actions as the most popular pipelines for continuous integration. 
 
 ### Create dumps
 
+#### docker compose up -d --build
+The command `docker compose up -d --build` does the following:
 
+- `docker compose up`: Builds, (re)creates, starts, and attaches to containers for a service.
+- `-d`: Runs the containers in detached mode (in the background).
+- `--build`: Forces the rebuild of the images before starting the containers.
+
+#### docker compose exec db init_db.sh wait
 
 The command `docker compose exec db init_db.sh wait` executes the `init_db.sh` script inside the `db` container and waits for the script to complete. Here is a detailed explanation:
 
