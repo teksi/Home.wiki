@@ -32,7 +32,10 @@ QField has a QML/Javascript plugin framework through which additional functional
 Plugins can be served in two ways:
     + as a project-specific plugin that will be active for the duration of a given project session;
     + as an application plugin that will be activated when QField launches.
-First QField-pglugins can be found [here](https://github.com/topics/qfield-plugin)
+
+    Blog post: [Supercharge your fieldwork with QField’s project and app-wide plugins ](https://www.opengis.ch/2024/06/18/supercharge-your-fieldwork-with-qfields-project-and-app-wide-plugins/)
+   
+    First QField-pglugins can be found [here](https://github.com/topics/qfield-plugin)
 
 
 Next meetings:
