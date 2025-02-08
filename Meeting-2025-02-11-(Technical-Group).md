@@ -35,7 +35,7 @@ Plugins can be served in two ways:
 
     Blog post: [Supercharge your fieldwork with QField’s project and app-wide plugins ](https://www.opengis.ch/2024/06/18/supercharge-your-fieldwork-with-qfields-project-and-app-wide-plugins/)
    
-    First QField-pglugins can be found [here](https://github.com/topics/qfield-plugin)
+    First QField-plugins can be found [here](https://github.com/topics/qfield-plugin)
 
 
 Next meetings:
