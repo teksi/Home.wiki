@@ -10,7 +10,8 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
-* Financing for phase 2 of 
+* Financing for phase 2 (9AB TMMT Installation of Database) of of Outils et processus d’installation, de gestion et de mise à jour des Modules has been completed. Develompment is planned for March/April
+* Currently working of financing of phase 3 (9AB TMMT Upgrade of Database)
 
 ## Technical discussion
 * Roles and schemas - naming conventinos: https://github.com/teksi/wastewater/issues/522 and https://github.com/teksi/wastewater/blob/main/docs/en/user-guide/layerexplanations/namingconventions.rst and https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#schemas
