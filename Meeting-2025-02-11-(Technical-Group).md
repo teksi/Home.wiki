@@ -10,12 +10,16 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
-
-
+* Financing for phase 2 of 
 
 ## Technical discussion
 * Roles and schemas - naming conventinos: https://github.com/teksi/wastewater/issues/522 and https://github.com/teksi/wastewater/blob/main/docs/en/user-guide/layerexplanations/namingconventions.rst and https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide#schemas
-* Next Release - 2024.1 ? Timing? Issues
+* Next Release - 2024.1 ? Timing? 
+
+Issues:
+* [fe_sendauth: no password supplied ](https://github.com/teksi/wastewater/issues/505)
+* [3D geometries of reaches and reach points levels are not synchronized ](https://github.com/teksi/wastewater/issues/466)
+* [Need of clear changelog practice](https://github.com/teksi/wastewater/issues/542)
 * Validation attribute - Start Basic discussion where to check on validity of data - see https://github.com/teksi/district_heating/issues/83 / INTERLIS constraints that allow various profiles
 
 * New technologies and architectures:
