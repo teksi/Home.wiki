@@ -15,6 +15,8 @@ Invited:
 
 ## Technical discussion
 * delta management in TWW
+* Roles: Sysadmin / Manager (INTERLIS Import / Export) / User (Geomatician, Add, Delete Data), Viewer - is this correct? So changing value lists would be new a sysad task (not manager)
+
 
 
 Next meetings:
