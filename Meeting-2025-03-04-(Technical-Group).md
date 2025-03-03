@@ -10,7 +10,7 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
-
+* delta management in TWW
 
 
 ## Technical discussion
