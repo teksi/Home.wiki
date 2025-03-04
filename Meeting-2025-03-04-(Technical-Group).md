@@ -25,6 +25,8 @@ Invited:
     * User (Geomatician, Add, Delete Data) (INTERLIS Export)
     * Viewer
 So changing value lists would be new a sysadmin task (not manager)
+Question to adress : pg_password saved in clear text.
+
 * Handling 2 different forms (the first for data capture / import ground survey, the second for the business specialist with mandatory fields)(dev guidelines)
 * Handling layer visibility for plots 1:250 1:500 1:1000 1:2500 (development guidelines)
 
