@@ -14,7 +14,6 @@ Invited:
   * What is the technical group responsible
   * What is the role of a technical group member
   * What is the role of the technical group secretary
-
 * Q/A sessions : to reschedule if required, for now not mandatory.
 
 ## Technical discussion
@@ -31,6 +30,10 @@ Question to adress : pg_password saved in clear text.
    * Document how to customize forms
    * Small workshop / demo on how to create great forms
 * Handling layer visibility for plots 1:250 1:500 1:1000 1:2500 (development guidelines)
+   * What elements are displayed
+   * To what scale?
+   * Different parametrization regarding to the geographical context (urban / countryside)
+   * Use of QGIS project parameters 
 
 Next meetings:
 * Additional Q & A Migration Session needed?
