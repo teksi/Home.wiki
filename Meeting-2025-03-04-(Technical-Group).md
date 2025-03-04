@@ -38,6 +38,5 @@ Question to adress : pg_password saved in clear text.
    * Share and document good practices around QGIS projects parametrizations
 
 Next meetings:
-* Additional Q & A Migration Session needed?
 * [April 1st, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-04-01-(Technical-Group))
 
