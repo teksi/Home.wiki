@@ -10,7 +10,7 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
-* Cahier des charges des secretaires
+* Cahier des charges des secretaires - define tasks of secretary of technical group
 
 
 ## Technical discussion
