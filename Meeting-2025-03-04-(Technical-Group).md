@@ -35,6 +35,7 @@ Question to adress : pg_password saved in clear text.
    * Different parametrization regarding to the geographical context (urban / countryside)
    * Use of QGIS project parameters 
 ![rulebased_labeling_example](https://github.com/user-attachments/assets/8b42ae1e-dc65-47ce-93b7-67df210b04ef)
+   * Share and document good practices around QGIS projects parametrizations
 
 Next meetings:
 * Additional Q & A Migration Session needed?
