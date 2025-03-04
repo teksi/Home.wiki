@@ -11,7 +11,11 @@ Invited:
 
 ## Organisation
 * Cahier des charges des secretaires - define tasks of secretary of technical group
+  * What is the technical group responsible
+  * What is the role of a technical group member
+  * What is the role of the technical group secretary
 
+* Q/A sessions : to reschedule if required, for now not mandatory.
 
 ## Technical discussion
 * delta management in TWW
