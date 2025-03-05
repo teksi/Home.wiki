@@ -60,6 +60,7 @@ TODO : Here comes a table with the different modules available, essential links 
 * [Technical Group Meeting June 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-06-10-(Technical-Group))
 * Board meeting May 19th, 2025, Lausanne
 * [Technical Group Meeting May 13th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
+* Service provider group Meeting May 5th, 2024 morning, Lausanne, 10 - 12:00 (at Triform / online as option)
 * Board meeting April 28th, 2025, online
 * [Technical Group Meeting April 1st, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-04-01-(Technical-Group))
 * TEKSI General Assembly 2025, March 25th, 2025 in Morges
