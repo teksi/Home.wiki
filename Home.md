@@ -68,11 +68,11 @@ TODO : Here comes a table with the different modules available, essential links 
 
 ### Past events (and protocols)
 2025
-* [Technical Group Meeting March 4th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-03-04-(Technical-Group))
+* [Technical Group Meeting March 4th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-03-04-(Technical-Group))
 * Board meeting March 3rd, 2025, Pully
-* [Technical Group Meeting February 11th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-02-11-(Technical-Group))
+* [Technical Group Meeting February 11th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-02-11-(Technical-Group))
 * Board meeting January 13th, 2025, online
-* [Technical Group Meeting January 7th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-01-07-(Technical-Group))
+* [Technical Group Meeting January 7th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-01-07-(Technical-Group))
 
 2024
 * [Technical Group Meeting December 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-12-10-(Technical-Group))
