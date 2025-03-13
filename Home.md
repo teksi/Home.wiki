@@ -49,20 +49,20 @@ TODO : Here comes a table with the different modules available, essential links 
 
 ### Planned
 2025
-* [Technical Group Meeting December 2nd, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-12-02-(Technical-Group))
-* [Technical Group Meeting November 11th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-11-11-(Technical-Group))
+* [Technical Group Meeting December 2nd, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-12-02-(Technical-Group))
+* [Technical Group Meeting November 11th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-11-11-(Technical-Group))
 * TEKSI User Day 2025, November 4th, 2025, eawag Dübendorf - more infos will follow
-* [Technical Group Meeting October 14th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-10-14-(Technical-Group))
+* [Technical Group Meeting October 14th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-10-14-(Technical-Group))
 * Board meeting September 29th, 2025, online
-* [Technical Group Meeting September 09th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
+* [Technical Group Meeting September 09th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
 * Board meeting August 22nd, 2025, Aarau
 * Board meeting June 26th, 2025, online
-* [Technical Group Meeting June 10th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-06-10-(Technical-Group))
+* [Technical Group Meeting June 10th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-06-10-(Technical-Group))
 * Board meeting May 19th, 2025, Lausanne
-* [Technical Group Meeting May 13th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
-* Service provider group Meeting May 5th, 2024 morning, Lausanne, 10 - 12:00 (at Triform / online as option)
+* [Technical Group Meeting May 13th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
+* Service provider group Meeting May 5th, 2025 morning, Lausanne, 10 - 12:00 (at Triform / online as option)
 * Board meeting April 28th, 2025, online
-* [Technical Group Meeting April 1st, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-04-01-(Technical-Group))
+* [Technical Group Meeting April 1st, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-04-01-(Technical-Group))
 * [TEKSI General Assembly 2025, March 25th, 2025 in Morges - register now](https://www.teksi.ch/de/teksi-generalversammlung-25-maerz-2025-in-morges/)
 
 
