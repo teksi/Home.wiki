@@ -10,7 +10,7 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
-
+* https://hub.qgis.org/map-gallery/
 
 
 ## Technical discussion
