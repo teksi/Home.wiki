@@ -8,7 +8,7 @@ We rely on similar git based development process as QGIS, see [here](https://doc
 
 ## Modules
 
-* TEKSI wastewater & GWMP : Pre release is out, we are on the final testing phase (actual state is QGEP project : )
+* TEKSI wastewater & GWMP : Release is out and migration from QGEP to TWW is now fully supported
 * TEKSI drinking water : waiting for TEKSI wastewater (actual state is QWAT project : )
 * TEKSI distant heating : Pilot project
 
