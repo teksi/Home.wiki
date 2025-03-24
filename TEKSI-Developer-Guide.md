@@ -290,7 +290,9 @@ This will be managed with a connected CI workflow that generates a ts file (back
 **no translation** of map theme names, style names, labels of a symbology, field-alias just in one style (!!), layergroup name inside a layergroup, variables, value map descriptions
 
 
-Guidelines around QGIS project choices are available here (TBD)
+Guidelines around QGIS project choices are available here:
+
+**Relations:**
 * naming convention for qgis relations: names are optional. Use the referencing field/layer as name (normaly the fk_field). If there are two or more relations from the referencing field to different views, there can also the referenced layer be in the name
 
 ![20241206_projekteigenschaften_beziehungen](https://github.com/user-attachments/assets/ac97e579-e7dd-480a-a4c6-aae8b8ca7e4b)
@@ -322,8 +324,8 @@ Example: all relations to organisation, pipe_profile for reach
 
 FK-fields that refer to tables with many records (> 100?) **should not be configured as value relation** for performance reasons. Use then **relation reference** !
 
+**Background maps:**
 
-Background maps
 -> swiss locator maps
 WMS / WMTS
 
