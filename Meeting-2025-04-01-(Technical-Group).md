@@ -37,7 +37,6 @@ https://github.com/orgs/teksi/discussions/122
 
 ### Project File
 * [Update qgs project from @urskaufmann #559](https://github.com/teksi/wastewater/pull/559) (UK/AP)
-* vw_tww_wastewater_structure.identifier ≠ wastewater_structure.identifier; Where does the view get's the identifier (ws.identifier)? We don't use the obj_id as identifier. We use our own manhole numbering and do not want to lose them. (SG)
 
 ## Plugin
 * Latest release of tww in QGIS Plugin Repo? Download from zip is quite complicated as you have to unzip and the zip the subfolder to be able to install it. (SB)
