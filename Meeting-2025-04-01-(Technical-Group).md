@@ -15,6 +15,9 @@ Excused: Marion Nappez (GeoConseils SA) (MN)
 * https://hub.qgis.org/map-gallery/ - do we want to add a map from TEKSI? (SB)
 * Update from Developments 9AB Phase 2 (AP)
 
+## Practical demonstration 
+* Practical demo on TEKSI District Heating 
+[Documentation](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
 
 ## Technical discussion
 ### INTERLIS Import / Export
@@ -31,6 +34,10 @@ Excused: Marion Nappez (GeoConseils SA) (MN)
 
 ## Plugin
 * Latest release of tww in QGIS Plugin Repo? Download from zip is quite complicated as you have to unzip and the zip the subfolder to be able to install it. (SB)
+
+## Translation
+* Value Map widgets fix :  https://github.com/qgis/QGIS/pull/60744
+_C'est dispo actuellement dans 3.42.1 et sera dispo dans 3.40.6 qui sort le 18 avril._
 
 Next meetings:
 * [May 13th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
