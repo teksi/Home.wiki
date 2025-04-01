@@ -28,6 +28,8 @@ Excused: Marion Nappez (GeoConseils SA) (MN)
 ### Project File
 * [Update qgs project from @urskaufmann #559](https://github.com/teksi/wastewater/pull/559) (UK/AP)
 
+## Plugin
+* Latest release of tww in QGIS Plugin Repo? Download from zip is quite complicated as you have to unzip and the zip the subfolder to be able to install it. (SB)
 
 Next meetings:
 * [May 13th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
