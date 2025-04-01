@@ -14,7 +14,13 @@ Invited:
 
 
 ## Technical discussion
+### INTERLIS Import / Export
+* [status survey_year and other "new" missing after import #571](https://github.com/teksi/wastewater/issues/571) - tested by Tom Meppiel. How can we add tests to make sure all attributes are matched on import / export?
+* [Documentation OID handling #549](https://github.com/teksi/wastewater/issues/549) - Suggested Pully request https://github.com/teksi/wastewater/pull/578
+* [INTERLIS Import - change of last_modification #572](https://github.com/teksi/wastewater/issues/572): Discuss wanted behavior as basis for enhancements
 
+### GUI
+* [Drainage chanel too wide #558](https://github.com/teksi/wastewater/issues/558) - second blue hint not in control of TEKSI code. Suggestion: leave as is for now.
 
 
 Next meetings:
