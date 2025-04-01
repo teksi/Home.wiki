@@ -12,8 +12,15 @@ Excused: Marion Nappez (GeoConseils SA) (MN)
 # Agenda
 
 ## Organisation
-* https://hub.qgis.org/map-gallery/ - do we want to add a map from TEKSI? (SB)
-* Update from Developments 9AB Phase 2 (AP)
+* Feedback from General Assembly in Morges on 25th of March
+  * Mission from the community to TEKSI :
+  * Find a way to ensure code quality, releases publications for all TEKSI modules without having someone mandated to take charge of it :
+https://github.com/orgs/teksi/discussions/122
+
+## Projects
+* Update from Developments 9AB Phase 2 (TP)
+  * Development of phase 2 should start shortly, we are awaiting milestone dates from OpenGis.
+  * Development should take approx 2 months, early testing should be available en of May.
 
 ## Practical demonstration 
 * Practical demo on TEKSI District Heating 
@@ -38,6 +45,9 @@ Excused: Marion Nappez (GeoConseils SA) (MN)
 ## Translation
 * Value Map widgets fix :  https://github.com/qgis/QGIS/pull/60744
 _C'est dispo actuellement dans 3.42.1 et sera dispo dans 3.40.6 qui sort le 18 avril._
+
+## Diverses
+* https://hub.qgis.org/map-gallery/ - do we want to add a map from TEKSI? (SB)
 
 Next meetings:
 * [May 13th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
