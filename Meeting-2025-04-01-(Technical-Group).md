@@ -47,6 +47,8 @@ _C'est dispo actuellement dans 3.42.1 et sera dispo dans 3.40.6 qui sort le 18 a
 
 ## Diverses
 * https://hub.qgis.org/map-gallery/ - do we want to add a map from TEKSI? (SB)
+* Plugin document management system doesn't work anymore
+* value  list base in QGIS.
 
 Next meetings:
 * [May 13th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
