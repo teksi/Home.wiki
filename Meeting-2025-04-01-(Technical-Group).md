@@ -5,12 +5,14 @@ Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
 Invited:
-* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
+* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), 
+
+Excused: Marion Nappez (GeoConseils SA) (MN)
 
 # Agenda - please add your topics
 
 ## Organisation
-* https://hub.qgis.org/map-gallery/
+* https://hub.qgis.org/map-gallery/ - do we want to add a map from TEKSI?
 
 
 ## Technical discussion
@@ -26,3 +28,10 @@ Invited:
 Next meetings:
 * [May 13th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
 
+Other dates:
+* Mi 14. Mai : Gründungsversammlung AV-QGIS, Hotel Olten, Olten
+* 2./3. Juni : QGIS User Conference, Norrköping Schweden
+* Di 17. Juni : Anwendertreffen QGIS-CH, Universität Bern Tobler
+* 14.-20. Juli: FOSS4G Europe 2025, Mostar, Bosnia-Herzegovina
+* Do 13. Nov: Journée Romande de la Géoinformation, SwissTech Convention Center, ETH Lausanne 
+* 17.-23. Nov.: FOSS4G 2025, Tāmaki Makaurau NZ
