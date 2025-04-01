@@ -9,7 +9,7 @@ Invited:
 
 Excused: Marion Nappez (GeoConseils SA) (MN)
 
-# Agenda - please add your topics
+# Agenda
 
 ## Organisation
 * https://hub.qgis.org/map-gallery/ - do we want to add a map from TEKSI? (SB)
