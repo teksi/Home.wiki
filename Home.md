@@ -18,11 +18,12 @@ And about QGIS :
 * [QGIS official website](https://www.qgis.org/en/site/)
 
 ## Modules
-* [TEKSI Module for drinking water network management (QWAT Project)](https://github.com/qwat/QWAT)
-* [TEKSI Module for wastewater network management (QGEP Project)](https://github.com/QGEP/QGEP)
+* TEKSI Wastewater ([presentation](https://www.teksi.ch/modules/assainissement/), [code](https://github.com/teksi/wastewater), [documentation](https://teksi.github.io/wastewater/))
+* TEKSI Water (qwat) ([presentation](https://www.teksi.ch/modules/eau-potable/), [code](https://github.com/qwat), [documentation](https://github.com/qwat/docs))
+* TEKSI District Heating (POC) ([presentation](https://github.com/teksi/district_heating/?tab=readme-ov-file#teksi-district-heating-module), [code](https://github.com/teksi/district_heating/), [documentation](https://teksi.github.io/district_heating/))
 * [Module Architecture](https://github.com/teksi/Home/wiki/Module-architecture)
 
-## open source Community
+## Open source Community
 * [TEKSI open source Community](https://github.com/teksi/Home/wiki/Community)
 * [Chat with us on Discord](https://discord.gg/bsBJ3XHUKq)
 
@@ -41,10 +42,6 @@ And about QGIS :
 
 TODO : A few words about how we are implied in QGIS evolutions and developpements 
 
-## Modules
-# TEKSI Wastewater ([presentation](https://www.teksi.ch/modules/assainissement/), [code](https://github.com/teksi/wastewater), [documentation](https://teksi.github.io/wastewater/))
-# TEKSI Water (qwat) ([presentation](https://www.teksi.ch/modules/eau-potable/), [code](https://github.com/qwat), [documentation](https://github.com/qwat/docs))
-# TEKSI District Heating (POC) ([presentation](https://github.com/teksi/district_heating/?tab=readme-ov-file#teksi-district-heating-module), [code](https://github.com/teksi/district_heating/), [documentation](https://teksi.github.io/district_heating/))
 
 ## Meetings
 
