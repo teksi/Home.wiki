@@ -42,8 +42,9 @@ And about QGIS :
 TODO : A few words about how we are implied in QGIS evolutions and developpements 
 
 ## Modules
-
-TODO : Here comes a table with the different modules available, essential links (presentation, code, documentation)
+# TEKSI Wastewater ([presentation](https://www.teksi.ch/modules/assainissement/), [code](https://github.com/teksi/wastewater), [documentation](https://teksi.github.io/wastewater/))
+# TEKSI Water (qwat) ([presentation](https://www.teksi.ch/modules/eau-potable/), [code](https://github.com/qwat), [documentation](https://github.com/qwat/docs))
+# TEKSI District Heating (POC) ([presentation](https://github.com/teksi/district_heating/?tab=readme-ov-file#teksi-district-heating-module), [code](https://github.com/teksi/district_heating/), [documentation](https://teksi.github.io/district_heating/))
 
 ## Meetings
 
@@ -61,7 +62,7 @@ TODO : Here comes a table with the different modules available, essential links 
 * Board meeting May 19th, 2025, Lausanne
 * [Technical Group Meeting May 13th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
 * Service provider group Meeting May 5th, 2025 morning, Lausanne, 10 - 12:00 (at Triform / online as option)
-* Board meeting April 28th, 2025, online
+* Board meeting April 17th, 2025, online
 * [Technical Group Meeting April 1st, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-04-01-(Technical-Group))
 * [TEKSI General Assembly 2025, March 25th, 2025 in Morges - register now](https://www.teksi.ch/de/teksi-generalversammlung-25-maerz-2025-in-morges/)
 
