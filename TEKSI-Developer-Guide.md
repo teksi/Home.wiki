@@ -206,6 +206,16 @@ They can be removed and recreated easily.
 
 They include the business logic of the application and interact with the datamodel other schema to insert data at the expected place.
 
+
+## Tests
+To secure continous integration it is recommended to add tests to check if the data model is not broken
+Samples in tww can be found here: https://github.com/QGEP/datamodel/tree/master/test
+
+[utils.py](https://github.com/QGEP/datamodel/blob/master/test/utils.py): Basic function for further test such as assercount, select, update, insert_check, update_check etc.
+[test_views.py](https://github.com/QGEP/datamodel/blob/master/test/test_views.py): Using some of these utils to check if a view is working as expected on insert and update.
+
+The community should define minimal tests for certain objects such as model classes, views, triggers, functions, INTERLIS Import and Export etc. 
+
 ## Delta files
 To be able to updgrade adaptions to the data model each change needs to be accompied with a delta sql.
 
