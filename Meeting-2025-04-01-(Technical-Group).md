@@ -23,7 +23,7 @@ https://github.com/orgs/teksi/discussions/122
   * Development should take approx 2 months, early testing should be available en of May.
 
 ## Practical demonstration 
-* Practical demo on TEKSI District Heating 
+* Practical demo on translation - example TEKSI District Heating 
 [Documentation](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
 
 ## Technical discussion
