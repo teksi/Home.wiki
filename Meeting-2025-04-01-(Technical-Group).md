@@ -56,7 +56,7 @@ Next meetings:
 Other dates:
 * Mi 14. Mai : Gründungsversammlung AV-QGIS, Hotel Olten, Olten
 * 2./3. Juni : QGIS User Conference, Norrköping Schweden
-* Di 17. Juni : Anwendertreffen QGIS-CH, Universität Bern Tobler
+* [Di 17. Juni : Anwendertreffen QGIS-CH, Universität Bern Tobler](https://www.qgis.ch/de/anwendertreffen/anwendertreffen-2025.html)
 * 14.-20. Juli: FOSS4G Europe 2025, Mostar, Bosnia-Herzegovina
-* Do 13. Nov: Journée Romande de la Géoinformation, SwissTech Convention Center, ETH Lausanne 
+* Do 13. Nov: [Journée Romande de la Géoinformation, SwissTech Convention Center, ETH Lausanne](https://georomandie.com/)
 * 17.-23. Nov.: FOSS4G 2025, Tāmaki Makaurau NZ
