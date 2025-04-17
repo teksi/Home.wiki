@@ -14,7 +14,8 @@ Invited:
 
 
 ## Technical discussion
-
+* [Big Changes Ahead: QGIS Is Moving to Qt6 and Launching QGIS 4.0!](https://blog.qgis.org/2025/04/17/qgis-is-moving-to-qt6-and-launching-qgis-4-0/)
+* Adapt TEKSI Roadmap?
 
 
 Next meetings:
