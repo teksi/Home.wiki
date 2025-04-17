@@ -18,6 +18,8 @@ Invited:
 * Adapt TEKSI Roadmap?
 
 
+* New plugin: https://github.com/caliskanmurat/qgis_geom_from_attribute_plugin
+
 Next meetings:
 * [June 10th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-06-10-(Technical-Group))
 
