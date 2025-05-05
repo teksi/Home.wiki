@@ -21,7 +21,7 @@ MB and VA made a presentation at the TEKSI Day in Morges and gave feedback on it
 → CM indicated that they (the board) want the fees to be covered by the providers.
 → CM suggested that providers should encourage the wastewater association to join TEKSI.
 
-* AP provided feedback from the Technical Group:
+AP provided feedback from the Technical Group:
 * Providers have requested a change in the coordinate system to align with the new one used by Qwat for freshwater (already applied to wastewater).
 → This change is planned for after the summer, as it was not a priority in recent weeks.
 * A main objective for the next release is to install and configure extensions and parameters using the datamodel tools (plug-ins, dependencies, projects, etc.).
