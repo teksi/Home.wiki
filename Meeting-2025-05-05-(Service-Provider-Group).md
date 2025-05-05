@@ -55,5 +55,7 @@ VA summarizes the to-do list:
 * GS will ask certified providers about their needs.
 * VA will contact Lucie Nicollier to organize a meeting with people interested in giving courses.
 
+Next meeting for the providers group will be on Wednesday September 24th at 10 A.M.
+
 # End of the meeting
 (11:40)
