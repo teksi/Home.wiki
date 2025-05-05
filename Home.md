@@ -63,6 +63,7 @@ TODO : A few words about how we are implied in QGIS evolutions and developpement
 
 ### Past events (and protocols)
 2025
+* [Service provider group Meeting May 05th, 2025 10:00 - 12:00](https://github.com/teksi/Home/wiki/Meeting-2025-05-05-(Service-Provider-Group))
 * Board meeting April 17th, 2025, online
 * [Technical Group Meeting April 1st, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-04-01-(Technical-Group))
 * [TEKSI General Assembly 2025, March 25th, 2025 in Morges - register now](https://www.teksi.ch/de/teksi-generalversammlung-25-maerz-2025-in-morges/)
