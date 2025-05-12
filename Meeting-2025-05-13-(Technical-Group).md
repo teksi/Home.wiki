@@ -10,7 +10,7 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
-
+* Update from TEKSI at the QGIS User Day? (SB)
 
 
 ## Technical discussion
