@@ -18,6 +18,7 @@ Invited:
 * Adapt TEKSI Roadmap?
 
 * SVGW: Update on model development District heating: [German](https://www.aquaetgas.ch/svgw-news/gasfernw%C3%A4rme/20250414-arbeiten-am-datenmodell-w%C3%A4rme-svgw-tns/?) / [French](https://www.aquaetgas.ch/fr/svgw-news/gazchaleur-%C3%A0-distance/20250417-collaboration-rets-et-svgw-sur-mod%C3%A8le-de-donn%C3%A9es-chaleur/)
+* Has the numbering of the inlets been changed when labeling the wastewater? (SG)
 
 ## New plugins to check if the could help with TEKSI
 * New plugin: https://github.com/caliskanmurat/qgis_geom_from_attribute_plugin
