@@ -30,7 +30,7 @@ AP provided feedback from the Technical Group:
 * Other topics (e.g., translation issues) are documented in the minutes available on GitHub.
 
 VA asked AP whether it would be possible to highlight the main differences between the 2015 and 2020 versions.
-→ A document exists on the VSA website (though it may not be ideal), and a discussion could be held to clarify the content and improve its shape.
+→ [A document exists on the VSA Website](https://vsa.ch/fr/wiki/erweiterung-vsa-kek-release-2020-erlaeuterungen-zu-korrekturen-und-aenderungen-en-allemand-sauf-lintroduction/) (though it may not be ideal), and a discussion could be held to clarify the content and improve its shape.
 
 # Certifications 10’ 
 VA and CM will arrange one or two dates before September or October to certify anyone who wishes to apply. Those who do not apply will lose their certifications.
