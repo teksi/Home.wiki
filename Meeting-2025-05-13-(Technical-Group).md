@@ -13,6 +13,9 @@ Invited:
 * Update from TEKSI at the QGIS User Day? (SB)
 * Updates from [Service provider meeting (5.5.2025)](https://github.com/teksi/Home/wiki/Meeting-2025-05-05-(Service-Provider-Group))
 
+## Projects
+* Small update on 9A+9B 
+PUM refactoring 
 
 ## Technical discussion
 * Update from TMMT developments
