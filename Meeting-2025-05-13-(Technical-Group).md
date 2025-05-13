@@ -11,6 +11,7 @@ Invited:
 
 ## Organisation
 * Update from TEKSI at the QGIS User Day? (SB)
+* Updates from [Service provider meeting (5.5.2025)](https://github.com/teksi/Home/wiki/Meeting-2025-05-05-(Service-Provider-Group))
 
 
 ## Technical discussion
