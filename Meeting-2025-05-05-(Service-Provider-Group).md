@@ -27,7 +27,7 @@ AP provided feedback from the Technical Group:
 * A main objective for the next release is to install and configure extensions and parameters using the datamodel tools (plug-ins, dependencies, projects, etc.).
 → A presentation explaining how to do this is planned for June.
 * Additional funding and human resources will be needed to address issues and fix bugs.
-* Other topics (e.g., translation issues - see n[see new TEKSI translation guide](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)) are documented in the minutes available on GitHub.
+* Other topics (e.g., translation issues - see [new TEKSI translation guide](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)) are documented in the minutes available on GitHub.
 
 VA asked AP whether it would be possible to highlight the main differences between the 2015 and 2020 versions.
 → [A document exists on the VSA Website](https://vsa.ch/fr/wiki/erweiterung-vsa-kek-release-2020-erlaeuterungen-zu-korrekturen-und-aenderungen-en-allemand-sauf-lintroduction/) (though it may not be ideal), and a discussion could be held to clarify the content and improve its shape.
