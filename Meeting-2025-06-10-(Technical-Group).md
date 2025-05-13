@@ -14,6 +14,8 @@ Invited:
 
 
 ## Technical discussion
+* Update and demo from project 9AB (TP)
+* Planning of testing period end of June (TP)
 
 
 
