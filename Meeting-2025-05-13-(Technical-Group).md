@@ -23,8 +23,8 @@ PUM refactoring
 * Adapt TEKSI Roadmap?
 
 * SVGW: Update on model development District heating: [German](https://www.aquaetgas.ch/svgw-news/gasfernw%C3%A4rme/20250414-arbeiten-am-datenmodell-w%C3%A4rme-svgw-tns/?) / [French](https://www.aquaetgas.ch/fr/svgw-news/gazchaleur-%C3%A0-distance/20250417-collaboration-rets-et-svgw-sur-mod%C3%A8le-de-donn%C3%A9es-chaleur/)
-* Has the numbering of the inlets been changed when labeling the wastewater? (SG)
-[Example](https://discord.com/channels/1222883436369547294/1222888317821911191)
+* Has the numbering of the inlets been changed when labeling the wastewater? In QGEP starting from North, now starting from the outlet (SG)
+[Example](https://discord.com/channels/1222883436369547294/1222888317821911191) - documentation of new behaviour needed. SG will open an issue so it can be documented - current TWW documentation is still like QGEP. SG is happy with this! All others should be informed.
 * Issue [automatic transaction group and Fieldcalculator on gpkg-field blocks QGIS](https://github.com/QGEP/QGEP/issues/835#top) (UK) - AP could not confirm - please help to see if it is a general issue or not and add your feedback.
 
 ## New plugins to check if the could help with TEKSI
