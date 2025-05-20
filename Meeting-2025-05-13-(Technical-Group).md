@@ -13,7 +13,7 @@ Excused:
 # Protocol
 
 ## Organisation
-* Update from TEKSI at the [QGIS User Day 2025](https://www.qgis.ch/de/anwendertreffen/anwendertreffen-2025.html)5: It is suggested to present the first results from the TMMT development. TP will check with Isabel and prepare a 10-15 min presentation. SB will respond to QGIS and announce it. This would help to show the QGIS community what potential the new TMMT also has for other tools like Signalo, etc.
+* Update from TEKSI at the [QGIS User Day 2025](https://www.qgis.ch/de/anwendertreffen/anwendertreffen-2025.html): It is suggested to present the first results from the TMMT development. TP will check with Isabel and prepare a 10-15 min presentation. SB will respond to QGIS and announce it. This would help to show the QGIS community what potential the new TMMT also has for other tools like Signalo, etc.
 * Updates from [Service provider meeting (5.5.2025)](https://github.com/teksi/Home/wiki/Meeting-2025-05-05-(Service-Provider-Group))
 
 ## Projects
