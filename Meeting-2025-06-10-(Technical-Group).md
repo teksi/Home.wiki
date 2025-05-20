@@ -17,7 +17,7 @@ Invited:
 * Update and demo from project 9AB (TP)
 * Planning of testing period end of June (TP)
 
-
+* https://gistrends.ch/ - GIS Trends - an overview. Which Trends should be considered for TEKSI?
 
 Next meetings:
 * [September 9th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
