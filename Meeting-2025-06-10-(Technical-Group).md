@@ -17,6 +17,8 @@ Invited:
 * Update and demo from project 9AB (TP)
 * Planning of testing period end of June (TP)
 
+* TWW 2024-0-5 is now more than 5 month old. There are several corrections in github for the plugin, that does not need changes in the database. Can there be an little update to the plugin? (Question UK)
+
 * https://gistrends.ch/ - GIS Trends - an overview. Which Trends should be considered for TEKSI?
 
 Next meetings:
