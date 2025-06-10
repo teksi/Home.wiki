@@ -8,7 +8,7 @@ Present:
 * Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Sandro Gassmann (geopoint lütolf AG) (SG), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
 
 Excused:
-Timothée Produit (Alpnetsystem SA (ig-group)) (TP), , Lukas Wiss (geowerkstatt)
+Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Lukas Wiss (geowerkstatt)
 
 # Protocol
 
@@ -31,7 +31,15 @@ An update to the current code state is available here : https://github.com/teksi
 But many fixes including the upgrade process are not set yet (see https://github.com/teksi/wastewater/pulls).
 
 * KEK Import / Export and Visualisation of damages: Current status and technical questions as basis for further developments (UK / SB)
-  Main issues for requirements see 
+  [Main issue for requirement for further development on TWW](https://github.com/teksi/wastewater/issues/426) opened by Kevin Andre - please add you own requirements 
+  - UK made some test with data from Pallon (after adding missing mandatory data like dataowner / provider and adapting to 2020.1 the import worked
+  - But visualisation of single damages is still a challenge. UK tested the following QGIS plugin [Linear Referencing](https://github.com/Ludwig-K/QGisLinearReference)
+  - There are three more QGIS plugins with Linear Referencing fonctionality: 
+    + [LRS](https://blazek.github.io/lrs/)
+    + [LRS Editor](https://github.com/Holenstein-Ingenieure-AG/lrs-editor) - developed by Swiss Engineering company Holenstein
+    + [QChainage](https://github.com/mach0/qchainage)
+  - UK will provide some test data, especially also with the use case, where there were two TV inspections in the same reach (one from each side). Goal would be if one of the above plugins would already support this use case so that no complicated copy/paste of reaches would be needed.
+  - Please help testing and share your results
 
 * [GIS Trends](https://gistrends.ch/) - an overview provided by the Technology group of SOGI (once yearly). Which Trends should be considered for TEKSI? (SB)
   TEKSI is on good terms - even if Desktop GIS is fading out - QGIS allows WebGIS also and can be used right away. Today often some performance problems.
