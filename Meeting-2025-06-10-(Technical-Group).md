@@ -23,6 +23,12 @@ Invited:
 
 * https://gistrends.ch/ - GIS Trends - an overview. Which Trends should be considered for TEKSI? (SB)
 
+## Divers
+
+* QGIS User Day is taking place in Bern on 17th of June 2025
+    https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2025.html
+    https://www.qgis.ch/de/anwendertreffen/anwendertreffen-2025.html
+
 Next meetings:
 * [September 9th, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
 
