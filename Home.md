@@ -57,11 +57,10 @@ TODO : A few words about how we are implied in QGIS evolutions and developpement
 * [Technical Group Meeting September 09th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
 * Board meeting August 26nd, 2025, Aarau
 * Board meeting June 26th, 2025, online
-* [Technical Group Meeting June 10th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-06-10-(Technical-Group))
-
 
 ### Past events (and protocols)
 2025
+* [Technical Group Meeting June 10th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-06-10-(Technical-Group))
 * Board meeting May 19th, 2025, Lausanne
 * [Technical Group Meeting May 13th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-05-13-(Technical-Group))
 * Service provider group Meeting May 5th, 2025 morning, Lausanne, 10 - 12:00 (at Triform / online as option)
