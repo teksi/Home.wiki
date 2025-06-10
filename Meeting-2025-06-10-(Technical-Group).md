@@ -28,6 +28,8 @@ First demo version will be released this week on 12th of June with technical gro
 
 * https://gistrends.ch/ - GIS Trends - an overview. Which Trends should be considered for TEKSI? (SB)
 
+* https://github.com/teksi/wastewater/issues/600#issuecomment-2950711847 label positions (JD)
+
 ## Divers
 
 ### QGIS User Day
