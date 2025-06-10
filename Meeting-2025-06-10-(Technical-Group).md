@@ -16,7 +16,7 @@ Invited:
 * Update and demo from project 9AB (TP)
 First demo version will be released this week on 12th of June with technical group of the project
 * Planning of early testing period end of June (TP)
-* Early demo on the QGIS User Day (TP and Isabel Kiefer)
+* Early demo on the QGIS User Day on 17th of june 2025 (TP and Isabel Kiefer)
 * Save the date : **4th of september 2025** : Public demonstration of TMMT for TEKSI modules
 
 ## Technical discussion
