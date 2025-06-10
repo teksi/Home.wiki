@@ -11,11 +11,16 @@ Invited:
 
 ## Organisation
 
-
+## Projects
+### 9AB
+* Update and demo from project 9AB (TP)
+First demo version will be released this week on 12th of June with technical group of the project
+* Planning of early testing period end of June (TP)
+* Early demo on the QGIS User Day (TP and Isabel Kiefer)
+* Save the date : 4th of september : Public demonstration of TMMT for TEKSI modules
 
 ## Technical discussion
-* Update and demo from project 9AB (TP)
-* Planning of testing period end of June (TP)
+
 
 * TWW 2024-0-5 is now more than 5 month old. There are several corrections in github for the plugin, that does not need changes in the database. Can there be an little update to the plugin? (Question UK)
 
@@ -25,6 +30,7 @@ Invited:
 
 ## Divers
 
+### QGIS User Day
 QGIS User Day is taking place in Bern on 17th of June 2025
 * FR -> https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2025.html
 * DE ->https://www.qgis.ch/de/anwendertreffen/anwendertreffen-2025.html
