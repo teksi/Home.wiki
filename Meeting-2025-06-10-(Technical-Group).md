@@ -24,6 +24,10 @@ First demo version will be released this week on 12th of June with technical gro
 
 * TWW 2024-0-5 is now more than 5 month old. There are several corrections in github for the plugin, that does not need changes in the database. Can there be an little update to the plugin? (Question UK)
 
+An update to the current code state is available here :
+https://github.com/teksi/wastewater/releases/tag/2024.0.6
+But many fixes including the upgrade process are not set yet (see https://github.com/teksi/wastewater/pulls).
+
 * KEK Import / Export and Visualisation of damages: Current status and technical questions as basis for further developments (UK / SB)
 
 * https://gistrends.ch/ - GIS Trends - an overview. Which Trends should be considered for TEKSI? (SB)
