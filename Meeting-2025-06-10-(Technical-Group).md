@@ -17,7 +17,7 @@ Invited:
 First demo version will be released this week on 12th of June with technical group of the project
 * Planning of early testing period end of June (TP)
 * Early demo on the QGIS User Day (TP and Isabel Kiefer)
-* Save the date : 4th of september : Public demonstration of TMMT for TEKSI modules
+* Save the date : **4th of september 2025** : Public demonstration of TMMT for TEKSI modules
 
 ## Technical discussion
 
