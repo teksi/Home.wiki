@@ -46,6 +46,10 @@ But many fixes including the upgrade process are not set yet (see https://github
 
 * How to store fixed Label positions: see discussion on https://github.com/teksi/wastewater/issues/600#issuecomment-2950711847 label positions (JD). Datamodel provides the *_Text classes to store if necessary, QGIS has a mechnisme to deny automatic position and set a fixed position yourself and store it in the project file. In the TEKSI Documentation it is described how to add extra columns.
 
+* Export of own (not VSA) Organisations
+  - UK made a batch script for this use case that filters out the non-VSA Organisations and writes them in an ownorganisation.xtf
+  - Goal would be to import this use case in INTERLIS Export
+
 ## Divers
 
 ### QGIS User Day
