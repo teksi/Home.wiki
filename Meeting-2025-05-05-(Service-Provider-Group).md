@@ -45,7 +45,7 @@ The following points were discussed :
 * AP proposed using these events to provide coaching and collect provider needs. However, CM replied that this should remain separate from official training sessions.
 * CM could provide the course in German but prefers not to involve OpenGIS. The focus should remain on users' needs.
 * VA is available to provide courses in French.
-* VA will contact Lucie Nicollier to organize a meeting with people interested in giving courses and to provide feedback at the next provider group meeting.
+* VA will contact Lucie Nicolier to organize a meeting with people interested in giving courses and to provide feedback at the next provider group meeting.
 * AP suggested that someone from the user group could survey the users to understand their expectations from the training (e.g., basic instructions on how to insert and modify data in the modules). Users have also indicated a need for documentation on practical use of the modules. → The aim is to create a basic structure (skeleton) for the training.
 * Time must be allocated to update the documentation. AP will organize a short webinar to explore how users can contribute to this effort.
 
@@ -53,7 +53,7 @@ The following points were discussed :
 VA summarizes the to-do list:
 * VA will set a date for the certification sessions.
 * GS will ask certified providers about their needs.
-* VA will contact Lucie Nicollier to organize a meeting with people interested in giving courses.
+* VA will contact Lucie Nicolier to organize a meeting with people interested in giving courses.
 
 Next meeting for the providers group will be on Wednesday September 24th at 10 A.M.
 
