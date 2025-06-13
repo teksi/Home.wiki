@@ -81,3 +81,18 @@ In a general way :
 3. Refresh the page
 4. Once the workflow is done (about 2m30s) click on it and click on summary
 5. Here you will find the translated project file available to download
+
+### How to import a glossary in Transifex
+
+Many translations are already available in the dictionnaries in the txx_sys schema.
+
+1. Classes
+2. Attributes
+3. Values
+
+For efficiency and conformity, it is great if these data can be used to provide glossary terms to Transifex to encourage users to use same translation in a more systematic way. To import these data into a Transifex, there are some rules to be respected. Here is a way to import data :
+
+1. Generate .csv conform with Transifex syntax
+To achieve this, we 
+
+
