@@ -20,7 +20,7 @@ Invited:
 * [Videos from all talks 2-3 June 2025, Norrköping, Sweden on Youtube](https://www.youtube.com/playlist?list=PLi6mvse6ZEOx3REy1Dr0JFOWxVOxkqEY7)
 
 * New features QGIS 3.44:
-  + [Feature: Switch between field names and field aliases in forms ](https://qgis.org/project/visual-changelogs/visualchangelog344/#feature-switch-between-field-names-and-field-aliases-in-forms) ([Video](https://youtu.be/5a02yaDKAiE?t=255) including     
+  + [Feature: Switch between field names and field aliases in forms ](https://qgis.org/project/visual-changelogs/visualchangelog344/#feature-switch-between-field-names-and-field-aliases-in-forms) ([Video](https://youtu.be/5a02yaDKAiE?t=255)) including     
      - Orphan fields are highlighted in the Form Layout, emulating the UX of broken relations.
      - Improvements in broken relations: retain relation names when the relation is still available in the relation manager,
      - Feature: Add a search box to Atrributes Form Designer 
