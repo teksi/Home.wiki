@@ -14,8 +14,9 @@ Invited:
 
 
 ## Technical discussion
-* [Configure editing form widgets using PyQGIS](https://gisunchained.wordpress.com/2019/09/30/configure-editing-form-widgets-using-pyqgis/) - a way to maintain our TEKSI Projects? (SB) - General question - how can we best maintain QGIS Project ? What are the current challenges? What should be standardized to maintain x similar projects?
-* [QGIS 2025 - Dynamic layers : a single project to rule them all (Etienne Trimaille)](https://www.youtube.com/watch?v=UQOckkcZWvQ&list=PLi6mvse6ZEOx3REy1Dr0JFOWxVOxkqEY7&index=48) - [Plugin Dynamic Layer](https://plugins.qgis.org/plugins/dynamic_layers/#plugin-details) - maintain same project for different municipalities
+* General question - how can we best maintain QGIS Project ? What are the current challenges? What should be standardized to maintain x similar projects?
+  - [Configure editing form widgets using PyQGIS](https://gisunchained.wordpress.com/2019/09/30/configure-editing-form-widgets-using-pyqgis/) - a way to maintain our TEKSI Projects? (SB)
+  - [QGIS 2025 - Dynamic layers : a single project to rule them all (Etienne Trimaille)](https://www.youtube.com/watch?v=UQOckkcZWvQ&list=PLi6mvse6ZEOx3REy1Dr0JFOWxVOxkqEY7&index=48) - [Plugin Dynamic Layer](https://plugins.qgis.org/plugins/dynamic_layers/#plugin-details) - maintain same project for different municipalities
 
 * [Videos from all talks 2-3 June 2025, Norrköping, Sweden on Youtube](https://www.youtube.com/playlist?list=PLi6mvse6ZEOx3REy1Dr0JFOWxVOxkqEY7)
 
