@@ -41,30 +41,7 @@ Guidelines around datamodel choices are available here (TBD)
 
 ### Datamodel Generation
 
-The datamodel is created with a [setup.sh](https://github.com/teksi/wastewater/blob/main/datamodel/scripts/setup.sh) script that covers the following points:
-* Header: `#!/bin/bash`
-* Description of what the script creates:
-`# This script will create a clean datastructure for the`
-`# TEKSI Wastewater`
-`# based on the VSA-DSS 2020 datamodel (see www.vsa.ch/model)`
-`# It will create new schemats tww_* in a postgres database.`
-* `set -e`
-* Definition of PGSERVICE and SRID (Coordination system reference ID):
-`PGSERVICE=${PGSERVICE:-pg_tww}`
-`SRID=2056`
-* Definition of DIR variable: `DIR=$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )/..`
-* Switching to defined directory `cd $DIR`
-* Running sql script for schema definition: `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/changelogs/0001/01_schema.sql`
-* Running sql script for sys schema and tables: `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/changelogs/0001/02_sys.sql`
-* Running sql script for oid generation function: `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/changelogs/0001/oid_generation.sql`
-* Running sql scripts for data model creation, extensions, adaptions and dictionaries: e.g. `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/changelogs/0001/03_tww_db_dss.sql -v SRID=$SRID`
-* Running sql scripts for app schema: `psql "service=${PGSERVICE}" -c "CREATE SCHEMA IF NOT EXISTS tww_app;"`
-* Running sql script for all functions: e.g. `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/app/symbology_functions.sql`
-* Running sql scripts for views creation: `${DIR}/app/view/create_views.py --pg_service ${PGSERVICE} --srid ${SRID}`
-* Running sql scripts for triggers creation: `psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/app/triggers/network.sql`
-* Running sql scripts for roles creation: 
-`psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/12_0_roles.sql`
-`psql "service=${PGSERVICE}" -v ON_ERROR_STOP=1 -f ${DIR}/12_1_roles.sql`
+The datamodel is created with [PUM](https://github.com/opengisch/pum) via changelogs. The application schema is created as a post process. PUM also handles role creation.
 
 ### Schemas
 
@@ -75,7 +52,6 @@ TEKSI datamodels are organized with different schemas simplifying comprehension,
 * txx_app : Application / necessary functions and mechanics
 * txx_sys : System / Metadatas and technical tables for Sysadmins (database version, logs, ...)
 
-_Remark : txx_custom : custom being any extension name of the actual datamodel for any extension need (not used yet in profit of having as much as possible in the core to avoid high compatibility costs when upgrading core and not dependencies)_
 
 Examples from the different modules:
 
@@ -107,9 +83,8 @@ Example:
 `obj_id character varying(16) COLLATE pg_catalog."default" NOT NULL DEFAULT txx_sys.generate_oid('tww_od'::text, 'access_aid'::text),`
 
 #### Custom fields
-_**to define**_
-_* take convention from qgep with `usr_*` ? https://qgep.github.io/docs/admin-guide/db-customization/index.html#adding-fields_
-_* how to name additional fields that support the TEKSI functionality, but are not calculated? teksi_*_
+Instead of adding fields to a '`txx_od`'table, a 1:1 relation is used. The only exception are db calculated fields.
+The slave table has a uuid as a primary key.
 _* how to name additional classes that are not the current release of VSA-DSS. E.g. class _aquifier that is still needed from the 2015 model? Should it be dss2015_aquifier instead?_
 
 _TO DO: Integrate https://github.com/orgs/teksi/discussions/97_
@@ -164,16 +139,21 @@ A value list table is usually defined as :
 * code / unique integer
 * normcode / code for norm correspondance
 * value_en / english value
-* value_short_en / english short value
+* abbr_en / english short value
 * description_en / description of the attribute value
-* value_\*, value_short_\* and description_\* for additional languages
+* display_en / attribute value with better legibility
+* value_\*, abbr_\*  description_\* and display_\* for additional languages
 * active / a boolean (true or false) to activate / deactivate a value usage
 
-Based on `tww_sys.value_list_base`
+Based on `tww_vl.value_list_base`
 
 Naming convention for vl_tables: classname + _ + attributename e.g. manhole + _ + material -> `manhole_material`
 
 TEKSI wastewater: These value lists are defined in the VSA-DSS datamodel. Do not change!
+
+If an additional field is added to a value list for extended functionality (i.e. whether an attribute for `tww_vl.channel_function_hierarchic` is primary), a `tww_` prefix is used (`tww_is_primary`)
+
+Value list extensions from official extensions are loaded for all users but set to `active = false` per default.
 
 _**To discuss:**_
 _vl_table-names with a prefix. In the old version, the prefix 'vl_' is manually defined in the project :-( -> vl_manhole_material._
