@@ -6,17 +6,13 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 
 | Version      | Date       |Major / Minor |Based on QGIS version|Based on postgres version |Based on postgis version  |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
-| 2023.0       | 31.03.2023 | **Major**    | 3.28.4              |postgres 14               |postgis 3.2               |
-| 2023.1       | 31.08.2023 | Minor        | 3.32.4              |postgres 14               |postgis 3.2               |
-| 2023.2       | 30.11.2023 | Minor        | 3.34.4              |postgres 15               |postgis 3.2               |
-|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
-| 2024.0       | 31.03.2024 | **Major**    | 3.34.8*              |postgres 15               |postgis 3.4               |
-| 2024.1       | 31.08.2024 | Minor        | 3.38.4              |postgres 15               |postgis 3.4               |
-| 2024.2       | 30.11.2024 | Minor        | 3.40.4              |postgres 16               |postgis 3.5               |
-|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
 | 2025.0       | 31.03.2025 | **Major**    | 3.40.4              |postgres 16               |postgis 3.5               |
-| 2025.1       | 31.08.2025 | Minor        | 3.42.4              |postgres 16               |postgis 3.5               |
-| 2025.2       | 30.11.2025 | Minor        | 3.44.4              |postgres 17               |postgis 3.6               |
+| 2025.1       | 31.08.2025 | Minor        | 3.40.8              |postgres 16               |postgis 3.5               |
+| 2025.2       | 30.11.2025 | Minor        | 3.40.12             |postgres 17               |postgis 3.6               |
+|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+| 2026.0       | 31.03.2026 | **Major**    | 3.40.16             |postgres 17               |postgis 3.6               |
+| 2026.1       | 31.08.2026 | Minor        | 4.2.4               |postgres 17               |postgis 3.6               |
+| 2026.2       | 30.11.2026 | Minor        | 4.2.8               |postgres 18               |postgis 3.7               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
 
 /!\ **QGIS** [3.30] and newer break the digitize action for QGEP and TEKSI Wastewater!!!
@@ -43,3 +39,16 @@ We strongly recommend to work on **LTR releases** for production environments an
 
 See the roadmap in the roadmap table :
 https://github.com/orgs/teksi/projects/2/views/4
+
+# Roadmap archive
+
+| Version      | Date       |Major / Minor |Based on QGIS version|Based on postgres version |Based on postgis version  |
+|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+| 2023.0       | 31.03.2023 | **Major**    | 3.28.4              |postgres 14               |postgis 3.2               |
+| 2023.1       | 31.08.2023 | Minor        | 3.32.4              |postgres 14               |postgis 3.2               |
+| 2023.2       | 30.11.2023 | Minor        | 3.34.4              |postgres 15               |postgis 3.2               |
+|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+| 2024.0       | 31.03.2024 | **Major**    | 3.34.8*             |postgres 15               |postgis 3.4               |
+| 2024.1       | 31.08.2024 | Minor        | 3.38.4              |postgres 15               |postgis 3.4               |
+| 2024.2       | 30.11.2024 | Minor        | 3.40.4              |postgres 16               |postgis 3.5               |
+|--------------|------------|--------------|---------------------|--------------------------|--------------------------|
