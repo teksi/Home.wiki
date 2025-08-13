@@ -128,7 +128,7 @@ Example: wastewater_structure
 
 `    FOR EACH ROW`
 
-`    EXECUTE FUNCTION qgep_sys.update_last_modified_parent('tww_od.structure_part');`
+`    EXECUTE FUNCTION tww_sys.update_last_modified_parent('tww_od.structure_part');`
 
 
 ### Value list
@@ -189,10 +189,13 @@ They include the business logic of the application and interact with the datamod
 
 ## Tests
 To secure continous integration it is recommended to add tests to check if the data model is not broken
-Samples in tww can be found here: https://github.com/QGEP/datamodel/tree/master/test
+Samples in tww can be found here: https://github.com/teksi/wastewater/tree/main/datamodel/test
 
-[utils.py](https://github.com/QGEP/datamodel/blob/master/test/utils.py): Basic function for further test such as assercount, select, update, insert_check, update_check etc.
-[test_views.py](https://github.com/QGEP/datamodel/blob/master/test/test_views.py): Using some of these utils to check if a view is working as expected on insert and update.
+* [utils.py](https://github.com/teksi/wastewater/blob/main/datamodel/test/utils.py): Basic function for further test such as assercount, select, update, insert_check, update_check etc.
+* [test_views.py](https://github.com/teksi/wastewater/blob/main/datamodel/test/test_views.py): Using some of these utils to check if a view is working as expected on insert and update.
+
+Sample for tww plugin can be found here: https://github.com/teksi/wastewater/tree/main/plugin/teksi_wastewater/tests
+* [test_interlis.py](https://github.com/teksi/wastewater/blob/main/plugin/teksi_wastewater/tests/test_interlis.py): Samples on how to run an interlis import and checking the data that was imported, samples of running an interlis export. Checking xtf data in the VSA datamodels: use def _get_xtf_object to check if an object with a specifc TID exist, use def _get_xtf_object_node_text to get the attribute value (as text) 
 
 The community should define minimal tests for certain objects such as model classes, views, triggers, functions, INTERLIS Import and Export etc. 
 
