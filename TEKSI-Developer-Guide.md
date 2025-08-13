@@ -208,8 +208,8 @@ This has to integrate
 * UPDATE statements, if content of data has to be modified
 
 Delta files have to be placed in the respective delta folder of each module:
-* [tdh](https://github.com/teksi/district_heating/tree/main/datamodel/update) - no delta folder yet
-* [tww](https://github.com/teksi/wastewater/tree/main/datamodel/update) - no delta folder yet
+* [tdh](https://github.com/teksi/district_heating/tree/main/datamodel/changelogs/) - no delta folder yet, 001 is the base line - needs adaption
+* [tww](https://github.com/teksi/wastewater/tree/main/datamodel/changelogs) - see sample for delta 2025.0.1 / 2025.0.2 etc.
 * [qgep](https://github.com/QGEP/datamodel/tree/master/delta)
 * [qwat](https://github.com/qwat/qwat-data-model/tree/master/update/delta)
 
