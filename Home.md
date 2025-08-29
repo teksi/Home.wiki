@@ -55,12 +55,13 @@ TODO : A few words about how we are implied in QGIS evolutions and developpement
 * [Technical Group Meeting October 14th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-10-14-(Technical-Group))
 * User group meetings 3 x 1/2 day for qwat users in September / October
 * Board meeting September 29th, 2025, online
-* Service provider Group Meeting Wednesday September 24th at 10 A.M.
+* Service provider Group Meeting Wednesday September 24th at 10 A.M., Lausanne and online
 * [Technical Group Meeting September 09th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
-* Board meeting with Secretaries August 26th, 2025, Aarau
+* Presentation of TMMT Developments online: September 4th, 2025, 10:00 - 11:30 - contact info at teksi.ch if you did not get an invitation.
 
 ### Past events (and protocols)
 2025
+* Board meeting with Secretaries August 26th, 2025, Aarau
 * Board meeting June 26th, 2025, online
 * [Technical Group Meeting June 10th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-06-10-(Technical-Group))
 * Board meeting May 19th, 2025, Lausanne
@@ -82,7 +83,6 @@ TODO : A few words about how we are implied in QGIS evolutions and developpement
 * [Service provider group Meeting Novenber 18th, 2024 10:00 - 12:00](https://github.com/teksi/Home/wiki/Meeting-2024-11-18-(Service-Provider-Group))
 * Service Provider Group - Certification of TEKSI Service providers online: November 13th, 2024. Hand in applications until October 30th to V. Arrieta (for more information contact info@teksi.ch)
 * [Technical Group Meeting November 05th, 2024, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2024-11-05-(Technical-Group))
-* Board Meeting October 31th, 2024, online
 * Board Meeting October 31th, 2024, online
 * Service Provider Group - Certification of TEKSI Service providers - Hand in applications until October 30th to V. Arrieta (for more information contact info@teksi.ch)
 * Webinar QGIS / DJANGO October 28th, 2024, Online, 
