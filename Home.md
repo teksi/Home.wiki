@@ -53,6 +53,7 @@ TODO : A few words about how we are implied in QGIS evolutions and developpement
 * Board meeting October 31th, 2025, online
 * TEKSI User Day 2025, November 4th, 2025, eawag Dübendorf - more infos will follow
 * [Technical Group Meeting October 14th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-10-14-(Technical-Group))
+* User group meetings 3 x 1/2 day for qwat users in September / October
 * Board meeting September 29th, 2025, online
 * Service provider Group Meeting Wednesday September 24th at 10 A.M.
 * [Technical Group Meeting September 09th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
