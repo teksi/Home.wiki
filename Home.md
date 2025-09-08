@@ -57,10 +57,10 @@ TODO : A few words about how we are implied in QGIS evolutions and developpement
 * Board meeting September 29th, 2025, online
 * Service provider Group Meeting Wednesday September 24th at 10 A.M., Lausanne and online
 * [Technical Group Meeting September 09th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-09-09-(Technical-Group))
-* Presentation of TMMT Developments online: September 4th, 2025, 10:00 - 11:30 - contact info at teksi.ch if you did not get an invitation.
 
 ### Past events (and protocols)
 2025
+* Presentation of TMMT Developments online: September 4th, 2025, 10:00 - 11:30 - contact info at teksi.ch if you did not get an invitation.
 * Board meeting with Secretaries August 26th, 2025, Aarau
 * Board meeting June 26th, 2025, online
 * [Technical Group Meeting June 10th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-06-10-(Technical-Group))
