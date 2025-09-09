@@ -17,6 +17,9 @@ Invited:
 * TMMT is published - how to help and test and improve documentation. Contributions welcomed to finish next phase quickly (APM)
 * TEKSI User Day 2025 - topics for the user group part (APM) contributions from User group to Service provider group (e.g. how to use github? How to translate? ...)
 * Next Release 2025.0 or 2025.1 - how do we get there - open tasks? (APM / UK)
+  ++ latest version of project file
+  ++ other open issues?
+
 * General question - how can we best maintain QGIS Project ? What are the current challenges? What should be standardized to maintain x similar projects?
   - [Configure editing form widgets using PyQGIS](https://gisunchained.wordpress.com/2019/09/30/configure-editing-form-widgets-using-pyqgis/) - a way to maintain our TEKSI Projects? (SB)
   - [QGIS 2025 - Dynamic layers : a single project to rule them all (Etienne Trimaille)](https://www.youtube.com/watch?v=UQOckkcZWvQ&list=PLi6mvse6ZEOx3REy1Dr0JFOWxVOxkqEY7&index=48) - [Plugin Dynamic Layer](https://plugins.qgis.org/plugins/dynamic_layers/#plugin-details) - maintain same project for different municipalities
