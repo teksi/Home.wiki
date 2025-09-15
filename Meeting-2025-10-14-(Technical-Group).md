@@ -14,7 +14,7 @@ Invited:
 
 
 ## Technical discussion
-
+* Additional DSS CHECKS e.g. on geometry: https://github.com/teksi/wastewater/issues/717#issuecomment-3291871432
 
 
 Next meetings:
