@@ -39,18 +39,19 @@ The following was discussed and decided:
   * Other providers are welcome to do the same
 
 ## Service provider training
-* GS still has to ask for the need and the goals of training for prociders.
+* GS still has to ask for the need and the goals of training for providers.
 * To do so, SB transmits a list of providers, with the mail of the reponsable to GS (MB on cc)
 * _GS then proposes theme and necessity of providers (-> until november 2025)_
-* MB formulates necessity of postgresql installation and database versions
+* MB formulates necessity of postgresql installation and database versions know how.
 * CM formulates necessity of knowledge of database structure (like in this documentation: https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide) 
 
 ## News and other topics 
 * Data model tool (TMMT or Oqtopus)
-  * The new data management tool is available in Qgis.
-  * Please test it and report any issues rapidely.
-  * Please see if you can finance the further developpement this year or next year.
-  * Upgrading (also for future VSA-Models) is part of the next update (not financed yet).
+  * The new [TEKSI Module Management Tool](https://plugins.qgis.org/plugins/teksi_module_management_tool/) is available in Qgis plugins.
+  * [Short (video) documentation](https://github.com/teksi/TMMT/discussions/34) 
+  * Please test it and [report any issues](https://github.com/teksi/TMMT/issues) rapidely so they can be included in the next phase
+  * Please see if you can finance the further developpement this year or next year (if possible till 30.9.2025, but also later welcomed).
+  * Upgrading (also for future VSA-Models) is part of the next development phase 3 (not financed yet).
 
 Next meeting:
 
