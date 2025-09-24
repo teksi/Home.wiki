@@ -31,7 +31,9 @@ The following was discussed and decided:
   * SB: It has to be in VSA-DSS 2020
   * A minimum knowledge of the VSA-DSS and Qgis is necessary.
   * It should be with TEKSI live presentation
-  * The program should be close to the documentation (https://teksi.github.io/wastewater/)
+  * The program should be close to the documentation (https://teksi.github.io/wastewater/) and
+  * integrate the [example de saisie du VSA-Wiki](https://vsa.ch/fr/wiki_categories/3-exemples-de-saisie/)
+
 * Documentation should be updated and correlate with the training:
   * SB will organize (until december) a training for updating documentation (https://teksi.github.io/wastewater/) on github
   * SB will organize (until december) a training for translation on transifex (see also https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
