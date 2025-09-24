@@ -9,7 +9,7 @@ Present:
 * Online: Camille Blanchon (igGroup), Stefan Burckhardt(SB), Lucie Nicolier (LN), Cyril Meder (CM)
 
 Excused:
-* Arnaud Poncet-Montanges (APM), Valentine Arriata
+* Arnaud Poncet-Montanges (APM), Valentine Arrieta
 
 The meeting took place in french.
 
@@ -54,5 +54,5 @@ The following was discussed and decided:
 
 Next meeting:
 
-**15.01.2026 10h** at Triform Lausanne (lunch afterward), possibity to join online (please inform if online or not and for lunch).
+**15.01.2026 10h** at Triform Lausanne (lunch afterwards), possibility to join online (please inform if online or not and for lunch).
 
