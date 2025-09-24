@@ -33,10 +33,10 @@ The following was discussed and decided:
   * It should be with TEKSI live presentation
   * The program should be close to the documentation (https://teksi.github.io/wastewater/)
 * Documentation should be updated and correlate with the training:
-  *SB will organize (until december) a training for updating documentation (https://teksi.github.io/wastewater/) on github
-  *SB will organize (until december) a training for translation on transifex (see also https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
-  *LN or user persons working on user training will help to update the chapters of the user-guide (https://teksi.github.io/wastewater/user-guide/index.html) and translate the training sections.
-  *Other providers are welcome to do the same
+  * SB will organize (until december) a training for updating documentation (https://teksi.github.io/wastewater/) on github
+  * SB will organize (until december) a training for translation on transifex (see also https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
+  * LN or user persons working on user training will help to update the chapters of the user-guide (https://teksi.github.io/wastewater/user-guide/index.html) and translate the training sections.
+  * Other providers are welcome to do the same
 
 ## Service provider training
 * GS still has to ask for the need and the goals of training for prociders.
