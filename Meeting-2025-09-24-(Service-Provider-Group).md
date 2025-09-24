@@ -6,14 +6,14 @@ Moritz Brennecke (Service Provider Group Secretary) (MB)
 
 Present:
 * Physically: Moritz Brennecke, Gérard Sollberger
-* Online: Camille Blanchon (igGroup), Stefan Burckhardt, Lucie Nicolier, Cyril Meder, Arnaud Poncet
+* Online: Camille Blanchon (igGroup), Stefan Burckhardt(SB), Lucie Nicolier (LN), Cyril Meder (CM)
 
 Excused:
-* Arnaud Poncet-Montanges, Valentine Arriata
+* Arnaud Poncet-Montanges (APM), Valentine Arriata
 
 The meeting took place in french.
 
-### # Agenda - Certification, Training for users and providers, News from TMMT, Next meeting
+# Agenda
 
 ## Certification.
 CM: A certification session will probably be held in december this year. No new request for certification were made.
