@@ -4,8 +4,8 @@ Place: Lausanne and Online
 Coordination:
 Moritz Brennecke (Service Provider Group Secretary) (MB)
 
-Invited:
-* Stefan Burckhardt, Lucie Nicolier, Arnaud Poncet, Cyril Meder, Gérard Sollberger
+Present:
+* Camille Blanchon (igGroup), Stefan Burckhardt, Lucie Nicolier, Cyril Meder, Arnaud Poncet, Gérard Sollberger
 
 # Agenda - please add your topics
 
