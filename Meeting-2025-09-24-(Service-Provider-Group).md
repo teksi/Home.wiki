@@ -52,6 +52,7 @@ The following was discussed and decided:
   * Please see if you can finance the further developpement this year or next year.
   * Upgrading (also for future VSA-Models) is part of the next update (not financed yet).
 
-Next meeting: 
+Next meeting:
+
 **15.01.2026 10h** at Triform Lausanne (lunch afterward), possibity to join online (please inform if online or not and for lunch).
 
