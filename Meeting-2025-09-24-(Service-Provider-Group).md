@@ -47,8 +47,10 @@ The following was discussed and decided:
 
 ## News and other topics 
 * Data model tool (TMMT or Oqtopus)
-  * SB: 
-
+  * The new data management tool is available in Qgis.
+  * Please test it and report any issues rapidely.
+  * Please see if you can finance the further developpement this year or next year.
+  * Upgrading (also for future VSA-Models) is part of the next update (not financed yet).
 
 Next meetings: **15.01.2026 10h** at Triform Lausanne (lunch afterward), possibity to join online (please inform if online or not and for lunch).
 
