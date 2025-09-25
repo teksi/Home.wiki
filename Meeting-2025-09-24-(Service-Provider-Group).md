@@ -25,7 +25,7 @@ The following was discussed and decided:
 * For instance, the provider group focusses on the wastewater module and the user group the water module. At long-term, the user formations should be organized by the providers.
 * LN will take the lead for the first french speaking training (organization).
 * First training:
-  * Date should be around **april 2026**, in any case after VSA formation (saisie des données VSA) in January 26
+  * Date should be around **april 2026**, in any case after VSA formation ([saisie des données](https://vsa.ch/fr/formations-et-congres/cours-pour-specialistes/specialiste-des-donnees-de-lassainissement-urbain/)) in January 26
   * The first trainingshould focus on digitizing / updating easy structures (manhole,..) in Teksi.
   * Public would be mainly geomaticien and network manager
   * SB: It has to be in VSA-DSS 2020
