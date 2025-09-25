@@ -35,15 +35,15 @@ The following was discussed and decided:
   * integrate the [example de saisie du VSA-Wiki](https://vsa.ch/fr/wiki_categories/3-exemples-de-saisie/)
 
 * Documentation should be updated and correlate with the training:
-  * SB will organize (until december) a training for updating documentation (https://teksi.github.io/wastewater/) on github
-  * SB will organize (until december) a training for translation on transifex (see also https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
-  * LN or user persons working on user training will help to update the chapters of the user-guide (https://teksi.github.io/wastewater/user-guide/index.html) and translate the training sections.
-  * Other providers are welcome to do the same
+  - [ ] SB will organize (until december) a training for updating documentation (https://teksi.github.io/wastewater/) on github
+  - [ ] SB will organize (until december) a training for translation on transifex (see also https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
+  - [ ] LN or user persons working on user training will help to update the chapters of the user-guide (https://teksi.github.io/wastewater/user-guide/index.html) and translate the training sections.
+  - [ ] Other providers are welcome to do the same
 
 ## Service provider training
 * GS still has to ask for the need and the goals of training for providers.
-* To do so, SB transmits a list of providers, with the mail of the reponsable to GS (MB on cc)
-* _GS then proposes theme and necessity of providers (-> until november 2025)_
+* [ ]SB transmits a list of providers, with the mail of the reponsable to GS (MB on cc)
+* [ ] GS then proposes theme and necessity of providers (-> until november 2025)_
 * MB formulates necessity of postgresql installation and database versions know how.
 * CM formulates necessity of knowledge of database structure (like in this documentation: https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide) 
 
