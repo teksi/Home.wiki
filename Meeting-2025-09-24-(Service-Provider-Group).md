@@ -42,7 +42,7 @@ The following was discussed and decided:
 
 ## Service provider training
 * GS still has to ask for the need and the goals of training for providers.
-* [ ]SB transmits a list of providers, with the mail of the reponsable to GS (MB on cc)
+* [x] SB transmits a list of providers, with the mail of the reponsable to GS (MB on cc)
 * [ ] GS then proposes theme and necessity of providers (-> until november 2025)_
 * MB formulates necessity of postgresql installation and database versions know how.
 * CM formulates necessity of knowledge of database structure (like in this documentation: https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide) 
