@@ -35,9 +35,13 @@ Present:
      + ...
 
 * Next Release 2025.0 or 2025.1 - how do we get there - open tasks? (APM / UK)
-  + latest version of project file
-  + [Not all Views are created when deploying via oqtopus (COMMIT missing?) #697](https://github.com/teksi/wastewater/issues/697)
-  + other open issues?
+  [x] [latest version of project file](https://github.com/teksi/wastewater/pull/732)
+  [ ] [Not all Views are created when deploying via oqtopus (COMMIT missing?) #697](https://github.com/teksi/wastewater/issues/697)
+  [ ] [ilivalidator 1.4.7 bug](https://github.com/teksi/wastewater/issues/687) - how to proceed? Programming error was recognized by ce
+  [ ] Add 1:250 scale for Export Leitungskataster - fix open
+  [ ] [Tab File not configured](https://github.com/teksi/wastewater/issues/272)
+  [ ] [Add description to value list fields in forms](https://github.com/teksi/wastewater/issues/716)
+  [ ] other open issues?
 
 * Suggestion for QGIS Improvements: Translation of labels: Currently forms, layers, ... [can be translated, but no labels](https://github.com/qgis/QGIS/issues/63134) and (https://github.com/qgis/QGIS/issues/60255) @ponceta - can you check with opengis how to progress?
 
