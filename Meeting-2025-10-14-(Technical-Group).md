@@ -14,6 +14,8 @@ Invited:
 
 
 ## Technical discussion
+* [How to link wastewater structures without reaches #766](https://github.com/teksi/wastewater/discussions/766) (APM)
+* TWW Support for VQGEP / PGEEi (Cyril)
 * Additional DSS CHECKS e.g. on geometry: https://github.com/teksi/wastewater/issues/717#issuecomment-3291871432
 
 
