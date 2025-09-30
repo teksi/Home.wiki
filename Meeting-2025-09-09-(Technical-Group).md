@@ -14,7 +14,7 @@ Present:
 
 
 ## Technical discussion
-* TMMT is published - how to help and test and improve documentation. Contributions welcomed to finish next phase quickly (APM)
+* [TMMT is published](https://github.com/teksi/TMMT). [Learn how to install, test and improve documentation](https://github.com/orgs/teksi/discussions/125). Contributions welcomed to finish next phase quickly (APM)
 * TEKSI User Day 2025 - topics for the user group part (APM) contributions from User group to Service provider group:
   - How to use github:
      + General short introduction (overview, how to get infos about issues, roles, ...)
