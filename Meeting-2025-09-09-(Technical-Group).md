@@ -30,10 +30,11 @@ Present:
      + Detailed introduction to the [TEKSI Translation Guide](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
 
 * Next Release 2025.0 or 2025.1 - how do we get there - open tasks? (APM / UK)
-  ++ latest version of project file
-  ++ other open issues?
+  + latest version of project file
+  + [Not all Views are created when deploying via oqtopus (COMMIT missing?) #697](https://github.com/teksi/wastewater/issues/697)
+  + other open issues?
 
-* Suggestion for QGIS Improvements: Translation of labels. Currently forms, layers, ... can be translated, but no labels @ponceta - can you add the technical details needed for that and create an issue?
+* Suggestion for QGIS Improvements: Translation of labels: Currently forms, layers, ... [can be translated, but no labels](https://github.com/qgis/QGIS/issues/63134) @ponceta - can you check with opengis how to progress?
 
 * General question - how can we best maintain QGIS Project ? What are the current challenges? What should be standardized to maintain x similar projects?
   - [Configure editing form widgets using PyQGIS](https://gisunchained.wordpress.com/2019/09/30/configure-editing-form-widgets-using-pyqgis/) - a way to maintain our TEKSI Projects? (SB)
