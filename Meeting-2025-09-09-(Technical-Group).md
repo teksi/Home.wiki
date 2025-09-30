@@ -22,24 +22,32 @@ Present:
      + How to open an issue for bug report (documentation or plugin)? 
      + How to make a pull request where I already add the corection of e.g. the documentation (typo)
      + Advanced features
-   - How to contribute to the translations? 
+  - How to contribute to the translations? 
      + How to login to transifex
      + Of the documentation
      + Of the plugins
      + Of the project
      + Detailed introduction to the [TEKSI Translation Guide](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
+  - Demo of latest project file (hopefully including translation)
+     + Log cards
+     + new view channel maintenance for VSA-KEK
+     + Multi Symbol Layer Styles (how can they be adapted e.g. to display owner?)
+     + ...
 
 * Next Release 2025.0 or 2025.1 - how do we get there - open tasks? (APM / UK)
   + latest version of project file
   + [Not all Views are created when deploying via oqtopus (COMMIT missing?) #697](https://github.com/teksi/wastewater/issues/697)
   + other open issues?
 
-* Suggestion for QGIS Improvements: Translation of labels: Currently forms, layers, ... [can be translated, but no labels](https://github.com/qgis/QGIS/issues/63134) @ponceta - can you check with opengis how to progress?
+* Suggestion for QGIS Improvements: Translation of labels: Currently forms, layers, ... [can be translated, but no labels](https://github.com/qgis/QGIS/issues/63134) and (https://github.com/qgis/QGIS/issues/60255) @ponceta - can you check with opengis how to progress?
 
 * General question - how can we best maintain QGIS Project ? What are the current challenges? What should be standardized to maintain x similar projects?
   - [Configure editing form widgets using PyQGIS](https://gisunchained.wordpress.com/2019/09/30/configure-editing-form-widgets-using-pyqgis/) - a way to maintain our TEKSI Projects? (SB)
   - [QGIS 2025 - Dynamic layers : a single project to rule them all (Etienne Trimaille)](https://www.youtube.com/watch?v=UQOckkcZWvQ&list=PLi6mvse6ZEOx3REy1Dr0JFOWxVOxkqEY7&index=48) - [Plugin Dynamic Layer](https://plugins.qgis.org/plugins/dynamic_layers/#plugin-details) - maintain same project for different municipalities
   - Management of all layer definitions using QLR instead of QGS [QGIS docs](https://docs.qgis.org/latest/en/docs/user_manual/appendices/qgis_file_formats.html)
+
+* Using QGIS for publishing online
+  - [Georama Workshop (Opengis)](https://www.opengis.ch/de/2025/03/25/georama-workshop-pioneering-the-future-of-geodata-infrastructure/) and https://docs.georama.io/
 
 * [Videos from all talks 2-3 June 2025, Norrköping, Sweden on Youtube](https://www.youtube.com/playlist?list=PLi6mvse6ZEOx3REy1Dr0JFOWxVOxkqEY7)
 
