@@ -17,6 +17,11 @@ Here you will be able to join any "project" you want to help to translate (just 
 
 Old organisations are still available for [QWAT](https://explore.transifex.com/qwat/) and [QGEP](https://explore.transifex.com/qgep/)
 
+> [!WARNING]  
+> It seems that once the joining request has been sent, the user is redirected to available translation ressources 
+> so if you were already accepted in QGEP translation team, you may end on the QGEP translation page.
+
+
 ## Reference glossaries
 
 To ease translation and improve quality, [glossaries](https://help.transifex.com/en/articles/6229127-understanding-glossaries) have been set to provide translation terms from official repositories (at least for switzerland)
