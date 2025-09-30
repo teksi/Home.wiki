@@ -4,21 +4,36 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited:
-* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
+Present:
+* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Peter Zamudio (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
 
-# Agenda - please add your topics
+# Topics
 
 ## Organisation
-* Registration for the TEKSI User Day will be open soon.
+* [Registration for the TEKSI User Day is now open.](https://www.teksi.ch/atelier-nationale-teksi-4-novembre-2025-inscrivez-vous-des-maintenant/)
 
 
 ## Technical discussion
 * TMMT is published - how to help and test and improve documentation. Contributions welcomed to finish next phase quickly (APM)
-* TEKSI User Day 2025 - topics for the user group part (APM) contributions from User group to Service provider group (e.g. how to use github? How to translate? ...)
+* TEKSI User Day 2025 - topics for the user group part (APM) contributions from User group to Service provider group:
+  - How to use github:
+     + General short introduction (overview, how to get infos about issues, roles, ...)
+     + How to respond to a discussion or issue
+     + How to open an issue for bug report (documentation or plugin)? 
+     + How to make a pull request where I already add the corection of e.g. the documentation (typo)
+     + Advanced features
+   - How to contribute to the translations? 
+     + How to login to transifex
+     + Of the documentation
+     + Of the plugins
+     + Of the project
+     + Detailed introduction to the [TEKSI Translation Guide](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
+
 * Next Release 2025.0 or 2025.1 - how do we get there - open tasks? (APM / UK)
   ++ latest version of project file
   ++ other open issues?
+
+* Suggestion for QGIS Improvements: Translation of labels. Currently forms, layers, ... can be translated, but no labels @ponceta - can you add the technical details needed for that and create an issue?
 
 * General question - how can we best maintain QGIS Project ? What are the current challenges? What should be standardized to maintain x similar projects?
   - [Configure editing form widgets using PyQGIS](https://gisunchained.wordpress.com/2019/09/30/configure-editing-form-widgets-using-pyqgis/) - a way to maintain our TEKSI Projects? (SB)
