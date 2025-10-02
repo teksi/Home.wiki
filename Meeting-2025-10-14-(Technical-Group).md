@@ -15,8 +15,13 @@ Invited:
 
 ## Technical discussion
 * [How to link wastewater structures without reaches #766](https://github.com/teksi/wastewater/discussions/766) (APM)
+* New visualisations in project file (UK): 
+  - Examination-Maintenance
+  - Log-cards (no testdata yet - show how to add a new logcard) - idea of Stammkarten Tool
+  - Rural
+  - How to copy and adapt new styles - eg. for another attribute
 * TWW Support for VQGEP / PGEEi (Cyril)
-* Additional DSS CHECKS e.g. on geometry: https://github.com/teksi/wastewater/issues/717#issuecomment-3291871432
+* Additional DSS CHECKS e.g. on geometry: https://github.com/teksi/wastewater/issues/717#issuecomment-3291871432 (SB)
 
 
 Next meetings:
