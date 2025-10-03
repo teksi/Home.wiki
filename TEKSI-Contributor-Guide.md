@@ -23,6 +23,8 @@ We provide an extensive documentation for each of our modules:
 
 If you find a bug or could think of an enhancement of the documenation please open an issue and / or provide a pull request on github.
 
+We know that things can still be improved after having read: https://spatialists.ch/posts/2025/04/16-writing-good-tutorials/
+
 ## Translation support
 
 You can find all necessary infos in our helpful [translation guide](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide). The actual translation tool used is Transifex.
