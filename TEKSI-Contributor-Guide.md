@@ -43,11 +43,11 @@ Each TEKSI module is proposed with a base QGIS .qgs project configured to respon
 
 Each TEKSI module can have one to many plugins.
 
-### Python QGIS TEKSI datamodel plugin and associated python librairies (PUM, Pyrogue, ...) (python-QGIS Skills)
+### Python QGIS TEKSI Module Management Tool plugin and associated python librairies (PUM, Pyrogue, ...) (python-QGIS Skills)
 
-To ease deployment of TEKSI modules, a TEKSI datamodel tool (QGIS python plugin) will be implemented to deploy and configure TEKSI modules.
+To ease deployment of TEKSI modules, a [TEKSI Module Management Tool](https://github.com/teksi/tmmt) (QGIS python plugin) will be implemented to deploy and configure TEKSI modules.
 
-PUM and pyrogue are two python libraries funded by the TEKSI community.
+[Postgres Upgrade Manager (PUM)](https://github.com/opengisch/pum) and [pirogue](https://github.com/opengisch/pirogue) are two python libraries funded by the TEKSI community that help to maintain the postgres database and its views and triggers.
 
 ### QGIS Core developments (C++/QT/Python Skills)
 
