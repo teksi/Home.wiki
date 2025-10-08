@@ -358,6 +358,16 @@ Guidelines around QGIS plugin choices are available here (TBD)
 * [Trackable QGIS Project plugin](https://plugins.qgis.org/plugins/trackable_project_files/)
 * [QGIS plugin PG service parser](https://plugins.qgis.org/plugins/pg_service_parser/)
 
+## INTERLIS Export
+### Disclaimer
+The INTERLIS Exports are planned to be handled in a centralized TEKSI INTERLIS Tool TIT
+
+### Base concept
+Imports and exports are funneled through an intermediate schema created by ili2pg. Semantic transformation is done between the intermediate schema and the live database.
+
+### Validity checks
+Validity checks are handled centrally in a function `run_integrity_checks`. See https://github.com/teksi/wastewater/pull/764/ for an example. To add a check, add the check name and its function to the list of tuples and create the new function to run the check.
+
 ## Roles
 The following roles are supported:
 
