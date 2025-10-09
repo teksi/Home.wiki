@@ -358,15 +358,18 @@ Guidelines around QGIS plugin choices are available here (TBD)
 * [Trackable QGIS Project plugin](https://plugins.qgis.org/plugins/trackable_project_files/)
 * [QGIS plugin PG service parser](https://plugins.qgis.org/plugins/pg_service_parser/)
 
-## INTERLIS Export
+## INTERLIS Import and Export
 ### Disclaimer
-The INTERLIS Exports are planned to be handled in a centralized TEKSI INTERLIS Tool TIT
+The INTERLIS Imports and Exports are planned to be handled in a centralized TEKSI INTERLIS Tool (TIT)
 
 ### Base concept
 Imports and exports are funneled through an intermediate schema created by ili2pg. Semantic transformation is done between the intermediate schema and the live database.
 
-### Validity checks
-Validity checks are handled centrally in a function `run_integrity_checks`. See https://github.com/teksi/wastewater/pull/764/ for an example. To add a check, add the check name and its function to the list of tuples and create the new function to run the check.
+### Export Integrity checks
+Export Integrity checks are handled centrally in a function `run_integrity_checks`. See https://github.com/teksi/wastewater/pull/764/ for an example. To add a check, add the check name and its function to the list of tuples and create the new function to run the check.
+
+The goal of these checks is to prevent crashes due to missing relations, missing identifiers, too long text in attributes etc. and summarize the problems so that they can be dealt with at once and not one by one.
+
 
 ## Roles
 The following roles are supported:
@@ -376,7 +379,7 @@ The following roles are supported:
 - [x] txx_manager
 - [x] txx_admin
 
-Roles definition see https://github.com/teksi/wastewater/blob/main/datamodel/12_1_roles.sql
+Roles definition see https://github.com/teksi/wastewater/blob/main/datamodel/12_1_roles.sql (outdated - needs correction)
 
 ## Releases and CI/CD
 
