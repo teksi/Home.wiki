@@ -8,7 +8,8 @@ Invited:
 * Urs Kaufmann (Holinger Thun) (UK),  
 * Stefan Burckhardt, 
 * Sandro Gassmann (geopoint lütolf AG) (SG),
-* Jean-Pierre Dupuy (Morges) (JD), 
+* Jean-Pierre Dupuy (Morges) (JD),
+* Cyril Meder (Waldburger Ingenieur) (CM)
 
 Excused:
 * Timothée Produit (Alpnetsystem SA (ig-group)) (TP)
