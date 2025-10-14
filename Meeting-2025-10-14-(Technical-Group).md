@@ -21,7 +21,7 @@ Excused:
 ## Organisation
 
 ## QGEP and TWW Releases
-* Additional qgep release 1.6.3 - integrate latest improvements of export checks that help support migration 2015 -> 2020 for all members
+* Additional qgep release 1.6.7 could be a new version with integrate latest improvements of export checks that help support migration 2015 -> 2020 for all members
 * end of support of QGEP end of 2025
 * end of life of QGEP end of 2026
 * TEKSI Wastewater - next release 2025.0.2: Currently 2024.0.5 is available - how to proceed?
