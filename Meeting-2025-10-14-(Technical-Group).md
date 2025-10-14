@@ -2,23 +2,36 @@ Time: 13:30 - 15:00
 Place: Online
 
 Coordination:
-Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
+* Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
 Invited:
-* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
+* Urs Kaufmann (Holinger Thun) (UK),  
+* Stefan Burckhardt, 
+* Lukas Wiss (geowerkstatt), 
+* Sandro Gassmann (geopoint lütolf AG) (SG),
+* Jean-Pierre Dupuy (Morges) (JD), 
+
+Excused:
+* Timothée Produit (Alpnetsystem SA (ig-group)) (TP)
+* Marion Nappez (GeoConseils SA) (MN)
+
 
 # Agenda - please add your topics
 
 ## Organisation
 
-## qgep and TWW Releases
-* Additional qgep release 1.67 - integrate latest improvements of export checks that help support migration 2015 -> 2020 for all members
-* end of life of qgep 2025
-* TEKSI Wastewater - next release 2025.0.2: Currently 2025.0.2rc7 is available - how to proceed? 
+## QGEP and TWW Releases
+* Additional qgep release 1.6.7 - integrate latest improvements of export checks that help support migration 2015 -> 2020 for all members
+* end of support of QGEP end of 2025
+* end of life of QGEP end of 2026
+* TEKSI Wastewater - next release 2025.0.2: Currently 2024.0.5 is available - how to proceed?
 
 ## Update on TMMT developments
 * Bugfixing phase 2 till end of October
-* New release xx
+* New release will included following fixes :
+  - [ ] Correct database initialization [#83](https://github.com/opengisch/oqtopus/issues/83)
+  - [ ] Adequate right management initialization [#20](https://github.com/opengisch/oqtopus/issues/20)
+  - [ ] Basic documentation [#53](https://github.com/opengisch/oqtopus/issues/53)
 
 ## Technical discussion
 * [How to link wastewater structures without reaches #766](https://github.com/teksi/wastewater/discussions/766) (APM)
