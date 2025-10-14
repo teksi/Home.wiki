@@ -18,5 +18,5 @@ Invited:
 
 
 Next meetings:
-* [January 13th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-01-16-(Technical-Group))
+* [January 13th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-01-13-(Technical-Group))
 
