@@ -44,6 +44,9 @@ Excused:
   - https://github.com/teksi/wastewater/issues/305
 * TWW Support for VQGEP / PGEEi (Cyril)
 * Additional DSS CHECKS e.g. on geometry: https://github.com/teksi/wastewater/issues/717#issuecomment-3291871432 (SB)
+* reach (vw_tww_reach) is stored as 3D geometry, even if the base model is 2D. vw_tww_wastewater_structure (point), on the other hand, is stored as 2D geometry. Why is this the case? (SG)
+
+
 
 
 Next meetings:
