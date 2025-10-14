@@ -9,7 +9,7 @@ Invited:
 * Stefan Burckhardt, 
 * Sandro Gassmann (geopoint lütolf AG) (SG),
 * Jean-Pierre Dupuy (Morges) (JD),
-* Cyril Meder (Waldburger Ingenieur) (CM)
+* Cyril Meder (Waldburger Ingenieure AG) (CM)
 
 Excused:
 * Timothée Produit (Alpnetsystem SA (ig-group)) (TP)
