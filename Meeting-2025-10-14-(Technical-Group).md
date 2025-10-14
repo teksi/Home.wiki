@@ -7,14 +7,13 @@ Coordination:
 Invited:
 * Urs Kaufmann (Holinger Thun) (UK),  
 * Stefan Burckhardt, 
-* Lukas Wiss (geowerkstatt), 
 * Sandro Gassmann (geopoint lütolf AG) (SG),
 * Jean-Pierre Dupuy (Morges) (JD), 
 
 Excused:
 * Timothée Produit (Alpnetsystem SA (ig-group)) (TP)
 * Marion Nappez (GeoConseils SA) (MN)
-
+* Lukas Wiss (geowerkstatt)
 
 # Agenda - please add your topics
 
