@@ -46,7 +46,7 @@ This is quite straight forward. Please refer to the suggested Glossary terms whe
 
 Choose the language and click translate:
 
-<img alt="tww_docs_transifex_translate" src="https://github.com/user-attachments/assets/fdb94b74-26ab-4267-b14a-786666cdc3fd" style="border: 2px solid grey;" />
+<img alt="tww_docs_transifex_translate" src="https://github.com/user-attachments/assets/fdb94b74-26ab-4267-b14a-786666cdc3fd" style="border: 20px solid black;" />
 
 <img alt="tww_docs_transifex_copy_english" src="https://github.com/user-attachments/assets/450efdc6-40f5-4a2f-a1ed-eb882239e921" style="border: 2px solid grey;" />
 
