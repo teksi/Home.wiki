@@ -41,6 +41,8 @@ Use official terms when possible as first rule. And take care about specific det
 ## Translating the Documentation
 This is quite straight forward. Please refer to the suggested Glossary terms when referencing to terms from the datamodel and the layers.
 
+[TWW Documentation on Transifex](https://explore.transifex.com/teksi/tww-docs/)
+
 You can copy the English text, paste it in www.deepl.com and copy back the translation.
 
 -> to do add image
