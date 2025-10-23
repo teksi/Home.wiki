@@ -42,8 +42,10 @@ Use official terms when possible as first rule. And take care about specific det
 ## Translating the Documentation
 This is quite straight forward. Please refer to the suggested Glossary terms when referencing to terms from the datamodel and the layers.
 
-[TWW Documentation on Transifex](https://app.transifex.com/teksi/tww-docs/dashboard/)
+* e.g. [TWW Documentation on Transifex](https://app.transifex.com/teksi/tww-docs/dashboard/)
+
 Choose the language and click translate:
+
 <img border="1" alt="tww_docs_transifex_translate" src="https://github.com/user-attachments/assets/fdb94b74-26ab-4267-b14a-786666cdc3fd" />
 
 <img border="1" alt="tww_docs_transifex_copy_english" src="https://github.com/user-attachments/assets/450efdc6-40f5-4a2f-a1ed-eb882239e921" />
