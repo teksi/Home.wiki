@@ -56,6 +56,7 @@ You can copy the English text, paste it in www.deepl.com and copy back the trans
 
 Don't forget to save! But you can do this also after adding several translations.
 
+
 ## QGIS .qgs projects (Forms)
 
 With the project file you have to understand first what kind of different terms are to be translated or not:
