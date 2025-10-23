@@ -18,8 +18,9 @@ Here you will be able to join any "project" you want to help to translate (just 
 Old organisations are still available for [QWAT](https://explore.transifex.com/qwat/) and [QGEP](https://explore.transifex.com/qgep/)
 
 > [!WARNING]  
-> It seems that once the joining request has been sent, the user is redirected to available translation ressources 
-> so if you were already accepted in QGEP translation team, you may end on the QGEP translation page.
+> It seems that once the joining request has been sent, the user is redirected to available translation ressources.
+> So if you were already accepted in QGEP translation team, you may end on the QGEP translation page.
+> Change to TEKSI if you want to translate there!
 
 
 ## Reference glossaries
@@ -53,8 +54,8 @@ With the project file you have to understand first what kind of different terms 
 
 ### Relationnal value (value_en)
 
-When translating it's important to know, where the word is coming from. In "more info" you find for every text the context. "value_en" has two contexts:
-1. it can be a **value_relation value**: **then it has to be translated to** value_de or value_fr:
+When translating it's important to know, where the word is coming from. In "more info" you find for every text the context. "`value_en`" has two contexts:
+1. it can be a **value_relation value**: **then it has to be translated to** `value_de` or `value_fr`:
 
 ![image](https://github.com/user-attachments/assets/6760ef32-76e8-4c5f-ba28-1cdacac217d8)
 
