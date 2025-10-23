@@ -44,9 +44,14 @@ This is quite straight forward. Please refer to the suggested Glossary terms whe
 
 [TWW Documentation on Transifex](https://app.transifex.com/teksi/tww-docs/dashboard/)
 Choose the language and click translate:
-<img height="500" alt="tww_docs_transifex_translate" src="https://github.com/user-attachments/assets/fdb94b74-26ab-4267-b14a-786666cdc3fd" />
+<img width="500" alt="tww_docs_transifex_translate" src="https://github.com/user-attachments/assets/fdb94b74-26ab-4267-b14a-786666cdc3fd" />
+
+<img  width="500" alt="tww_docs_transifex_copy_english" src="https://github.com/user-attachments/assets/450efdc6-40f5-4a2f-a1ed-eb882239e921" />
 
 You can copy the English text, paste it in www.deepl.com and copy back the translation.
+
+<img width="500" alt="tww_docs_transifex_deepl" src="https://github.com/user-attachments/assets/936d741d-0677-41b3-a071-4869208036b2" />
+
 
 ## QGIS .qgs projects (Forms)
 
