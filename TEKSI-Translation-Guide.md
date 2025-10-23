@@ -36,7 +36,7 @@ In Transifex, it can be seen like that :
 
 ## Translations rules and good practices
 
-Use official terms when possible as first rule. And take care about specific details of attention listed here under.
+Use official terms when possible as first rule. And take care about specific details of attention listed here under especially if you are working on the translation of the project file.
 
 ### Relationnal value (value_en)
 
