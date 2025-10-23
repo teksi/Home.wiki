@@ -42,10 +42,10 @@ Use official terms when possible as first rule. And take care about specific det
 This is quite straight forward. Please refer to the suggested Glossary terms when referencing to terms from the datamodel and the layers.
 
 [TWW Documentation on Transifex](https://app.transifex.com/teksi/tww-docs/dashboard/)
+Choose the language and click translate:
+<img height="500" alt="tww_docs_transifex_translate" src="https://github.com/user-attachments/assets/fdb94b74-26ab-4267-b14a-786666cdc3fd" />
 
 You can copy the English text, paste it in www.deepl.com and copy back the translation.
-
--> to do add image
 
 ## QGIS .qgs projects (Forms)
 
