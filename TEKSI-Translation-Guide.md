@@ -38,6 +38,13 @@ In Transifex, it can be seen like that :
 
 Use official terms when possible as first rule. And take care about specific details of attention listed here under especially if you are working on the translation of the project file.
 
+## Translating the Documentation
+This is quite straight forward. Please refer to the suggested Glossary terms when referencing to terms from the datamodel and the layers.
+
+You can copy the German text, paste it in www.deepl.com and copy back the translation.
+
+## QGIS .qgs projects (Forms)
+
 ### Relationnal value (value_en)
 
 When translating it's important to know, where the word is coming from. In "more info" you find for every text the context. "value_en" has two contexts:
