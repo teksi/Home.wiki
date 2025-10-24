@@ -22,19 +22,19 @@ Create a branch to provide your corrections and enhancements to the code / docum
 
 ![How_to_branch](https://github.com/user-attachments/assets/963bb6cb-2ecd-4c50-9288-54804243093b)
 
-Choose your favorite tool :
+Choose your favorite tool either :
 
-1. Web based Github editor (Press `.` to access it)
+### A. Web based Github editor (Press `.` to access it)
 
 ![How_to_web_editior](https://github.com/user-attachments/assets/d1c02a13-3582-4fe2-8cba-ab8ad940247c)
 
-2. Desktop GitHub editor
+### B. Desktop GitHub editor
 
 Clone Repository locally
 Switch to your branch
 Start editing
 
-3. Old school commandline
+### C. Old school commandline
 
 ```
 git clone ...
