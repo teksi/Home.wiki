@@ -9,17 +9,17 @@ We rely on similar git based development process as QGIS, see [here](https://doc
 ⚡As we rely on git/GitHub, you will need a GitHub account to contribute.
 
 😥 Feeling lost? Check the following terminology to better understand how Git based development works :
-Git : versioning language to help people develop on a single code base
-GitHub : The platform you are actually on
-Repository : 🗃️ One repository for each module is hosted under the TEKSI organisation
-Fork : 🤝 A copy of the code you create to help you contributing
-Branch : 🌲 A copy of the code where you store only modifications you want to bring
-Commit : 😊 To save your changes, going step by step, commit by commit so you don't break everything at once
-Pull Request : 😎 Once your satisfied or you want to exchange with the community about some work you want to bring.
-Code Review : 🕵️ A simple check to perform that what you propose will not make everything explode!
-Merge :🎄 Success, every will soon enjoy your modifications!
-Release : 🎁 100% Ready, every user can taste how nice your contribution is!
-Pre-Release : Not 100% Ready, but you can test it easily
+* Git : versioning language to help people develop on a single code base
+* GitHub : The platform you are actually on
+* Repository : 🗃️ One repository for each module is hosted under the TEKSI organisation
+* Fork : 🤝 A copy of the code you create to help you contributing
+* Branch : 🌲 A copy of the code where you store only modifications you want to bring
+* Commit : 😊 To save your changes, going step by step, commit by commit so you don't break everything at once
+* Pull Request : 😎 Once your satisfied or you want to exchange with the community about some work you want to bring.
+* Code Review : 🕵️ A simple check to perform that what you propose will not make everything explode!
+* Merge :🎄 Success, every will soon enjoy your modifications!
+* Release : 🎁 100% Ready, every user can taste how nice your contribution is!
+* Pre-Release : Not 100% Ready, but you can test it easily
 
 ## Getting started
 
