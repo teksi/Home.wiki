@@ -24,9 +24,30 @@ Create a branch to provide your corrections and enhancements to the code / docum
 
 Choose your favorite tool :
 
-1. Web based Github editor
+1. Web based Github editor (Press `.` to access it)
+
+![How_to_web_editior](https://github.com/user-attachments/assets/d1c02a13-3582-4fe2-8cba-ab8ad940247c)
+
 2. Desktop GitHub editor
+
+Clone Repository locally
+Switch to your branch
+Start editing
+
 3. Old school commandline
+
+```
+git clone ...
+git checkout `my_branch_name`
+```
+
+... edit and then...
+
+```
+git add .
+git commit -m "Done this, done that"
+git push origin `my_branch_name`
+```
 
 Add your contributions / corrections
 
