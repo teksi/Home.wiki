@@ -3,8 +3,9 @@
 TEKSI modules are open source and are open to any contribution. For example you can contribute :
 * To the association by [joining us](https://www.teksi.ch/contact/?concerne=membre)
 * Financially with support of features or bugfixes
-* Contributing to the development directly on GitHub -> look for the [Developer Guide](https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide)
-* Contributing to the documentation of modules
+* Raising issues and discuss with the community
+* Contributing to the documentation of modules [Documentation Guide](https://github.com/teksi/Home/wiki/TEKSI-Documentation-Guide)
+* Contributing to the development [Developer Guide](https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide)
 * Contributing to the [translation of modules and documentation](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
 
 ## Join the TEKSI association
@@ -21,7 +22,7 @@ We provide an extensive documentation for each of our modules:
 * [TEKSI Wastewater](https://github.com/teksi/wastewater/tree/main/docs#readme)
 * TEKSI Drinking Water (qwat)
 
-If you find a bug or could think of an enhancement of the documenation please open an issue and / or provide a pull request on github.
+If you find a bug or could think of an enhancement of the documentation please open an issue and / or provide a pull request on GitHub.
 
 We know that things can still be improved after having read: https://spatialists.ch/posts/2025/04/16-writing-good-tutorials/
 
