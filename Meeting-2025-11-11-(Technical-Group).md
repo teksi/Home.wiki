@@ -11,6 +11,14 @@ Invited:
 
 ## Organisation
 
+## Projects
+TEKSI Modules Management
+
+* [New release of TMMT](https://plugins.qgis.org/plugins/teksi_module_management_tool/#plugin-versions) `0.1.24` includes following fixes :
+  - [x] Correct database initialization [#83](https://github.com/opengisch/oqtopus/issues/83)
+  - [x] Adequate right management initialization [#20](https://github.com/opengisch/oqtopus/issues/20)
+  - [x] Basic documentation [#53](https://github.com/opengisch/oqtopus/issues/53)
+
 
 
 ## Technical discussion
