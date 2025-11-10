@@ -10,6 +10,10 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
+* Slides from User Day have been published - see email
+* Registration for TEKSI User Day 2026 is now possible - please register
+* Journée Romand de la géoinformation - [TEKSI has a booth together with QGIS Suisse and opengis (O & N)](https://www.qgis.ch/2025/06/04/qgis-journee-romand-de-la-geoinformation-fr-2025.html). Geowerkstatt is also present at Stand 6 and CamptoCamp at Stand K
+* New Linkedin company profile for [QGIS User group Switzerland](https://www.linkedin.com/company/qgis-user-group-switzerland/) - please follow!
 
 ## Projects
 TEKSI Modules Management (Install, Manage, Upgrade)
@@ -22,9 +26,10 @@ TEKSI Modules Management (Install, Manage, Upgrade)
 End of phase 2 has been reached. Start of phase 3 will begin shortly.
 
 ## Technical discussion
-https://github.com/teksi/wastewater/issues/815  (UK)
-
-
+* [TWW new function/trigger: synchronize identifier of manhole, node and cover #815](https://github.com/teksi/wastewater/issues/815) (UK)
+* [Import/Export: Error Could not create the ili2pg schema](https://github.com/teksi/wastewater/issues/813) (UK)
+* Discussion about maintaining QGIS project - short summary from User Day (UK, ...)
+* Translation with Transifex - short summary of workshop at User Day (AP)
 
 Next meetings:
 * [December 2nd, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-12-02-(Technical-Group))
