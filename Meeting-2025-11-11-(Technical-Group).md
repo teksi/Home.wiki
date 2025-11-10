@@ -30,6 +30,7 @@ End of phase 2 has been reached. Start of phase 3 will begin shortly.
 * [Import/Export: Error Could not create the ili2pg schema](https://github.com/teksi/wastewater/issues/813) (UK)
 * Discussion about maintaining QGIS project - short summary from User Day (UK, ...)
 * Translation with Transifex - short summary of workshop at User Day (AP)
+* In progress: [Add 3d import and export #789](https://github.com/teksi/wastewater/pull/789)
 
 Next meetings:
 * [December 2nd, 2025 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2025-12-02-(Technical-Group))
