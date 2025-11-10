@@ -50,7 +50,7 @@ TODO : A few words about how we are implied in QGIS evolutions and developpement
 ### Planned
 2026
 * Technical Group Meeting April
-* TEKSI General Assembly 2026, March 27th, 2025 in Zermatt - save the date (voluntary option to stay on till March 28th)
+* [TEKSI General Assembly 2026, March 27th, 2025 in Zermatt - register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/)
 * Technical Group Meeting March
 * Board meeting February
 * Technical Group Meeting February
@@ -60,7 +60,7 @@ TODO : A few words about how we are implied in QGIS evolutions and developpement
 * [Technical Group Meeting December 2nd, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-12-02-(Technical-Group))
 * Board meeting December 1st, 2025, Nidau
 * [Technical Group Meeting November 11th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-11-11-(Technical-Group))
-* TEKSI User Day 2025, November 4th, 2025, eawag Dübendorf - more infos will follow
+* TEKSI User Day 2025, November 4th, 2025, eawag Dübendorf
 * Board meeting October 31th, 2025, online
 * [TEKSI Information Meeting, morning, Pully](https://www.teksi.ch/29-octobre-2025-seance-dinformation-teksi/)
 * [Technical Group Meeting October 14th, 2025, 13:30 - 15:00 online](https://github.com/teksi/Home/wiki/Meeting-2025-10-14-(Technical-Group))
