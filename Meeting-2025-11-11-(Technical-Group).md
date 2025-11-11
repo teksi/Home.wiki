@@ -4,13 +4,16 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited:
-* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
+Present:
+* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Marion Nappez (GeoConseils SA) (MN)
 
-# Agenda - please add your topics
+Excused:
+* Jean-Pierre Dupuy (Morges) (JD),
+
+# Protocol
 
 ## Organisation
-* Slides from User Day have been published - see email
+* Slides from User Day have been published - see email to all TEKSI members
 * [Registration for TEKSI General Assembly 2026 is now possible - please register](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/)
 * Journée Romande de la géoinformation - [TEKSI has a booth together with QGIS Suisse and opengis (O & N)](https://www.qgis.ch/2025/06/04/qgis-journee-romand-de-la-geoinformation-fr-2025.html). Geowerkstatt is also present at Stand 6, Intercad at Stand 7 and CamptoCamp at Stand K
 * New Linkedin company profile for [QGIS User group Switzerland](https://www.linkedin.com/company/qgis-user-group-switzerland/) - please follow!
@@ -27,9 +30,10 @@ End of phase 2 has been reached. Start of phase 3 will begin shortly.
 
 ## Technical discussion
 * [TWW new function/trigger: synchronize identifier of manhole, node and cover #815](https://github.com/teksi/wastewater/issues/815) (UK)
-* [Import/Export: Error Could not create the ili2pg schema](https://github.com/teksi/wastewater/issues/813) (UK)
-* Discussion about maintaining QGIS project - short summary from User Day (UK, ...)
-* Translation with Transifex - short summary of workshop at User Day (AP)
+  - The technical group agrees on the suggested trigger function. UK will mandate a developer for implementation (financed by Holinger AG)
+* [Import/Export: Error Could not create the ili2pg schema](https://github.com/teksi/wastewater/issues/813) (UK) - needs further discussion on access rights, see issue.
+* Discussion about maintaining QGIS project - short summary from User Day (UK) - a small group was discussion the needs. UK is in contact with opengis to launch a QGIS Förderprojekt for the QGIS GV 2026 (in January)
+* Translation with Transifex - short summary of workshop at User Day (AP) - plugin is now fully translated to French! Documentation in progress - please participate: [List of chapters that need translation](https://github.com/teksi/wastewater/issues/794)
 * In progress: [Add 3d import and export #789](https://github.com/teksi/wastewater/pull/789)
 
 Next meetings:
