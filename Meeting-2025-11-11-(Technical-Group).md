@@ -11,7 +11,7 @@ Invited:
 
 ## Organisation
 * Slides from User Day have been published - see email
-* [Registration for TEKSI User Day 2026 is now possible - please register](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/)
+* [Registration for TEKSI General Assembly 2026 is now possible - please register](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/)
 * Journée Romand de la géoinformation - [TEKSI has a booth together with QGIS Suisse and opengis (O & N)](https://www.qgis.ch/2025/06/04/qgis-journee-romand-de-la-geoinformation-fr-2025.html). Geowerkstatt is also present at Stand 6, Intercad at Stand 7 and CamptoCamp at Stand K
 * New Linkedin company profile for [QGIS User group Switzerland](https://www.linkedin.com/company/qgis-user-group-switzerland/) - please follow!
 
