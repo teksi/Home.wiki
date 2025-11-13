@@ -366,7 +366,7 @@ The INTERLIS Imports and Exports are planned to be handled in a centralized TEKS
 Imports and exports are funneled through an intermediate schema created by ili2pg. Semantic transformation is done between the intermediate schema and the live database.
 
 ### Export Integrity checks
-Export Integrity checks are handled centrally in a function `run_integrity_checks`. See https://github.com/teksi/wastewater/pull/764/ for an example. To add a check, add the check name and its function to the list of tuples and create the new function to run the check.
+Export Integrity checks are handled centrally in a Class`TWWIntegrityChecks` in the interlis utils. See https://github.com/teksi/wastewater/pull/764/ for an example. To add a check, add the check name and its function to the list of tuples and create the new function to run the check.
 
 The goal of these checks is to prevent crashes due to missing relations, missing identifiers, too long text in attributes etc. and summarize the problems so that they can be dealt with at once and not one by one.
 
