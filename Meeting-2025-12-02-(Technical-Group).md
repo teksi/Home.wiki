@@ -14,7 +14,7 @@ Invited:
 
 
 ## Technical discussion
-
+https://github.com/teksi/wastewater/issues/797
 
 
 Next meetings:
