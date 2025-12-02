@@ -39,7 +39,8 @@ Choose your favorite tool either :
 
 ![How_to_web_editior](https://github.com/user-attachments/assets/d1c02a13-3582-4fe2-8cba-ab8ad940247c)
 
-See [GitHub Web editor Tips and tricks](https://github.com/teksi/Home/wiki/GitHub-Web-editor-tips-and-tricks) to know more about it or refer to the [official documentation](https://docs.github.com/en/codespaces/the-githubdev-web-based-editor#about-the-githubdev-editor) and the [VS Code documentation](https://code.visualstudio.com/docs/getstarted/getting-started)
+See [GitHub Web editor Tips and tricks](https://github.com/teksi/Home/wiki/GitHub-Web-editor-tips-and-tricks) to know more about it.
+Refer to the [official documentation](https://docs.github.com/en/codespaces/the-githubdev-web-based-editor#about-the-githubdev-editor) and the [VS Code documentation](https://code.visualstudio.com/docs/getstarted/getting-started)
 
 ### B. Desktop GitHub editor
 
