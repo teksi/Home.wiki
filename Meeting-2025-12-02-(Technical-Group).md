@@ -22,7 +22,8 @@ Timothee will provide the simple variant implementation and docs for the technic
 
 ### GitHub
 Overview and short comments on latest integrated pull requests: 
-https://github.com/teksi/wastewater/pulls?q=is%3Apr+is%3Aclosed
+* https://github.com/teksi/wastewater/pulls?q=is%3Apr+is%3Aclosed
+
 In the future, technical group has to organize itself to increase its visibility on merged fixes and pr waiting for approval.
 
 ### Release 2025.0.2 - decide what to ingegrate and when to publish: https://github.com/teksi/wastewater/milestone/10 (AP)
