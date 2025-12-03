@@ -11,9 +11,10 @@ Invited:
 
 ## Organisation
 * Organisation of Technical group in 2026
- - Standard schedule will remain once per month the second Tuesday of the month (except vacations and particularities)
- - Invitations will be sent before the end of the year
-* Feedback of Technical group members is that the rythm is adequate. At any time, subgroups can exchange on specific topics.
+   - Standard schedule will remain once per month the second Tuesday of the month (except vacations and particularities)
+   - Invitations will be sent before the end of the year
+* Feedback of Technical group members 
+   - rythm is adequate. At any time, subgroups can exchange on specific topics.
 
 ## Technical discussion
 ### SWMM export - Subcatchments and raingages: 
