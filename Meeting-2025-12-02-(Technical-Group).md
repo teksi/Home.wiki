@@ -29,9 +29,11 @@ Overview and short comments on latest integrated pull requests:
 >[!Note]
 >In the future, technical group has to organize itself to increase its visibility on merged fixes and pr waiting for approval.
 
-### Release 2025.0.2 - decide what to ingegrate and when to publish: https://github.com/teksi/wastewater/milestone/10 (AP)
-We need to integrate the last fixes before the release is set.
-Goal would be to make a final release in the week of the 10th of December.
+### Release 2025.0.2 
+Decide what to integrate and when to publish: 
+ - https://github.com/teksi/wastewater/milestone/10 (AP)
+ - We need to integrate the last fixes before the release is set.
+ - Goal would be to make a final release in the week of the 10th of December.
 
 ### Towards a more continous Release Management (SB)
 TEKSI will aim to have designated release managers for its modules.
