@@ -18,14 +18,16 @@ Invited:
 
 ## Technical discussion
 ### SWMM export - Subcatchments and raingages: 
-  https://github.com/teksi/wastewater/issues/797 (TP / MB)
-Timothee will provide the simple variant implementation and docs for the technical choice.
+An issue has been opened by MB to fix SWMM export
+ * https://github.com/teksi/wastewater/issues/797 (TP / MB)
+ * Timothee will provide the simple variant implementation and docs for the technical choice.
 
 ### GitHub
 Overview and short comments on latest integrated pull requests: 
 * https://github.com/teksi/wastewater/pulls?q=is%3Apr+is%3Aclosed
 
-In the future, technical group has to organize itself to increase its visibility on merged fixes and pr waiting for approval.
+>[!Note]
+>In the future, technical group has to organize itself to increase its visibility on merged fixes and pr waiting for approval.
 
 ### Release 2025.0.2 - decide what to ingegrate and when to publish: https://github.com/teksi/wastewater/milestone/10 (AP)
 We need to integrate the last fixes before the release is set.
@@ -37,6 +39,7 @@ This will give responsibility of setting and making known :
 * releases dates
 * feature freezes
 * testing 
+
 
 ### Diverses
 None
