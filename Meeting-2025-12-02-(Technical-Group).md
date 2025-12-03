@@ -35,7 +35,7 @@ Decide what to integrate and when to publish:
  - We need to integrate the last fixes before the release is set.
  - Goal would be to make a final release in the week of the 10th of December.
 
-### Towards a more continous Release Management (SB)
+### Towards a more continuous Release Management (SB)
 TEKSI will aim to have designated release managers for its modules.
 This will give responsibility of setting and making known :
 * releases dates
