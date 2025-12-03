@@ -10,15 +10,28 @@ Invited:
 # Agenda - please add your topics
 
 ## Organisation
-* Organisation of Technical group in 2026 - schedule / ryhtme / ...
-
+* Organisation of Technical group in 2026
+ - Standard schedule will remain once per month the second Tuesday of the month (except vacations and particularities)
+ - Invitations will be sent before the end of the year
 
 ## Technical discussion
-* SWMM export - Subcatchments and raingages: https://github.com/teksi/wastewater/issues/797 (TP / MB)
-* Overview and short comments on latest integrated pull requests: https://github.com/teksi/wastewater/pulls?q=is%3Apr+is%3Aclosed
-* Release 2025.0.2 - decide what to ingegrate and when to publish: https://github.com/teksi/wastewater/milestone/10 (AP)
-* Towards a more continous Release Management (SB)
+* SWMM export - Subcatchments and raingages: 
+  https://github.com/teksi/wastewater/issues/797 (TP / MB)
+Timothee will provide the simple variant implementation and docs for the technical choice.
 
+* Overview and short comments on latest integrated pull requests: https://github.com/teksi/wastewater/pulls?q=is%3Apr+is%3Aclosed
+In the future, technical group has to organize itself to increase its visibility on merged fixes and pr waiting for approval.
+
+* Release 2025.0.2 - decide what to ingegrate and when to publish: https://github.com/teksi/wastewater/milestone/10 (AP)
+We need to integrate the last fixes before the release is set.
+Goal would be to make a final release in the week of the 10th of December.
+
+* Towards a more continous Release Management (SB)
+TEKSI will aim to have designated release managers for its modules.
+This will give responsibility of setting and making known :
+* releases dates
+* feature freezes
+* testing 
 
 Next meetings:
 * [January 13th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-01-13-(Technical-Group))
