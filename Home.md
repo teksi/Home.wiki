@@ -32,6 +32,7 @@ And about QGIS :
 * [Meetings](https://github.com/teksi/Home/wiki#meetings)
 * [Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
 * [Features development list](https://github.com/orgs/teksi/projects/2/views/7)
+* Admin guide (TO DO)
 * [Developer Guide](https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide)
 * [Contributor Guide](https://github.com/teksi/Home/wiki/TEKSI-Contributor-Guide)
 * [Documentation Guide](https://github.com/teksi/Home/wiki/TEKSI-Documentation-Guide)
