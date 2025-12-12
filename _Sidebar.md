@@ -1,6 +1,6 @@
 ![TEKSI](https://github.com/teksi/Home/blob/master/Ressources/Logos/210910-teksi-logos-en-01_45pp.png?raw=true)
 
 
-🌍https://www.teksi.ch
-📫info@teksi.ch
-🆕[Chat with us](https://discord.com/invite/bsBJ3XHUKq)
+### 🌍https://www.teksi.ch
+### 📫info@teksi.ch
+### 🆕[Chat with us](https://discord.com/invite/bsBJ3XHUKq)
