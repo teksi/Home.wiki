@@ -5,15 +5,24 @@ Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
 Invited:
-* Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
+* Urs Kaufmann (Holinger Thun) (UK),
+* Stefan Burckhardt (SB), 
+* Lukas Wiss (geowerkstatt) (LW), 
+* Sandro Gassmann (geopoint lütolf AG) (SG),
+* Timothée Produit (Alpnetsystem SA (ig-group)) (TP), 
+* Jean-Pierre Dupuy (Morges) (JD), 
+* Marion Nappez (GeoConseils SA) (MN)
 
-## Agenda - please add your topics
+Excused :
 
 ## Organisation
 
+## Agenda
 
+## A 
 
 ## Technical discussion
+
 
 
 
