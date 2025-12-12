@@ -7,6 +7,7 @@
 * [Technical Group Meeting March 17th, 2026, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-03-17-(Technical-Group))
 * Board meeting February 3rd, 2026, Pully
 * [Technical Group Meeting February 3rd, 2026, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-02-03-(Technical-Group))
+* QGIS User Group General Assembly [January 27th, 2026 Bern, 14:15-17:00]
 * Service provider group Meeting January 15th, 2026, Lausanne or online
 * Board meeting January 16th, 2026 online
 * [Technical Group Meeting January 13th, 2026, 15:00-16:30 online](https://github.com/teksi/Home/wiki/Meeting-2026-01-13-(Technical-Group))
