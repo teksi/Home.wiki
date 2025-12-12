@@ -29,9 +29,3 @@ Place: Online
 ## 🧙‍♂️ Demo
 
 ## 📫 Diverse
-
-
-
-
-
-
