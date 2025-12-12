@@ -8,6 +8,7 @@ TEKSI is a non profit swiss association set up to support open source GIS projec
 You can discover more about [TEKSI](https://www.teksi.ch)
 
 * [Community](https://www.teksi.ch/communaute/)
+* [Meetings](https://github.com/teksi/Home/wiki/Meetings)
 * [Modules](https://www.teksi.ch/modules/)
 * [Contribution](https://www.teksi.ch/contribution/)
 * [News / agenda](https://www.teksi.ch/actualites-agenda/)
@@ -29,7 +30,7 @@ And about QGIS :
 
 ## Links
 * [WIKI](https://github.com/teksi/Home/wiki)
-* [Meetings](https://github.com/teksi/Home/wiki#meetings)
+* [Meetings](https://github.com/teksi/Home/wiki/Meetings)
 * [Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
 * [Features development list](https://github.com/orgs/teksi/projects/2/views/7)
 * Admin guide (TO DO)
@@ -43,7 +44,7 @@ And about QGIS :
 
 ## QGIS / Postgis Based solutions
 
-TODO : A few words about how we are implied in QGIS evolutions and developpements 
+TODO : A few words about how we are implied in QGIS evolutions and developments 
 
 
 ## Meetings
