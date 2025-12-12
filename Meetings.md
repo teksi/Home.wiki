@@ -7,7 +7,7 @@
 * Technical Group Meeting February
 * Service provider group Meeting January 15th, 2026, Lausanne or online
 * Board meeting January 16th, 2026 online
-* Technical Group Meeting January
+* [Technical Group Meeting January 13th, 2026, 15:00-16:30 online](https://github.com/teksi/Home/wiki/Meeting-2026-01-13-(Technical-Group))
 
 ## Past events (and protocols)
 
