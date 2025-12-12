@@ -4,7 +4,7 @@
 * [TEKSI General Assembly 2026, March 27th, 2025 in Zermatt - register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/)
 * Technical Group Meeting March
 * Board meeting February 3rd, 2026, Pully
-* Technical Group Meeting February
+* [Technical Group Meeting February 3rd, 2026, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-02-03-(Technical-Group))
 * Service provider group Meeting January 15th, 2026, Lausanne or online
 * Board meeting January 16th, 2026 online
 * [Technical Group Meeting January 13th, 2026, 15:00-16:30 online](https://github.com/teksi/Home/wiki/Meeting-2026-01-13-(Technical-Group))
