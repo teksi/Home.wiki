@@ -1,10 +1,10 @@
 Time: 13:30 - 15:00
 Place: Online
 
-Coordination:
-Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
+**Coordination:**
+* Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited:
+**Invited:**
 * Urs Kaufmann (Holinger Thun) (UK),
 * Stefan Burckhardt (SB), 
 * Lukas Wiss (geowerkstatt) (LW), 
@@ -13,19 +13,25 @@ Invited:
 * Jean-Pierre Dupuy (Morges) (JD), 
 * Marion Nappez (GeoConseils SA) (MN)
 
-Excused :
+**Excused :**
 
-## Organisation
+## 🤝 Organisation
 
-## Agenda
+## 🗓️ Agenda
 
-## A 
+* Next meeting [February 3rd, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-02-03-(Technical-Group))
+* Provider meeting in Lausanne [January 15th, 2026 Lausanne or online]
 
-## Technical discussion
+## ✈️ Projects
+
+## 🚧 Technical discussion
+
+## 🧙‍♂️ Demo
+
+## 📫 Diverse
 
 
 
 
-Next meetings:
-* [January 13th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-01-13-(Technical-Group))
+
 
