@@ -19,7 +19,7 @@ Place: Online
 
 ## 🗓️ Agenda
 
-* Next meeting [Seotember 8th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-09-08-(Technical-Group))
+* Next meeting [September 8th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-09-08-(Technical-Group))
 
 ## ✈️ Projects
 
