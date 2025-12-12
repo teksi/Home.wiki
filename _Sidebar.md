@@ -4,3 +4,4 @@
 ### 🌍https://www.teksi.ch
 ### 📫info@teksi.ch
 ### 🆕[Chat with us](https://discord.com/invite/bsBJ3XHUKq)
+### 🗓️[Meetings](https://github.com/teksi/Home/wiki/meetings)
