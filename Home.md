@@ -1,12 +1,35 @@
 ![TEKSI](https://github.com/teksi/Home/blob/main/Ressources/Logos/general/240515-teksi-illus.png?raw=true)
 
-## Welcome to the TEKSI GitHub WIKI Home page 👋
+## Welcome to the TEKSI WIKI Home page 👋
 
 TEKSI is a non profit swiss association set up to support open source GIS projects aiming to ease the management of public infrastructures.
 
 <p align="center">
   <img src="https://github.com/teksi/Home/blob/main/Ressources/Logos/210910-teksi-logos-en-01_45pp.png?raw=true" />
 </p>
+
+This WIKI is a community driven knowledge base on how to use, interact, contribute with all TEKSI Modules.
+
+## WIKI
+* [Meetings](https://github.com/teksi/Home/wiki/Meetings)
+* [Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
+* [Features development list](https://github.com/orgs/teksi/projects/2/views/7)
+* Admin guide (TO DO)
+* [Developer Guide](https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide)
+* [Contributor Guide](https://github.com/teksi/Home/wiki/TEKSI-Contributor-Guide)
+* [Documentation Guide](https://github.com/teksi/Home/wiki/TEKSI-Documentation-Guide)
+* [GitHub Guide](https://github.com/teksi/Home/wiki/TEKSI-GitHub-Guide)
+* [Translation Guide](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
+* [Bug fixes list](https://github.com/orgs/teksi/projects/2/views/8)
+* [QGIS CH Organisation](https://www.qgis.ch/) 
+
+## QGIS / Postgis Based solutions
+
+TODO : A few words about how we are implied in QGIS evolutions and developments 
+
+
+## Meetings
+Moved to https://github.com/teksi/Home/wiki/Meetings
 
 ## Website
 You can discover more about [TEKSI](https://www.teksi.ch)
@@ -31,25 +54,3 @@ And about QGIS :
 ## Open source Community
 * [TEKSI open source Community](https://github.com/teksi/Home/wiki/Community)
 * [Chat with us on Discord](https://discord.gg/bsBJ3XHUKq)
-
-## Links
-* [WIKI](https://github.com/teksi/Home/wiki)
-* [Meetings](https://github.com/teksi/Home/wiki/Meetings)
-* [Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
-* [Features development list](https://github.com/orgs/teksi/projects/2/views/7)
-* Admin guide (TO DO)
-* [Developer Guide](https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide)
-* [Contributor Guide](https://github.com/teksi/Home/wiki/TEKSI-Contributor-Guide)
-* [Documentation Guide](https://github.com/teksi/Home/wiki/TEKSI-Documentation-Guide)
-* [GitHub Guide](https://github.com/teksi/Home/wiki/TEKSI-GitHub-Guide)
-* [Translation Guide](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide)
-* [Bug fixes list](https://github.com/orgs/teksi/projects/2/views/8)
-* [QGIS CH Organisation](https://www.qgis.ch/) 
-
-## QGIS / Postgis Based solutions
-
-TODO : A few words about how we are implied in QGIS evolutions and developments 
-
-
-## Meetings
-Moved to https://github.com/teksi/Home/wiki/Meetings
