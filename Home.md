@@ -27,10 +27,6 @@ This WIKI is a community driven knowledge base on how to use, interact, contribu
 
 TODO : A few words about how we are implied in QGIS evolutions and developments 
 
-
-## Meetings
-Moved to https://github.com/teksi/Home/wiki/Meetings
-
 ## Website
 You can discover more about [TEKSI](https://www.teksi.ch)
 
