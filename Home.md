@@ -1,6 +1,6 @@
 ![TEKSI](https://github.com/teksi/Home/blob/main/Ressources/Logos/general/240515-teksi-illus.png?raw=true)
 
-## Welcome to the TEKSI GitHub Home page 👋
+## Welcome to the TEKSI GitHub WIKI Home page 👋
 
 TEKSI is a non profit swiss association set up to support open source GIS projects aiming to ease the management of public infrastructures.
 
