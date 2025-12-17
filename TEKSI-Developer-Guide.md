@@ -169,14 +169,16 @@ Scripts are store in the `datamodel/view` folder. The corresponding scripts shou
 - **superclass views** (superclass views that integrate all subclass attributes with prefixes to the attributes of the subclass) should be named vw_txx_superclass (example: vw_tww_maintenance_event).
 - dito big views that integrate other classes like the main views vw_tww_reach and vw_tww_wastewater_structure that JOIN together a series of related classes.
 - other **class views** are named **vw_class** (if ever needed). 
+- **Materialized views** are named **mvw_xyz**
 - **Extension views** are prefixed with their extension name (example : `swmm_vw_conduits`)
 - if there are abreviations used for classes in views they should use the **english prefix** defined in txx_sys.dictionary_od_table
 
 ![tww_sys.dictionary_od_table](https://github.com/user-attachments/assets/6f45d023-45ca-4b12-af74-f391dce03fa7)
 
 **Warning :**
-We strongly discourage users to create views **referencing other views**. This can lead to overly complicated upgrades when dealing with datamodel alterations (postgreSQL locks).
+We strongly discourage users to create views **referencing other views** with the exception of references to materialized views. This can lead to overly complicated upgrades when dealing with datamodel alterations (postgreSQL locks).
 
+All materialized views must have a unique index for concurrent updates.
 
 ### Functions and Triggers
 
@@ -391,4 +393,3 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 **Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
 
 [Check the detailled roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported!
-
