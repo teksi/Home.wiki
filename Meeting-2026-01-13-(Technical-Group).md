@@ -36,7 +36,8 @@ Place: Online
 ## 🚧 Technical discussion
 * TEKSI on geoportals? What do you use for publishing TEKSI data? 
   - Are there any synergies with [geogirafe](https://doc.geomapfish.dev/)? 
-  - Other solutions used? Need for harmonization efforts? 
+  - Other solutions used? 
+  - Need for harmonization efforts? 
   - [Such as common views for webgis?](https://github.com/teksi/wastewater/tree/main/datamodel/app/modification_repos/webgis) (SB, AP)
 * TEKSI and qfield - how do you manage configuration for qgfield? (SB)
 
