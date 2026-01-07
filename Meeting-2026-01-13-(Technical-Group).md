@@ -27,7 +27,7 @@ Place: Online
 
 * TEKSI General Assembly 2026, March 27th, 2025 in Zermatt 
 
-  - register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/). 
+  - [register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/). 
   - Additional speaker needed to present migration qgep -> TWWW in Suisse romand
 
 ## ✈️ Projects
