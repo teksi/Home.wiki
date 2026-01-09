@@ -47,4 +47,5 @@ Place: Online
 ## 🧙‍♂️ Demo
 
 ## 📫 Diverse
-* Master project ETH Zürich - Student interested (SB)
+* Master project ETH Zürich Spring 2026- 
+[2026 ETH Zürich Ideen Masterarbeit.pdf](https://github.com/user-attachments/files/24523288/2026.ETH.Zurich.Ideen.Masterarbeit.pdf) (SB)
