@@ -4,10 +4,10 @@ Place: Online
 Coordination:
 Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-Invited:
+Present:
 * Urs Kaufmann (Holinger Thun) (UK),  Stefan Burckhardt, Lukas Wiss (geowerkstatt), Sandro Gassmann (geopoint lütolf AG) (SG), Timothée Produit (Alpnetsystem SA (ig-group)) (TP), Jean-Pierre Dupuy (Morges) (JD), Marion Nappez (GeoConseils SA) (MN)
 
-# Agenda - please add your topics
+# Protocol
 
 ## Organisation
 * Organisation of Technical group in 2026
@@ -42,6 +42,7 @@ This will give responsibility of setting and making known :
 * feature freezes
 * testing 
 
+If you are interested to become the release manager please contact APM
 
 ### Diverses
 None
