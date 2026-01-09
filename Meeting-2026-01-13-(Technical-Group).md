@@ -28,7 +28,7 @@ Place: Online
 * TEKSI General Assembly 2026, March 27th, 2025 in Zermatt 
 
   - [register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/). 
-  - Additional speaker needed to present migration qgep -> TWWW in Suisse romand
+  - Additional speaker needed to present migration qgep -> TWW in Suisse romand
 
 * [QGIS User Conference 2026 in Switzerland, Laax (4.),5.-6. October 2026](https://conference.qgis.org/) 
 
@@ -50,3 +50,4 @@ Place: Online
 ## 📫 Diverse
 * Master project ETH Zürich Spring 2026- 
 [2026 ETH Zürich Ideen Masterarbeit.pdf](https://github.com/user-attachments/files/24523288/2026.ETH.Zurich.Ideen.Masterarbeit.pdf) (SB)
+* [Last meetings notes](https://github.com/teksi/Home/wiki/Meeting-2025-12-02-(Technical-Group))
