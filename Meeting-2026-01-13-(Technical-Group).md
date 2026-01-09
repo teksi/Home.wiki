@@ -30,8 +30,11 @@ Place: Online
   - [register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/). 
   - Additional speaker needed to present migration qgep -> TWWW in Suisse romand
 
+* [QGIS User Conference 2026 in Switzerland, Laax (4.),5.-6. October 2026](https://conference.qgis.org/) 
+
 ## ✈️ Projects
 * [New release 2025.0.2](https://www.teksi.ch/teksi-assainissement-nouvelle-version/) - Post and Video on TEKSI Homepage, pull request for detailed release notes, ...
+* [Vernehmlassung SVGW Drinking Water Model](https://www.svgw.ch/vernehmlassung/) announced for January 2026 in [AQUA&GAS](https://www.aquaetgas.ch/fr/svgw-news/eau/20251218-consultation-w1022-mod%C3%A8le-de-donn%C3%A9es-sur-leau-informations-sur-le-r%C3%A9seau/)
 
 ## 🚧 Technical discussion
 * TEKSI on geoportals? What do you use for publishing TEKSI data? 
@@ -44,3 +47,4 @@ Place: Online
 ## 🧙‍♂️ Demo
 
 ## 📫 Diverse
+* Master project ETH Zürich - Student interested (SB)
