@@ -37,7 +37,8 @@ Place: Online
 * [Vernehmlassung SVGW Drinking Water Model](https://www.svgw.ch/vernehmlassung/) announced for January 2026 in [AQUA&GAS](https://www.aquaetgas.ch/fr/svgw-news/eau/20251218-consultation-w1022-mod%C3%A8le-de-donn%C3%A9es-sur-leau-informations-sur-le-r%C3%A9seau/)
 
 ## 🚧 Technical discussion
-* TEKSI on geoportals? What do you use for publishing TEKSI data? 
+* TEKSI on geoportals? 
+  - What do you use for publishing TEKSI data?  
   - Are there any synergies with [geogirafe](https://doc.geomapfish.dev/)? 
   - Other solutions used? 
   - Need for harmonization efforts? 
