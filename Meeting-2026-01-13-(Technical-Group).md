@@ -34,7 +34,7 @@ Place: Online
 
 ## ✈️ Projects
 * [New release 2025.0.2](https://www.teksi.ch/teksi-assainissement-nouvelle-version/) - Post and Video on TEKSI Homepage, pull request for detailed release notes, ...
-* [Vernehmlassung SVGW Drinking Water Model](https://www.svgw.ch/vernehmlassung/) announced for January 2026 in [AQUA&GAS](https://www.aquaetgas.ch/fr/svgw-news/eau/20251218-consultation-w1022-mod%C3%A8le-de-donn%C3%A9es-sur-leau-informations-sur-le-r%C3%A9seau/)
+* [Vernehmlassung SVGW Drinking Water Model](https://www.svgw.ch/vernehmlassung/) announced for January 2026 in [AQUA&GAS](https://www.aquaetgas.ch/fr/svgw-news/eau/20251218-consultation-w1022-mod%C3%A8le-de-donn%C3%A9es-sur-leau-informations-sur-le-r%C3%A9seau/) is now online.
 * 9ABC : Phase 3 - Upgrade (Project status : development starting)
 * QGIS Developments: [processing - New algorithm upload a file to server #62910](https://github.com/qgis/QGIS/pull/62910)
 
