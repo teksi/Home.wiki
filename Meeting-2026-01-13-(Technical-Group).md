@@ -47,7 +47,7 @@ Place: Online
 * TEKSI and qfield - how do you manage configuration for qgfield? (SB)
 
 ## 🧙‍♂️ Demo
-* News on the VSA Wiki: [in Germann](https://vsa.ch/wiki/aktuelles/) / (in French)[https://vsa.ch/fr/wiki/nouvelles-sur-la-plate-forme-wiki/] - improved technical checks integrated on 13.1.2026 (SB)
+* News on the VSA Wiki: [in Germann](https://vsa.ch/wiki/aktuelles/) / [in French](https://vsa.ch/fr/wiki/nouvelles-sur-la-plate-forme-wiki/) - improved technical checks integrated on 13.1.2026 in CHECKVSA (SB)
 
 ## 📫 Diverse
 * Master project ETH Zürich Spring 2026- 
