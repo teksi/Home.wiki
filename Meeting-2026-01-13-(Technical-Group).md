@@ -25,7 +25,7 @@ Place: Online
 
   - [Handed in Förderprojekte](https://github.com/qgis-ch/sponsoringprojects-projetsdesoutien-foerderprojekte/issues) (AP)
 
-* TEKSI General Assembly 2026, March 27th, 2025 in Zermatt 
+* TEKSI General Assembly 2026, March 27th in Zermatt 
 
   - [register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/). 
   - Additional speaker needed to present migration qgep -> TWW in Suisse romand
