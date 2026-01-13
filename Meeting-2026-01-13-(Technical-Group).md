@@ -11,9 +11,9 @@ Place: Online
 * Sandro Gassmann (geopoint lütolf AG) (SG),
 * Timothée Produit (Alpnetsystem SA (ig-group)) (TP), 
 * Jean-Pierre Dupuy (Morges) (JD), 
-* Marion Nappez (GeoConseils SA) (MN)
 
 **Excused :**
+* Marion Nappez (GeoConseils SA) (MN)
 
 ## 🤝 Organisation
 
