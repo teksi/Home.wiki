@@ -40,6 +40,12 @@ Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Pro
   - connection and user management of postgreSQL access (distant accesses included)
   - administrative tools (history, monitoring, quality assement...)
 
+* VSA training :
+  - Propose some styling of TEKSI wastewater to ease understanding.
+
+* SSIGE :
+  - Consultation SSIGE / 
+
 ## 🚧 Discussion
 
 * User Training :
