@@ -44,12 +44,13 @@ Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Pro
   - Propose some styling of TEKSI wastewater to ease understanding.
 
 * SSIGE :
-  - Consultation of the 
+  - Consultation of the water model 
 
 ## 🚧 Discussion
 
 * User Training :
   - Create a retroplanning with missing assets and deadlines
+  - Meeting on 4th of February
 
 
 ## 🧙‍♂️ Demo
