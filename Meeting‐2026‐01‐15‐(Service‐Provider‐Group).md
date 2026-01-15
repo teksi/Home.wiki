@@ -44,7 +44,7 @@ Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Pro
   - Propose some styling of TEKSI wastewater to ease understanding.
 
 * SSIGE :
-  - Consultation SSIGE / 
+  - Consultation du nouveau modèle 
 
 ## 🚧 Discussion
 
