@@ -38,7 +38,7 @@ Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Pro
   - datamodel definition, advanced digitalization, installation, 
   - customization of the application (additional views, configurations, ...)
   - connection and user management of postgreSQL access (distant accesses included)
-  - administrative tools (history, monitoring, quality assesment...)
+  - administrative tools (history, monitoring, quality assement...)
 
 ## 🚧 Discussion
 
