@@ -32,7 +32,7 @@ Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Pro
   - Two providers have shown their interest in the realisation of such assets.
   - Specifications are on their way and should be reviewed by the CODIR.
 
- * Provider training :
+* Provider training :
   - user tools mastering (to teach users, QGIS tools)
   - business specific aspects (VSA, SSIGE, ...)
   - datamodel definition, advanced digitalization, installation, 
