@@ -33,6 +33,7 @@ Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Pro
   - Specifications are on their way and should be reviewed by the CODIR.
 
 
+
 ## 🚧 Discussion
 
 ## 🧙‍♂️ Demo
