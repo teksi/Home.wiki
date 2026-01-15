@@ -6,8 +6,12 @@ Place: Lausanne and Online
 
 **Invited:**
 
+Physically: Moritz Brennecke, Arnaud Poncet-Montanges (APM)
+Online: Camille Blanchon (igGroup), Stefan Burckhardt(SB), Lucie Nicolier (LN), Cyril Meder (CM)
 
 **Excused :**
+Gérard Sollberger
+
 
 ## 🤝 Organisation
 
