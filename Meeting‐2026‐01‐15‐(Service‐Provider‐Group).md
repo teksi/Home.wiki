@@ -50,7 +50,7 @@ Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Pro
 
 * User Training :
   - Create a retroplanning with missing assets and deadlines
-  - Meeting on 4th of February
+  - Workshop on 4th of February in Yverdon
 
 
 ## 🧙‍♂️ Demo
