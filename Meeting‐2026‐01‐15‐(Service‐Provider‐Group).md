@@ -25,8 +25,13 @@ Gérard Sollberger
 
 Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Provider-Group)
 
-
 ## ✈️ Projects
+
+* User training :
+  - Some budget has been decided for the TEKSI user training definition (CODIR TEKSI)
+  - Two providers have shown their interest in the realisation of such assets.
+  - Specifications are on their way and should be reviewed by the CODIR.
+
 
 ## 🚧 Discussion
 
