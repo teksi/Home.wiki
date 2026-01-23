@@ -2,15 +2,15 @@ Time: 10:00 - 12:00
 Place: Lausanne and Online
 
 **Coordination:**
-* Moritz Brennecke (Service Provider Group Secretary) (MB)
+* Moritz Brennecke (Service Provider Group Secretary) 
 
 **Invited:**
 
-Physically: Moritz Brennecke, Arnaud Poncet-Montanges (AP)
+Physically: Moritz Brennecke (MB), Arnaud Poncet-Montanges (AP)
 Online: Camille Blanchon (CB), Stefan Burckhardt(SB), Lucie Nicolier (LN), Cyril Meder (CM)
 
 **Excused :**
-Gérard Sollberger
+Gérard Sollberger (GS)
 
 
 ## 🗓️ Agenda
@@ -29,41 +29,20 @@ CM informs that there was no demand for certification and that the next certific
 * * * MB: Installation and administration tool
 * * * CM: Administration and personnalization (personnel attributs,..)
 * * * SB: Roles (user / admin) configuration and acces to data base from distance.
-* * * => MB proposes a list of topics at the next provider meeting and the first topic to discuss. The first "training" will then be held either directly in the provider group (for exemple, an hour before / after provider meeting) or, if the topic and timing permits, at the user day.
-
-
-
-
- 
+  - =>MB proposes a list of topics at the next provider meeting and the first topic to discuss. The first "training" will then be held either directly in the provider group (for exemple, an hour before / after provider meeting) or, if the topic and timing permits, at the user day.
 
 
 * Other topics
+  - Traduction introduction was given at the user day.
+  - The VSA Wiki will unify colors and presentation (SB). TEKSI qgz /qgs projet file should propose a style VSA-SDEE similar to the wiki, so that users can easily recognize TEKSI as VSA-SDEE conform (MB). MB will prepare the style afor the VSA seminar and see integration at next meeting.
+ - Consultation of the drinking water model (SSIGE). Analyse by AP for feedback TEKSI? Difference with SIA405 and TEKSI model should be discussed.
+ - TMMT: Installation works and the python dependencies should not be there with the next Qgis upgrade, but still there right now. The upgrade tool is work in progress (AP)
+ - New release TEKSI WW 2025.0.2
+ - Next events: TEKSI: 27.1. Bern and 27.3. Zermatt. Qgis user 5/6.10.in Laayx
 * Next meeting
+  - 23.04.2026 à 10h (Lausanne / online)
+
 
 Last meeting: https://github.com/teksi/Home/wiki/Meeting-2025-09-24-(Service-Provider-Group)
 
 
-* Provider training :
-  - user tools mastering (to teach users, QGIS tools)
-  - business specific aspects (VSA, SSIGE, ...)
-  - datamodel definition, advanced digitalization, installation, 
-  - customization of the application (additional views, configurations, ...)
-  - connection and user management of postgreSQL access (distant accesses included)
-  - administrative tools (history, monitoring, quality assement...)
-
-* VSA training :
-  - Propose some styling of TEKSI wastewater to ease understanding.
-
-* SSIGE :
-  - Consultation of the water model 
-
-## 🚧 Discussion
-
-* User Training :
-  - Create a retroplanning with missing assets and deadlines
-  - Workshop on 4th of February in Yverdon
-
-
-## 🧙‍♂️ Demo
-
-## 📫 Diverse
