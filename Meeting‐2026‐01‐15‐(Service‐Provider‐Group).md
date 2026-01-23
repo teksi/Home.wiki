@@ -6,20 +6,26 @@ Place: Lausanne and Online
 
 **Invited:**
 
-Physically: Moritz Brennecke, Arnaud Poncet-Montanges (APM)
-Online: Camille Blanchon (igGroup), Stefan Burckhardt(SB), Lucie Nicolier (LN), Cyril Meder (CM)
+Physically: Moritz Brennecke, Arnaud Poncet-Montanges (AP)
+Online: Camille Blanchon (CB), Stefan Burckhardt(SB), Lucie Nicolier (LN), Cyril Meder (CM)
 
 **Excused :**
 Gérard Sollberger
 
 
-## 🤝 Organisation
-
 ## 🗓️ Agenda
-
-* Feedbacks from other groups.
+* Certification
+CM informs that there was no demand for certification and that the next certification will planified when a new demand is formulated.
 * User training
+Finances of the user training is discussed on the next TEKSI directory meeting.
+LN and CM are working on a specification catalog (cahier de charge), which should be validated by the TEKSI board. They will estimaate the monetary needs for the validated catalog.
+The user training will focus on geomatician needs.
+It is planned to have two user trainings of 1 day per year.
+A demo data base set is discussed. SB has a data set which could be used.
+The goal is to get financiation at the next TEKSI board and in parralel validate the specification catalog, so that LN and CM can give a first training in september. LN/CN should present rapidly a retroplanning to the board.
 * Service provider training
+
+
 * Other topics
 * Next meeting
 
