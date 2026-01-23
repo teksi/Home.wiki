@@ -25,11 +25,11 @@ CM informs that there was no demand for certification and that the next certific
   - The goal is to get financiation at the next TEKSI board and in parralel validate the specification catalog, so that LN and CM can give a first training in september. LN/CN should present rapidly a retroplanning to the board.
 * Service provider training
   - In the absence of GS, MB asks the need of provider training:
-CB: Knowledge of the database and the base fonction (user training?)
-MB: Installation and administration tool
-CM: Administration and personnalization (personnel attributs,..)
-SB: Roles (user / admin) configuration and acces to data base from distance.
-=> MB proposes a list of topics at the next provider meeting and the first topic to discuss. The first "training" will then be held either directly in the provider group (for exemple, an hour before / after provider meeting) or, if the topic and timing permits, at the user day.
+* * * CB: Knowledge of the database and the base fonction (user training?)
+* * * MB: Installation and administration tool
+* * * CM: Administration and personnalization (personnel attributs,..)
+* * * SB: Roles (user / admin) configuration and acces to data base from distance.
+* * * => MB proposes a list of topics at the next provider meeting and the first topic to discuss. The first "training" will then be held either directly in the provider group (for exemple, an hour before / after provider meeting) or, if the topic and timing permits, at the user day.
 
 
 
