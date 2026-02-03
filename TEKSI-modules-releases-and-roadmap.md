@@ -22,13 +22,15 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 
 /!\ **QGIS** [3.34.8](https://www.qgis.org/de/site/forusers/download.html#) fix digitize action and is required for TEKSI wastewater.
 
-/!\ **postgres** version 12 will not be updated after end of 2024, please consider upgrading
+/!\ **postgres** version 12 will not be updated after end of 2024 and is no longer supported by TEKSI, please consider upgrading
+/!\ **postgres** version 13 will not be updated after end of 2025, please consider upgrading
+/!\ **postgres** version 14 will not be updated after end of 2026, please consider upgrading
 
 /!\ **postgis** A bug was found and now fixed, **please upgrade** at least to the latest minor (3.2.7, 3.3.6, 3.4.2) /!\
 
 # TEKSI modules support policy
 
-The idea behind the TEKSI support policy is to encourage continuous update of modules to be able to deal with security updates, get new functionnalities and fix bugs.
+The idea behind the TEKSI support policy is to encourage continuous update of modules to be able to deal with security updates, get new functionalities and fix bugs.
 
 The TEKSI community does not bring any warranty to the supported modules but actively contributes to their testing and to assess their stability.
 
