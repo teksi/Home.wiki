@@ -14,6 +14,9 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 | 2026.1       | 31.08.2026 | Minor        | 3.44.15             |postgres 17               |postgis 3.6               |
 | 2026.2       | 30.11.2026 | Minor        | 4.2.5               |postgres 18               |postgis 3.7               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+| 2027.0       | 31.03.2027 | **Major**    | 4.2.8               |postgres 18               |postgis 3.7               |
+| 2027.1       | 31.08.2027 | Minor        | 4.6.6               |postgres 18               |postgis 3.7               |
+| 2027.2       | 30.11.2027 | Minor        | 4.6.9               |postgres 19               |postgis 3.8               |
 
 /!\ **QGIS** [3.30] and newer break the digitize action for QGEP and TEKSI Wastewater!!!
 
