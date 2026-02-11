@@ -34,18 +34,21 @@ Place: Online
 
 ## ✈️ Projects
 * [New release 2025.0.2](https://www.teksi.ch/teksi-assainissement-nouvelle-version/) - Post and Video on TEKSI Homepage, pull request for detailed release notes, ...
+**W1022 «Modèle de données Eau - Informations de réseaux»**
+
 * [Vernehmlassung SVGW Drinking Water Model](https://www.svgw.ch/vernehmlassung/) announced for January 2026 in [AQUA&GAS](https://www.aquaetgas.ch/fr/svgw-news/eau/20251218-consultation-w1022-mod%C3%A8le-de-donn%C3%A9es-sur-leau-informations-sur-le-r%C3%A9seau/) is now online.
 
 Consultation SSIGE : https://www.svgw.ch/fr/mise-en-consultation/ oder https://www.svgw.ch/vernehmlassung/
-
- **W1022 «Modèle de données Eau - Informations de réseaux»**
 
 *	 <https://www.svgw.ch/media/11948/w1022-lettre-daccompagnement-consultation-fr.pdf> W1022 Lettre d'accompagnement pour la consultation
 *	 <https://www.svgw.ch/media/11959/w1022-projet-consultation-mod%C3%A8le-de-donn%C3%A9es-eau.pdf> W1022 «Modèle de données Eau - Informations de réseaux»
 *	 <https://github.com/svgw/vernehmlassung_wasser> W1022 «Modèle de données Eau en INTERLIS sur GitHub
 *	W1022 Avis d'expert <https://www.svgw.ch/media/11892/w1022-vernehmlassungs_rueckmeldeformular.xlsx> 
 
+**TMMT**
 * 9ABC : Phase 3 - Upgrade (Project status : development starting)
+
+
 * QGIS Developments: [processing - New algorithm upload a file to server #62910](https://github.com/qgis/QGIS/pull/62910)
 
 ## 🚧 Technical discussion
