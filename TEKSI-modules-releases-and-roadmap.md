@@ -18,15 +18,15 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 | 2027.1       | 31.08.2027 | Minor        | 4.6.6               |postgres 18               |postgis 3.7               |
 | 2027.2       | 30.11.2027 | Minor        | 4.6.9               |postgres 19               |postgis 3.8               |
 
-/!\ **QGIS** [3.30] and newer break the digitize action for QGEP and TEKSI Wastewater!!!    
+⚠️ **QGIS** [3.30] and newer break the digitize action for QGEP and TEKSI Wastewater!!!    
 
-/!\ **QGIS** [3.34.8](https://www.qgis.org/de/site/forusers/download.html#) fix digitize action and is required for TEKSI wastewater.    
+⚠️ **QGIS** [3.34.8](https://www.qgis.org/de/site/forusers/download.html#) fix digitize action and is required for TEKSI wastewater.    
 
-/!\ **postgres** version 12 will not be updated after end of 2024 and is no longer supported by TEKSI, please consider upgrading    
-/!\ **postgres** version 13 will not be updated after end of 2025, please consider upgrading    
-/!\ **postgres** version 14 will not be updated after end of 2026, please consider upgrading    
+⚠️ **postgres** version 12 will not be updated after end of 2024 and is no longer supported by TEKSI, please consider upgrading    
+⚠️ **postgres** version 13 will not be updated after end of 2025, please consider upgrading    
+⚠️ **postgres** version 14 will not be updated after end of 2026, please consider upgrading    
 
-/!\ **postgis** A bug was found and now fixed, **please upgrade** at least to the latest minor (3.2.7, 3.3.6, 3.4.2) /!\    
+⚠️🔥 **postgis** A bug was found and now fixed, **please upgrade** at least to the latest minor (3.2.7, 3.3.6, 3.4.2)   
 
 # TEKSI modules support policy
 
