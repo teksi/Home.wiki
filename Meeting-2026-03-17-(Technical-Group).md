@@ -16,6 +16,8 @@ Place: Online
 **Excused :**
 
 ## 🤝 Organisation
+* https://conference.qgis.org/presenting/ call for papers and workshops: TMMT? TEKSI TWW? others
+
 
 ## 🗓️ Agenda
 
@@ -24,7 +26,9 @@ Place: Online
 ## ✈️ Projects
 
 ## 🚧 Technical discussion
+* Integration of measuring_point and measuring_series / results - use case biol_ecol_assessment (SB)
 
 ## 🧙‍♂️ Demo
+* TMMT ? (TP)
 
 ## 📫 Diverse
