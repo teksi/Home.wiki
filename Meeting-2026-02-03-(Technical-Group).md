@@ -16,6 +16,7 @@ Place: Online
 **Excused :**
 
 ## 🤝 Organisation
+Meeting was canceled due to holiday absences
 
 ## 🗓️ Agenda
 
