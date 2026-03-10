@@ -27,6 +27,9 @@ Place: Online
 
 ## 🚧 Technical discussion
 * Integration of measuring_point and measuring_series / results - use case biol_ecol_assessment (SB)
+* Issue #541, #805: why not solved, how can they be solved? (UK)
+* #908: we can not work with hydr_geometry if this problem exists (UK).
+
 
 ## 🧙‍♂️ Demo
 * TMMT ? (TP)
