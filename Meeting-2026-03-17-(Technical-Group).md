@@ -37,5 +37,4 @@ Place: Online
 
 ## 📫 Diverse
 <img width="1046" height="432" alt="image" src="https://github.com/user-attachments/assets/6ff63d49-a4ca-409e-a019-bb575c0f5a40" />
-<img width="1046" height="432" alt="image" src="https://github.com/user-attachments/assets/6ff63d49-a4ca-409e-a019-bb575c0f5a40" />
 Configuring of layer sia405cc* and sia405pt*
