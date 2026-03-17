@@ -32,11 +32,11 @@ Place: Online
 * [#908](https://github.com/teksi/wastewater/issues/908) : we can not work with hydr_geometry if this problem exists (UK).
 * Integration of measuring_point and measuring_series / results - use case biol_ecol_assessment. SB shows some pre-studies and asks to implement the relations between these classe in the qgs project. Maybe also a new vw_tww_ to link discharge_points with biol_ecological_assessement and then the related measuring_points with its measuring_series and _results.
 
-<img width="1920" height="1138" alt="grafik" src="https://github.com/user-attachments/assets/8e087c3b-a21c-4b46-afc2-3216bd22ad0c" />
+<img width="1920"  alt="grafik" src="https://github.com/user-attachments/assets/8e087c3b-a21c-4b46-afc2-3216bd22ad0c" />
 
-<img width="1830" height="1091" alt="grafik" src="https://github.com/user-attachments/assets/2bb9d810-5226-43f2-b8ad-c97c213e8f63" />
+<img width="1830"  alt="grafik" src="https://github.com/user-attachments/assets/2bb9d810-5226-43f2-b8ad-c97c213e8f63" />
 and lower part
-<img width="1814" height="1136" alt="grafik" src="https://github.com/user-attachments/assets/6601aa76-c9fc-44d2-9c23-0c17069d3d1b" />
+<img width="1814" alt="grafik" src="https://github.com/user-attachments/assets/6601aa76-c9fc-44d2-9c23-0c17069d3d1b" />
 
 * UK and TP are interested to follow-up on that with SB.
 * Re-integration of length profile [#344](https://github.com/teksi/wastewater/issues/344) - results of some more testing by SB show, that the new length profile integrate in QGIS can be used. The group is interested that this will be re-integrated in TWW. 
