@@ -26,12 +26,12 @@ Place: Online
 ## ✈️ Projects
 
 ## 🚧 Technical discussion
+* Issue [#541](https://github.com/teksi/wastewater/issues/541), (duplicate #805): TWW plugin does not update service file when switching between projects - why not solved, how can they be solved? (UK)
+* [#908](https://github.com/teksi/wastewater/issues/908) : we can not work with hydr_geometry if this problem exists (UK).
 * Integration of measuring_point and measuring_series / results - use case biol_ecol_assessment (SB)
-* Issue #541, #805: why not solved, how can they be solved? (UK)
-* #908: we can not work with hydr_geometry if this problem exists (UK).
-
+* Re-integration of length profile [#344](https://github.com/teksi/wastewater/issues/344) - results of some more testing (SB)
 
 ## 🧙‍♂️ Demo
-* TMMT ? (TP)
+* TMMT - current status of testing phase (TP)
 
 ## 📫 Diverse
