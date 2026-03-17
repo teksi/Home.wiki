@@ -42,6 +42,7 @@ and lower part
 * Re-integration of length profile [#344](https://github.com/teksi/wastewater/issues/344) - results of some more testing by SB show, that the new length profile integrate in QGIS can be used. The group is interested that this will be re-integrated in TWW. 
 * Please add additional requirement in the issue, so that SB can compile a requirements document until the April meeting
 * Detailed geometry for wastewater structures - inner and outer border - [open feature issue with short description](https://github.com/teksi/wastewater/issues/955) how the digitizing tool could be improved to automatically create a geometry with inner borders also (based on a give average wall thickness)
+<img width="196" height="71" alt="grafik" src="https://github.com/user-attachments/assets/68920c7c-9ad7-48c3-99f2-94966cd19c3c" />
 
 
 ## 🧙‍♂️ Demo
