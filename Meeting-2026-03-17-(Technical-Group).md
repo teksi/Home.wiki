@@ -22,7 +22,7 @@ Place: Online
 ## 🗓️ Agenda
 * [TEKSI General Assembly 2026, March 27th, 2025 in Zermatt](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/)
 * Next meeting [April 21st, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-04-21-(Technical-Group))
-* (Webinar : 31st TMMT Presentation](https://www.teksi.ch/webinaire-teksi-outil-de-gestion-des-modules-tmmt/)
+* [Webinar : 31st TMMT Presentation](https://www.teksi.ch/webinaire-teksi-outil-de-gestion-des-modules-tmmt/)
 
 ## ✈️ Projects
 
