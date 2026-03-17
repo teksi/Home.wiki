@@ -30,7 +30,10 @@ Place: Online
 * Issue [#541](https://github.com/teksi/wastewater/issues/541), (duplicate #805): TWW plugin does not update service file when switching between projects - why not solved, how can they be solved? (UK)
 * [#908](https://github.com/teksi/wastewater/issues/908) : we can not work with hydr_geometry if this problem exists (UK).
 * Integration of measuring_point and measuring_series / results - use case biol_ecol_assessment (SB)
-* Re-integration of length profile [#344](https://github.com/teksi/wastewater/issues/344) - results of some more testing (SB)
+* Re-integration of length profile [#344](https://github.com/teksi/wastewater/issues/344) - results of some more testing by SB show, that the new length profile integrate in QGIS can be used. The group is interested that this will be re-integrated in TWW. 
+* Please add additional requirement in the issue, so that SB can compile a requirements document until the April meeting
+* Detailed geometry for wastewater structures - inner and outer border - open feature issue with short description how the digitizing tool could be improved to automatically create a geometry with inner borders also (based on a give average wall thickness)
+
 
 ## 🧙‍♂️ Demo
 * TMMT - current status of testing phase (TP)
