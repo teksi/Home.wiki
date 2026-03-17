@@ -1,3 +1,4 @@
+[CANCELED]
 Time: 13:30 - 15:00
 Place: Online
 
