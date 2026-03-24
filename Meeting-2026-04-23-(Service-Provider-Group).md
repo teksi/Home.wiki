@@ -5,8 +5,8 @@ Place: Lausanne and Online
 * Moritz Brennecke (Service Provider Group Secretary) 
 
 **Invited:**
-Moritz Brennecke (MB), Camille Blanchon (CB), Stefan Burckhardt(SB), Lucie Nicolier (LN), Cyril Meder (CM), Arnaud Poncet-Montanges (AP), Gérard Sollberger (GS)
-Additional: Fanny Ruby?
+Valentine Arrieta (VA), Moritz Brennecke (MB), Camille Blanchon (CB), Stefan Burckhardt(SB), Lucie Nicolier (LN), Cyril Meder (CM), Arnaud Poncet-Montanges (AP), Fanny Ruby (FR), Gérard Sollberger (GS)
+
 
 **Excused :**
 
