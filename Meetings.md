@@ -11,6 +11,7 @@
 * Board meeting April 27th, 2026, online
 * [Service provider Group Meeting April 23rd, at 10 A.M., Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-04-23-(Service-Provider-Group))
 * [Technical Group Meeting April 21st, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-04-21-(Technical-Group))
+* [Webinar Werkzeug für die Installation, Verwaltung und Aktualisierung von TEKSI-Modulen (TMMT)](https://www.teksi.ch/de/webinar-werkzeug-fuer-die-installation-verwaltung-und-aktualisierung-von-teksi-modulen-tmmt/) / [Webinaire TEKSI : Outil de gestion des modules (TMMT)](https://www.teksi.ch/webinaire-teksi-outil-de-gestion-des-modules-tmmt/) March 31,2026 10:30 - 12 online
 * [TEKSI General Assembly 2026, March 27th, 2025 in Zermatt - register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/)
 
 
