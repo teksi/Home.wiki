@@ -22,6 +22,7 @@ Place: Online
 * Next meeting [May 12th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-05-12-(Technical-Group))
 
 ## ✈️ Projects
+* Selected sponsoring projects QGIS Switzerland 2026: https://www.qgis.ch/assets/pdf/Protokoll_GV_Protocole_AG_QGIS-CH_2026.pdf
 
 ## 🚧 Technical discussion
 
