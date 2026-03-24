@@ -4,7 +4,7 @@ Place: Online
 **Coordination:**
 * Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-**Invited:**
+**Present:**
 * Urs Kaufmann (Holinger Thun) (UK),
 * Stefan Burckhardt (SB), 
 * Lukas Wiss (geowerkstatt) (LW), 
