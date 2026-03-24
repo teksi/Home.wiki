@@ -1,15 +1,23 @@
 ## Planned
 ### 2026
+* Board meeting December 12th, 2026, Nidau
+* Board meeting October 26th, 2026, online
+* Board meeting September 25th, 2026, online
+* Board meeting with Secretaries, August 25th, 2026, Lausanne
+* Board meeting June 26th, 2026, online
 * [Technical Group Meeting June 23rd, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-06-23-(Technical-Group))
+* Board meeting May 26th, 2026, Lausanne
 * [Technical Group Meeting May 12th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-05-12-(Technical-Group))
+* Board meeting April 27th, 2026, online
 * [Technical Group Meeting April 21st, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-04-21-(Technical-Group))
 * [TEKSI General Assembly 2026, March 27th, 2025 in Zermatt - register now (voluntary option to stay on till March 28th)](https://www.teksi.ch/27-mars-2026-assemblee-generale-de-lassociation/)
-* [Technical Group Meeting March 17th, 2026, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-03-17-(Technical-Group))
 
 
 ## Past events (and protocols)
 
 ### 2026
+* Board meeting March 13th, 2026, online
+* [Technical Group Meeting March 17th, 2026, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-03-17-(Technical-Group))
 * Board meeting February 3rd, 2026, Pully
 * [Technical Group Meeting February 3rd, 2026, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-02-03-(Technical-Group))
 * QGIS User Group General Assembly January 27th, 2026 Bern, 14:15-17:00 [Invitation German & French](https://www.qgis.ch/assets/pdf/Einladung_GV_Invitation_AG_QGIS-CH_2026.pdf)
