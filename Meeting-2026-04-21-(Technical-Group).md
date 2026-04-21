@@ -10,10 +10,10 @@ Place: Online
 * Lukas Wiss (geowerkstatt) (LW), 
 * Sandro Gassmann (geopoint lütolf AG) (SG),
 * Timothée Produit (Alpnetsystem SA (ig-group)) (TP), 
-* Jean-Pierre Dupuy (Morges) (JD), 
-* Marion Nappez (GeoConseils SA) (MN)
 
 **Excused :**
+* Jean-Pierre Dupuy (Morges) (JD), 
+* Marion Nappez (GeoConseils SA) (MN)
 
 ## 🤝 Organisation
 
