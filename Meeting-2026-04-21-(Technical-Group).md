@@ -16,14 +16,15 @@ Place: Online
 * Marion Nappez (GeoConseils SA) (MN)
 
 ## 🤝 Organisation
+* Feedbacks from AG in Zermatt
 
 ## 🗓️ Agenda
-
 * Next meeting [May 12th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-05-12-(Technical-Group))
 * [Service provider Group Meeting April 23rd, at 10 A.M., Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-04-23-(Service-Provider-Group))
 * QGIS User day in Bern [June 26th, 2026](https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2026.html)
 ## ✈️ Projects
 * Selected sponsoring projects QGIS Switzerland 2026: https://www.qgis.ch/assets/pdf/Protokoll_GV_Protocole_AG_QGIS-CH_2026.pdf
+* Feedback on TMMT Project 9ABC
 
 ## 🚧 Technical discussion
 
