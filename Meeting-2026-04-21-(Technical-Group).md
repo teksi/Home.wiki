@@ -33,6 +33,10 @@ Issues labeled with "bug": https://github.com/teksi/wastewater/issues?q=is%3Aiss
 * [Plugin : Using Topology tools after object creation does not work as expected](https://github.com/teksi/wastewater/issues/974)
 * Curve geometries are segmented, and the height is (incorrectly) interpolated. (SG)
 
+Pull requests - testing:
+* [Separate symbology and labels from od](https://github.com/teksi/wastewater/pull/509)
+
+
 ## 🧙‍♂️ Demo
 
 ## 📫 Diverse
