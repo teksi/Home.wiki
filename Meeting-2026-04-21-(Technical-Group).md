@@ -34,7 +34,7 @@ Issues labeled with "bug": https://github.com/teksi/wastewater/issues?q=is%3Aiss
 * [Curve geometries are segmented, and the height is (incorrectly) interpolated](https://github.com/teksi/wastewater/issues/978) (SG)
 
 Pull requests - testing:
-* [Separate symbology and labels from od](https://github.com/teksi/wastewater/pull/509) - ready for review and testing. Please feedback if proposed 
+* [Separate symbology and labels from od](https://github.com/teksi/wastewater/pull/509) - ready for review and testing. Please feedback if [proposed behaviour is as wanted](https://github.com/teksi/wastewater/pull/509#issuecomment-4289439746)
 
 
 ## 🧙‍♂️ Demo
