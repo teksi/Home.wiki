@@ -26,6 +26,9 @@ Place: Online
 
 ## 🚧 Technical discussion
 
+* [TWW should not fill rp_from_fk_wastewater_netelement when digitizing with start from another reach](https://github.com/teksi/wastewater/issues/964) (UK)
+* [Plugin : Using Topology tools after object creation does not work as expected](https://github.com/teksi/wastewater/issues/974)
+
 ## 🧙‍♂️ Demo
 
 ## 📫 Diverse
