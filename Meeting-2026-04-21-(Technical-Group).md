@@ -29,6 +29,7 @@ Place: Online
 Issues labeled with "bug": https://github.com/teksi/wastewater/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug
 * [TWW should not fill rp_from_fk_wastewater_netelement when digitizing with start from another reach](https://github.com/teksi/wastewater/issues/964) (UK)
 * [Plugin : Using Topology tools after object creation does not work as expected](https://github.com/teksi/wastewater/issues/974)
+* [Curve geometries are segmented, and the height is (incorrectly) interpolated.] (SG)
 
 ## 🧙‍♂️ Demo
 
