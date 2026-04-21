@@ -24,17 +24,17 @@ Place: Online
 * QGIS User day in Bern [June 26th, 2026](https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2026.html)
 ## ✈️ Projects
 * Selected sponsoring projects QGIS Switzerland 2026: https://www.qgis.ch/assets/pdf/Protokoll_GV_Protocole_AG_QGIS-CH_2026.pdf
-* Feedback on TMMT Project 9ABC
+* Feedback on TMMT Project 9ABC - [latest release 1.5.2](https://github.com/teksi/TMMT/releases) includes all open tasks of phase 3
 
 ## 🚧 Technical discussion
 
-Issues labeled with "bug": https://github.com/teksi/wastewater/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug
+Issues labeled with "bug": https://github.com/teksi/wastewater/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug: Add to Milestone 2026.0.1 or 2026.0.2, review if solved already.
 * [TWW should not fill rp_from_fk_wastewater_netelement when digitizing with start from another reach](https://github.com/teksi/wastewater/issues/964) (UK)
 * [Plugin : Using Topology tools after object creation does not work as expected](https://github.com/teksi/wastewater/issues/974)
-* Curve geometries are segmented, and the height is (incorrectly) interpolated. (SG)
+* [Curve geometries are segmented, and the height is (incorrectly) interpolated](https://github.com/teksi/wastewater/issues/978) (SG)
 
 Pull requests - testing:
-* [Separate symbology and labels from od](https://github.com/teksi/wastewater/pull/509)
+* [Separate symbology and labels from od](https://github.com/teksi/wastewater/pull/509) - ready for review and testing. Please feedback if proposed 
 
 
 ## 🧙‍♂️ Demo
