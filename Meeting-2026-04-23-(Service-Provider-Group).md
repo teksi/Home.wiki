@@ -16,6 +16,11 @@ Please add your topics!
 * Certification: Suggestions to have a fee for certifications (CM)
 * User training: update on planned trainings for users : Budget was approved at GA, call for offer, time plan, contents (CM)
 * Service provider training
+* Technical issues related to Service providers
+
+  - [Add drawing features for daily use
+#849](https://github.com/teksi/wastewater/pull/849)
+  - ...
 
 * Other topics
  
