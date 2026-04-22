@@ -13,13 +13,13 @@ Valentine Arrieta (VA), Moritz Brennecke (MB), Camille Blanchon (CB), Stefan Bur
 Please add your topics!
 
 ## 🗓️ Agenda
-* Certification
-* User training
+* Certification: Suggestions to have a fee for certifications (CM)
+* User training: update on planned trainings for users : Budget was approved at GA, call for offer, time plan, contents (CM)
 * Service provider training
 
 * Other topics
  
- - New release ???
+ - New release: working on 2026.0.1
  - Next events: QGIS internatinal user conference 5/6.10.in Laayx
 * Next meeting
   - to be defined (Lausanne / online)
