@@ -24,7 +24,7 @@ Please add your topics!
 
 * Other topics
  
- - Next events: QGIS internatinal user conference 5/6.10.in Laayx
+ - Next events: QGIS international user conference 5/6.10.in Laayx
 * Next meeting
   - to be defined (Lausanne / online)
 
