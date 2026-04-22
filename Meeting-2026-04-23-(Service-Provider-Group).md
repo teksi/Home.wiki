@@ -20,11 +20,10 @@ Please add your topics!
 
   - [Add drawing features for daily use
 #849](https://github.com/teksi/wastewater/pull/849)
-  - ...
+  - New release: working on [2026.0.1 topics](https://github.com/teksi/wastewater/milestone/13)
 
 * Other topics
  
- - New release: working on 2026.0.1
  - Next events: QGIS internatinal user conference 5/6.10.in Laayx
 * Next meeting
   - to be defined (Lausanne / online)
