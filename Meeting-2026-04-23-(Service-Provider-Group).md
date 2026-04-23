@@ -23,7 +23,7 @@ Please add your topics!
   - New release: working on [2026.0.1 topics](https://github.com/teksi/wastewater/milestone/13)
 
 * Other topics
- 
+ - W1022 Consultation
  - Next events: QGIS international user conference 5/6.10.in Laax
 * Next meeting
   - to be defined (Lausanne / online)
