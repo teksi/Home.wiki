@@ -29,6 +29,6 @@ Please add your topics!
   - to be defined (Lausanne / online)
 
 
-Last meeting: https://github.com/teksi/Home/wiki/Meeting%E2%80%902026%E2%80%9001%E2%80%9015%E2%80%90(Service%E2%80%90Provider%E2%80%90Group)
+[Last meeting](https://github.com/teksi/Home/wiki/Meeting%E2%80%902026%E2%80%9001%E2%80%9015%E2%80%90(Service%E2%80%90Provider%E2%80%90Group))
 
 
