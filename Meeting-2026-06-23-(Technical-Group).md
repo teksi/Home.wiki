@@ -37,7 +37,7 @@ GIS AI
 ## 🚧 Technical discussion
 
 
-* New release of plugins: to test if they still work with TWW
+* New release of plugins: to test if they still work with TWW - [work needed for QGIS4 / qt6](https://github.com/teksi/wastewater/issues/429)
 
 Linking relation editor:
 <img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
