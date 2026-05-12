@@ -23,8 +23,29 @@ Place: Online
 
 ## ✈️ Projects
 
+New features QGIS 4.0
+
+* https://changelog.qgis.org/en/version/4.0/#attribute-form-add-ability-preview-attributes-form
+* https://changelog.qgis.org/en/version/4.0/#attribute-form-implement-refined-reuse-of-last-val
+* https://changelog.qgis.org/en/version/4.0/#add-network-analysis-validation-algorithms
+* https://changelog.qgis.org/en/version/4.0/#save-current-qgis-project-postgresql-database-impo
+* https://changelog.qgis.org/en/version/4.0/#qgis-project-versioning-postgresql
+
+GIS AI
+* https://ai-booster.ch/geoai-in-switzerland-innovations-developments-and-perspectives/
+
 ## 🚧 Technical discussion
 
+
+* New release of plugins: to test if they still work with TWW
+
+Linking relation editor:
+<img width="1920" height="1200" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
+
+Document Management System:
+<img width="1920" height="1200" alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
 ## 🧙‍♂️ Demo
+
+
 
 ## 📫 Diverse
