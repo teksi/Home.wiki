@@ -27,16 +27,7 @@ Place: Online
 
 ## 🧙‍♂️ Demo
 
-New features QGIS 4.0
 
-* https://changelog.qgis.org/en/version/4.0/#attribute-form-add-ability-preview-attributes-form
-* https://changelog.qgis.org/en/version/4.0/#attribute-form-implement-refined-reuse-of-last-val
-* https://changelog.qgis.org/en/version/4.0/#add-network-analysis-validation-algorithms
-* https://changelog.qgis.org/en/version/4.0/#save-current-qgis-project-postgresql-database-impo
-* https://changelog.qgis.org/en/version/4.0/#qgis-project-versioning-postgresql
-
-GIS AI
-* https://ai-booster.ch/geoai-in-switzerland-innovations-developments-and-perspectives/
 
 
 ## 📫 Diverse
