@@ -12,7 +12,7 @@
 ## Past events (and protocols)
 
 ### 2026
-* [Technical Group Meeting May 12th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-05-12-(Technical-Group))
+* [Canceled][Technical Group Meeting May 12th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-05-12-(Technical-Group))
 * Board meeting April 27th, 2026, online
 * [Service provider Group Meeting April 23rd, at 10 A.M., Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-04-23-(Service-Provider-Group))
 * [Technical Group Meeting April 21st, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-04-21-(Technical-Group))
