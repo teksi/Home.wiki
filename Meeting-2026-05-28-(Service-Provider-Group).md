@@ -10,6 +10,7 @@ Valentine Arrieta (VA), Moritz Brennecke (MB), Camille Blanchon (CB),  Lucie Nic
 **Excused :**
 
 ## 🗓️ Agenda
+* Support of TEKSI Service providers - how do (Certified) TEKSI Service Providers get support if they cannot fix issues / problems themselves (AP) - Please add further details for this topic.
 * Service provider training: 
   - Pour la 2ème partie de Notre meeting le 28.05.2026,  je propose de faire une formation en live de comment installer Qgis (avec postgres /gis déjà installé) et le plugin TMMT / Qgis sur une poste de travail windows (avec toutes les dependances), notamment :
     + Choisir le type d’installation (OsGeo4W et paramètres).
