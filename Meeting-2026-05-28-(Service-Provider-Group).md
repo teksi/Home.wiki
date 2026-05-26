@@ -26,7 +26,7 @@ Valentine Arrieta (VA), Moritz Brennecke (MB), Camille Blanchon (CB),  Lucie Nic
   - xxx
 
 * Other topics
-  - Release Manager Mandate: Call for offers for certified Service Providers
+  - Next events: QGIS User Day in Bern
   - Next events: QGIS international user conference 5/6.10.in Laax
 
 * Next meeting
