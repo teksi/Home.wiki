@@ -13,6 +13,7 @@ This WIKI is a community driven knowledge base on how to use, interact, contribu
 ## WIKI
 * [Meetings](https://github.com/teksi/Home/wiki/Meetings)
 * [Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
+* [Helpdesk Process](https://github.com/teksi/Home/wiki/Helpdesk-process)
 * [Features development list](https://github.com/orgs/teksi/projects/2/views/7)
 * [Provider Guide](https://github.com/teksi/Home/wiki/TEKSI-Provider-Guide)
 * [Developer Guide](https://github.com/teksi/Home/wiki/TEKSI-Developer-Guide)
