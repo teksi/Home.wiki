@@ -67,7 +67,7 @@ flowchart TD
 A[Utilisateur rencontre un problème] --> B[Il contacte son prestataire]
 
 B --> C{Le prestataire peut-il résoudre le problème ?}
-C -->|Oui| D[Problème résolu - still open issue with problem and docoument the solution so that others do not have to solve the same thing]
+C -->|Oui| D[Problème résolu - still open issue with problem and document the solution so that others do not have to solve the same thing]
 C -->|Non| E{Origine du problème ?}
 
 E -->|Infrastructure| F[Ouvrir ticket chez prestataire informatique]
