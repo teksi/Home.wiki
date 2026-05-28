@@ -38,9 +38,10 @@ _Technical issues related to Service providers_
 * Here should be proposed issues to be discussed by providers
 
 ## 🧙‍♂️ Provider training
+_Topics for next provider training_
 
-* Topics for next provider training
-
+* Live installation of last TMMT version and installation of 2026.0 TWW Module Release
+* Training on how to use TMMT to do testing of a new fonctionality: Define some standard testing feedback schema
 
 
 
