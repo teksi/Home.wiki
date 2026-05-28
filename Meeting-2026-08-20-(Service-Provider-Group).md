@@ -1,0 +1,49 @@
+Time: 14:00 - 16:00
+Place: Online & Lausanne
+
+**Coordination:**
+* Moritz Brennecke (MB)(Service Provider Group Secretary), Valentine Arrieta (VA), 
+
+**Invited:** 
+* Camille Blanchon (CB),
+* Lucie Nicolier (LN),
+* Cyril Meder (CM), 
+* Arnaud Poncet-Montanges (AP), 
+* Stefan Burckhardt(SB), 
+* Fanny Ruby (FR), 
+* Gérard Sollberger (GS)
+
+**Excused :**
+
+## 🤝 Organisation
+
+New structure of meetings is accepted and in use (organisation, agenda,...).
+New person certification Newis is in planning, no other demands.
+
+## 🗓️ Agenda
+* Next meeting 
+  - Next events: QGIS international user conference 5/6.10.in Laax (with presentation TMMT) - register now to secure your ticket
+    https://conference.qgis.org/
+
+## ✈️ Projects
+
+* TEKSI Training / Academy
+
+* HELPDESK
+
+
+## 🚧 Issues and functionalities Technical discussion
+_Technical issues related to Service providers_
+
+* Here should be proposed issues to be discussed by providers
+
+## 🧙‍♂️ Provider training
+
+* Topics for next provider training
+
+
+
+
+[Last meeting](https://github.com/teksi/Home/wiki/Meeting-2026-05-28-(Service-Provider-Group))
+
+
