@@ -4,28 +4,27 @@ Place: Online
 **Coordination:**
 * Moritz Brennecke (MB)(Service Provider Group Secretary), Valentine Arrieta (VA), 
 
-**Invited:** 
-* Camille Blanchon (CB),
-* Lucie Nicolier (LN),
-* Cyril Meder (CM), 
-* Arnaud Poncet-Montanges (AP), 
-* Stefan Burckhardt(SB), 
-* Fanny Ruby (FR), 
+**Present:** 
+* Camille Blanchon (CB)
+* Cyril Meder (CM)
+* Arnaud Poncet-Montanges (AP)
+* Stefan Burckhardt(SB)
 * Gérard Sollberger (GS)
+* Luis Erik Mallea Veizaga (LEMV)
 
 **Excused :**
+* Lucie Nicolier (LN),
+* Fanny Ruby (FR), 
 
 ## 🤝 Organisation
 
-New structure of meetings is accepted and in use (organisation, agenda,...).
-New person certification Newis is in planning, no other demands.
+* New structure of meetings is accepted and in use (organisation, agenda,...).
+* New person certification Newis is in planning, no other demands.
 
 ## 🗓️ Agenda
 * [Next meeting 20.08.2026](https://github.com/teksi/Home/wiki/Meeting-2026-08-20-(Service-Provider-Group)) at 14h (online and in Lausanne). Second part will be a live installation of last TMMT version and installation of 2026.0 WW Module
-  - Next events: QGIS User Day in Bern 23.06.2026 in Bern (with Workshop TEKSI for beginners):
-    https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2026.html
-  - Next events: QGIS international user conference 5/6.10.in Laax (with presentation TMMT)
-    https://conference.qgis.org/
+* Next events: QGIS User Day in Bern 23.06.2026 in Bern (with Workshop TEKSI for beginners): https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2026.html
+* Next events: QGIS international user conference 5/6.10.in Laax (with presentation TMMT): https://conference.qgis.org/
 
 ## ✈️ Projects
 
@@ -37,8 +36,31 @@ New person certification Newis is in planning, no other demands.
 * HELPDESK :
   - Support of TEKSI Service providers - how do TEKSI Service Providers get support if they cannot fix issues / problems themselves (AP)
   - Draft Helpdesk Process : https://github.com/teksi/Home/wiki/Helpdesk-process
-- Add point "issues and functionalities" to the service provider group to the contents. Arnaud proposes a lableing of issues and fonctionalities in order to have discuss them in the service provider group. 
+  - Add point "issues and functionalities" to the service provider group to the contents. Arnaud proposes a labeling of issues and fonctionalities in order to decide if to discuss them in the service provider group or technical or user group. Also create label to see if "Certifierd TEKSI Provider" is needed and what main category the issue is: [Infrastructure, QGIS, Module TEKSI]
 
+## Schema
+
+```mermaid
+flowchart TD
+
+A[Utilisateur rencontre un problème] --> B[Il contacte son prestataire]
+
+B --> C{Le prestataire peut-il résoudre le problème ?}
+C -->|Oui| D[Problème résolu]
+C -->|Non| E{Origine du problème ?}
+
+E -->|Infrastructure| F[Ouvrir ticket chez prestataire informatique]
+E -->|QGIS| G[Ouvrir ticket GitHub QGIS<br/>Transmettre au prestataire QGIS]
+E -->|Module TEKSI| H[Ouvrir ticket GitHub TEKSI<br/>Assigner à prestataire certifié]
+
+H --> I{Prestataire certifié peut-il traiter ?}
+I -->|Oui| J[Résolution en cours]
+I -->|Non| K[Escalade au groupe prestataire / responsable technique TEKSI]
+
+K --> L{Bug générique ?}
+L -->|Oui| M[Pris en charge par maintenance TEKSI]
+L -->|Non| N[Évolution souhaitée<br/>Validation + recherche de financement]
+```
 
 ## 🚧 Issues and functionalities Technical discussion
 _Technical issues related to Service providers_
