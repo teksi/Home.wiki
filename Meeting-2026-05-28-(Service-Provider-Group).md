@@ -36,7 +36,9 @@ Place: Online
 * HELPDESK :
   - Support of TEKSI Service providers - how do TEKSI Service Providers get support if they cannot fix issues / problems themselves (AP)
   - Draft Helpdesk Process : https://github.com/teksi/Home/wiki/Helpdesk-process
-  - Add point "issues and functionalities" to the service provider group to the contents. Arnaud proposes a labeling of issues and fonctionalities in order to decide if to discuss them in the service provider group or technical or user group. Also create label to see if "Certifierd TEKSI Provider" is needed and what main category the issue is: [Infrastructure, QGIS, Module TEKSI]
+  - Add point "issues and functionalities" to the service provider group to the contents. Arnaud proposes a labeling of issues and fonctionalities in order to decide if to discuss them in the service provider group or technical or user group. 
+   - Also create label to see if "Certifierd TEKSI Provider" is needed and what main category the issue is: [Infrastructure, QGIS, Module TEKSI]
+   - Added proposal to still document solved issues: D[Problème résolu - still open issue with problem and document the solution so that others do not have to solve the same thing]
 
 ## Schema
 
@@ -46,7 +48,7 @@ flowchart TD
 A[Utilisateur rencontre un problème] --> B[Il contacte son prestataire]
 
 B --> C{Le prestataire peut-il résoudre le problème ?}
-C -->|Oui| D[Problème résolu]
+C -->|Oui| D[Problème résolu - still open issue with problem and document the solution so that others do not have to solve the same thing]
 C -->|Non| E{Origine du problème ?}
 
 E -->|Infrastructure| F[Ouvrir ticket chez prestataire informatique]
