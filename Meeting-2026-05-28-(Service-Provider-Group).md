@@ -71,11 +71,12 @@ _Technical issues related to Service providers_
 
 ## 🧙‍♂️ Provider training - Live demonstration of an QGIS / TMMT installation with issues
 
-+ Most providers have a preconfigured installation in a shell (.bat or text file which can be launched in windows command) to install Qgis together with all dependencies. Arnaud sends a pro
++ Most providers have a preconfigured installation in a shell (.bat or text file which can be launched in windows command) to install Qgis together with all dependencies. Arnaud sends an example. Documenation see https://trac.osgeo.org/osgeo4w/wiki/CommandLine
 + Issue has been fixed (pydantic): https://github.com/opengisch/oqtopus/issues/216#issuecomment-4518503701
 + Pip - Needs to be also with OSGeo4W (not shipped with TMMT) - AP creates an issue for this (documentation needed)
 + Attention with personalized Qgis.ini files (from profiles) -> Can create an error with CRS / WKT - seems not related to TMMT - QGIS.ini. Use defualt profile.
-    + Documentation: Add printscreen and explain: The system language of windows has to be french switzerland and the qmt file fr_CH. Forcing the language in Qgis does not create the traduction.
++ Documentation: Add printscreen and explain: The system language of windows has to be french switzerland and the qmt file fr_CH. Forcing the language in Qgis does not create the traduction.
+
 
 
 
