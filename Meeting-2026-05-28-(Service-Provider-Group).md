@@ -31,8 +31,8 @@ Place: Online
     https://github.com/teksi/academy/discussions
 
 * HELPDESK :
-    Support of TEKSI Service providers - how do TEKSI Service Providers get support if they cannot fix issues / problems themselves (AP)
-    Draft Helpdesk Process : https://github.com/teksi/Home/wiki/Helpdesk-process
+   - Support of TEKSI Service providers - how do TEKSI Service Providers get support if they cannot fix issues / problems themselves (AP)
+   - Draft Helpdesk Process : https://github.com/teksi/Home/wiki/Helpdesk-process
 
 ## 🚧 Technical discussion
 _Technical issues related to Service providers_
