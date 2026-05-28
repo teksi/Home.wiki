@@ -20,7 +20,7 @@ Place: Online
 ## 🗓️ Agenda
 * Next meeting
   - to be defined
-  - Next events: QGIS User Day in Bern 23.06.2026 in Bern 
+  - Next events: QGIS User Day in Bern 23.06.2026 in Bern (with Workshop TEKSI for beginners):
     https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2026.html
   - Next events: QGIS international user conference 5/6.10.in Laax
     https://conference.qgis.org/
