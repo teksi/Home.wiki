@@ -21,7 +21,7 @@
 - Si le prestataire **ne peut pas** le résoudre, il doit déterminer l’origine :  
   - **Infrastructure**  
   - **QGIS**  
-  - **Module_TECSI**  
+  - **Module_TEKSI**  
 
 ---
 
