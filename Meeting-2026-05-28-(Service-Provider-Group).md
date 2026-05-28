@@ -22,7 +22,7 @@ Place: Online
 * New person certification Newis is in planning, no other demands.
 
 ## 🗓️ Agenda
-* [Next meeting 20.08.2026](https://github.com/teksi/Home/wiki/Meeting-2026-08-20-(Service-Provider-Group)) at 14h (online and in Lausanne). Second part will be a live installation of last TMMT version and installation of 2026.0 WW Module
+* [Next meeting 20.08.2026](https://github.com/teksi/Home/wiki/Meeting-2026-08-20-(Service-Provider-Group)) at 14h (online and in Lausanne). Second part will be a live installation of last TMMT version and installation of 2026.0 TWW Module Release
 * Next events: QGIS User Day in Bern 23.06.2026 in Bern (with Workshop TEKSI for beginners): https://www.qgis.ch/fr/reunions/reunion-utilisateurs-2026.html
 * Next events: QGIS international user conference 5/6.10.in Laax (with presentation TMMT): https://conference.qgis.org/
 
