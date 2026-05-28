@@ -59,7 +59,7 @@
 
 ---
 
-# 🖼️ Version Mermaid (GitHub-compatible)
+## Schema
 
 ```mermaid
 flowchart TD
