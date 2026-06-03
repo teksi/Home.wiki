@@ -21,4 +21,4 @@ Place: Online
 
 * Meeting was cancelled.
 
-* Next meeting [June 23rd, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-06-23-(Technical-Group))
+* Next meeting [June 30th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-06-30-(Technical-Group))
