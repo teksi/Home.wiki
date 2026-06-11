@@ -33,7 +33,7 @@ Any module used in production should have a tagged version (Release) which is id
 
 # Roadmap
 
-Every **Major** Release is based on the Long Term Release (LTR) of any software used (QGIS, PostgreSQL, postgis, ...)
+Every **Major** Release is based on the Long Term Release (LTR) of any software used ([QGIS](https://qgis.org/resources/roadmap/), [PostgreSQL](https://www.postgresql.org/developer/roadmap/), [postgis](https://postgis.net/development/versions_eol/), ...)
 
 Every **Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
 
