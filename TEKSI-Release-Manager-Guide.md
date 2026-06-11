@@ -31,7 +31,7 @@ Creating a release is very simple,
 
 Any module used in production should have a tagged version (Release) which is identified by a release number. Numbering should be set in a similar way for all modules. As a matter of code quality assessment, a continuous integration (CI) process should conduct proper testing before getting into a continuous deployment (CD) process.
 
-# Roadmap
+# Roadmap Principles
 
 Every **Major** Release is based on the Long Term Release (LTR) of any software used ([QGIS](https://qgis.org/resources/roadmap/), [PostgreSQL](https://www.postgresql.org/developer/roadmap/), [postgis](https://postgis.net/development/versions_eol/), ...)
 
@@ -84,9 +84,19 @@ In the first four months after its release, a new LTR is also the current LR. In
 
 This schedule is also available as [“iCalendar”](https://teksi.ch/schedule.ics).
 
-## Schedule 
+## Schedule 2026.0 Major Release
+
+| Phase             | Date        | Comment              |
+|-------------------|------------ |----------------------|
+| Development Phase | 01.01.2026  |                      |
+| Feature Freeze    | 11.06.2026  | delayed              |
+| Hard Freeze       | 28.06.2026  | delayed              |
+| Publishing        | 11.07.2026  | delayed from 31.3.26 |
+
+For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/views/1
 
 
+## Roadmap
 
 [Check the Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported!
 
