@@ -17,6 +17,9 @@ Place: Online
 
 ## 🤝 Organisation
 
+* [Major Release 2026.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1)
+* [TEKSI Release Manager Guide](https://github.com/teksi/Home/wiki/TEKSI-Release-Manager-Guide)
+ 
 ## 🗓️ Agenda
 
 * Next meeting [September 8th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-09-08-(Technical-Group))
@@ -27,7 +30,7 @@ Place: Online
 
 * Restructuring the documentation - simpler and clearer: https://github.com/teksi/wastewater/issues/1014
 * Versionized Documentation: * https://github.com/teksi/wastewater/pull/1010
-* * [TMMT Documentation Installation](https://github.com/teksi/TMMT/issues/49) - how to adapt
+* [TMMT Documentation Installation](https://github.com/teksi/TMMT/issues/49) - how to adapt
 
 
 ## 🚧 Technical discussion
