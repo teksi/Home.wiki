@@ -37,8 +37,7 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 
 Every **Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
 
-
-Releases and development of TEKSI modules follow a timebased schedule (roadmap).
+Releases and development of TEKSI modules follow a timebased schedule ([roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)).
 
     YYYY.0 versions are major release versions.
 
@@ -69,9 +68,9 @@ The release manager announces this on feature freeze.
 
 ## Release
 
-On major and minor release dates, the release branch is created and the release is tagged and tar balls are prepared. (to define for TEKSI: tar balls?)
+On major and minor release dates, the release branch is created and the release is tagged and tar balls are prepared. _(to define for TEKSI: tar balls?)_
 
-(not necessary for TEKSI: The packagers are notified that packaging can begin.)
+_(not necessary for TEKSI: The packagers are notified that packaging can begin.)_
 
 Once the final releases are available the release can be announced and the website is updated accordingly.
 
@@ -85,6 +84,9 @@ In the first four months after its release, a new LTR is also the current LR. In
 
 This schedule is also available as [“iCalendar”](https://teksi.ch/schedule.ics).
 
+## Schedule 
 
-[Check the detailed Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported!
+
+
+[Check the Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported!
 
