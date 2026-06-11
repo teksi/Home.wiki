@@ -82,8 +82,6 @@ Beginning after 2026.0 the development phase is always 12 weeks and the freeze p
 
 In the first four months after its release, a new LTR is also the current LR. In this phase, the new LTR doesn’t replace the previous LTR in the LTR repositories. This happens as soon as a new LR is released.
 
-This schedule is also available as [“iCalendar”](https://teksi.ch/schedule.ics).
-
 ## Schedule 2026.0 Major Release
 
 | Phase             | Date        | Comment              |
@@ -95,6 +93,18 @@ This schedule is also available as [“iCalendar”](https://teksi.ch/schedule.i
 
 For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/views/1
 
+## Schedule 2026.1 Minor Release
+
+| Phase             | Date        | Comment              |
+|-------------------|------------ |----------------------|
+| Development Phase | 01.05.2026  |                      |
+| Feature Freeze    | 31.07.2026  |                      |
+| Hard Freeze       | 14.08.2026  |                      |
+| Publishing        | 31.08.2026  |                      |
+
+For detailed schedule and progress see (to add link)
+
+_TO DO: This schedule is also available as [“iCalendar”](https://teksi.ch/schedule.ics)._
 
 ## Roadmap
 
