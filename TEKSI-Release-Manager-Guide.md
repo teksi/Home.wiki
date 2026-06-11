@@ -32,9 +32,59 @@ Creating a release is very simple,
 Any module used in production should have a tagged version (Release) which is identified by a release number. Numbering should be set in a similar way for all modules. As a matter of code quality assessment, a continuous integration (CI) process should conduct proper testing before getting into a continuous deployment (CD) process.
 
 # Roadmap
+
 Every **Major** Release is based on the Long Term Release (LTR) of any software used (QGIS, PostgreSQL, postgis, ...)
 
 Every **Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
+
+
+Releases and development of TEKSI modules follow a timebased schedule (roadmap).
+
+    YYYY.0 versions are major release versions.
+
+    YYYY.1 and YYYY.2 are minor release versions.
+
+A new release will happen every four months. In the first three months, new development is taking place. In the last month before a release, a feature freeze is invoked and the final month is used for testing, bugfixing, translation and release preparations. 
+After the release a call for packaging is issued.
+
+Every Major release (starting 2025.0) is a long-term-release (LTR) that is maintained until the next long-term-release occurs.
+
+## Development phase
+
+In the development phase, developers work on adding new features for the next release. Early adopters can use the pre-releases or check out a pull request to see the development progress, do preliminary testing and provide bug reports and their thoughts to help with development.
+
+## Feature freeze
+
+In the feature freeze phase, new features are not allowed in anymore and the focus of everyone moves from enhancing TEKSI to stabilizing it. In this time all selected pull request have to be integrated into the prereleases for each module.
+
+Users should start extensive testing of these prereleases in their environment to verify that there are no issues, they wouldn’t want to see in the upcoming release. All such issues should be reported (see [Bugs, Features and Issues]). Everything that goes unnoticed, will also end up in the next release. Only in case of serious problems backports to a latest release will occur. Therefore testing of the prereleases and reporting issues is very important.
+
+In the feature freeze, developers monitor the bugtracker and start working on fixing the reported issues and update the visual changelog with the features they added.
+
+With the start of the feature freeze, the translation files will be updated so that translators can start their work. Note that this might be an incremental process as although the features are frozen, bug fixes might still introduce translation string changes.
+
+Two weeks before the release, a hard freeze is initiated after which only fixes to severe problems and regressions introduced after the feature freeze are allowed in.
+
+The release manager announces this on feature freeze.
+
+## Release
+
+On major and minor release dates, the release branch is created and the release is tagged and tar balls are prepared. (to define for TEKSI: tar balls?)
+
+(not necessary for TEKSI: The packagers are notified that packaging can begin.)
+
+Once the final releases are available the release can be announced and the website is updated accordingly.
+
+## Release schedule
+
+The schedule is aligned to produce roughly the same dates for each year given our four monthly releases with LTRs entering the LTR repo in late february.
+
+Beginning after 2026.0 the development phase is always 12 weeks and the freeze phase is at least 5 weeks. Remainders are used to extend the freeze phase of LTR releases.
+
+In the first four months after its release, a new LTR is also the current LR. In this phase, the new LTR doesn’t replace the previous LTR in the LTR repositories. This happens as soon as a new LR is released.
+
+This schedule is also available as [“iCalendar”](https://teksi.ch/schedule.ics).
+
 
 [Check the detailed Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported!
 
