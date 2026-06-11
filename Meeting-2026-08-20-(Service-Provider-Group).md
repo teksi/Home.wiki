@@ -17,8 +17,9 @@ Place: Online & Lausanne
 
 ## 🤝 Organisation
 
-New structure of meetings is accepted and in use (organisation, agenda,...).
-New person certification Newis is in planning, no other demands.
+* New structure of meetings is accepted and in use (organisation, agenda,...).
+* New person certification Newis is in planning, no other demands.
+* Web site modification has to be discussed / VA
 
 ## 🗓️ Agenda
 * Next meeting 
