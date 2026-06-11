@@ -23,6 +23,28 @@ Place: Online
 
 ## ✈️ Projects
 
+### Documentation
+
+* Restructuring the documentation - simpler and clearer: https://github.com/teksi/wastewater/issues/1014
+* Versionized Documentation: * https://github.com/teksi/wastewater/pull/1010
+* * [TMMT Documentation Installation](https://github.com/teksi/TMMT/issues/49) - how to adapt
+
+
+## 🚧 Technical discussion
+
+### QGIS 4 Readiness
+* New release of plugins: to test if they still work with TWW - [work needed for QGIS4 / qt6](https://github.com/teksi/wastewater/issues/429)
+
+Linking relation editor:
+<img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
+
+Document Management System:
+<img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
+
+
+
+## 🧙‍♂️ Demo
+
 New features QGIS 4.0
 
 * https://changelog.qgis.org/en/version/4.0/#attribute-form-add-ability-preview-attributes-form
@@ -33,20 +55,6 @@ New features QGIS 4.0
 
 GIS AI
 * https://ai-booster.ch/geoai-in-switzerland-innovations-developments-and-perspectives/
-
-## 🚧 Technical discussion
-* New release of plugins: to test if they still work with TWW - [work needed for QGIS4 / qt6](https://github.com/teksi/wastewater/issues/429)
-
-Linking relation editor:
-<img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
-
-Document Management System:
-<img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
-
-* [TMMT Documentation Installation](https://github.com/teksi/TMMT/issues/49) - how to adapt
-
-
-## 🧙‍♂️ Demo
 
 
 
