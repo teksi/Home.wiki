@@ -23,6 +23,7 @@ Place: Online
 ## 🗓️ Agenda
 
 * Next meeting [September 8th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-09-08-(Technical-Group))
+* Call for presentations [QGIS Germany User Day 2026](https://qgis.de/doku.php/site/blog/2026-05-20cfp_2026frankfurt)
 
 ## ✈️ Projects
 
