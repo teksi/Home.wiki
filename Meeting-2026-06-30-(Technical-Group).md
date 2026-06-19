@@ -48,6 +48,9 @@ Document Management System:
 
 
 ## 🧙‍♂️ Demo
+New features TWW
+
+* Reach point labeling has rules configuration: https://github.com/teksi/wastewater/issues/1030
 
 New features QGIS 4.0
 
