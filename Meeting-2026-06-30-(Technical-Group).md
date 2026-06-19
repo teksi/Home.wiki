@@ -17,7 +17,7 @@ Place: Online
 
 ## 🤝 Organisation
 
-* [Major Release 2026.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1)
+* [Major Release 2026.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1) - we need your help for testing after Feature freeze
 * [TEKSI Release Manager Guide](https://github.com/teksi/Home/wiki/TEKSI-Release-Manager-Guide)
  
 ## 🗓️ Agenda
