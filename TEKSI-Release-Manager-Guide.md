@@ -6,7 +6,7 @@ We want TEKSI modules to be technically as similar and simple as possible to avo
 We strongly rely on GitHub actions to ease the CI/CD process and provide to end users the most recent and quality builds for our modules.
 
 ## 🙋 People
-We are currently searching for release managers for each module. These people should be in charge of following the general roadmap and organize and collect feedback from testing sessions.
+We are currently searching for **release managers** for each module. These people should be in charge of following the general roadmap and organize and collect feedback from testing sessions.
 
 **If you are interested, please let us know at info(at)teksi.ch**
 
@@ -62,7 +62,7 @@ In the feature freeze, developers monitor the bugtracker and start working on fi
 
 With the start of the feature freeze, the translation files will be updated so that translators can start their work. Note that this might be an incremental process as although the features are frozen, bug fixes might still introduce translation string changes.
 
-Two weeks before the release, a hard freeze is initiated after which only fixes to severe problems and regressions introduced after the feature freeze are allowed in.
+Two weeks before the release, a **hard freeze** is initiated after which only fixes to severe problems and regressions introduced after the feature freeze are allowed in.
 
 The release manager announces this on feature freeze.
 
@@ -102,9 +102,11 @@ For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/
 | Hard Freeze       | 14.08.2026  |                      |
 | Publishing        | 31.08.2026  |                      |
 
-For detailed schedule and progress see (to add link)
+ [(For detailed schedule and progress)](https://github.com/orgs/teksi/projects/7)
 
 _TO DO: This schedule is also available as [“iCalendar”](https://teksi.ch/schedule.ics)._
+
+_TO DO: Schedule 2026.2 Minor Release
 
 ## Roadmap
 
