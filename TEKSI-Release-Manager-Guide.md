@@ -48,6 +48,8 @@ After the release a call for packaging is issued.
 
 Every Major release (starting 2025.0) is a long-term-release (LTR) that is maintained until the next long-term-release occurs.
 
+<img width="1094" height="399" alt="grafik" src="https://github.com/user-attachments/assets/7058a579-5a1c-43d7-a195-7967fe2a7218" />
+
 ## Development phase
 
 In the development phase, developers work on adding new features for the next release. Early adopters can use the pre-releases or check out a pull request to see the development progress, do preliminary testing and provide bug reports and their thoughts to help with development.
