@@ -38,12 +38,16 @@ Fixes provided by the TEKSI community will always concern the LTR versions, the 
 
 For QGIS this means in 2023 that tested versions are QGIS 3.22, 3.28, and current (3.30, 3.32, 3.24 (future LTR)).
 
-We strongly recommend to work on **LTR releases** for production environments and to update at least yearly the modules and their used softwares mentionned above.
+We strongly recommend to work on **LTR releases** for production environments and to **update at least yearly the modules and their used softwares mentionned above**.
 
 # TEKSI Functionnality roadmap
 
 See the roadmap in the roadmap table :
 https://github.com/orgs/teksi/projects/2/views/4
+
+# TEKSI Release Manager Guide
+
+We want TEKSI modules to be technically as similar and simple as possible to avoid extra maintenance and high development costs. [This Guide](https://github.com/teksi/Home/wiki/TEKSI-Release-Manager-Guide) is meant to list mandatory elements to deal with release management of TEKSI modules.
 
 # Roadmap archive
 
