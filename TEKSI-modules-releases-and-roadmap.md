@@ -1,4 +1,4 @@
-# TEKSI modules releases
+# TEKSI Modules Releases
 
 Every **Major** Release is based on the Long Term Release (LTR) of any software used (QGIS, PostgreSQL, postgis, ...)
 
@@ -28,7 +28,7 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 
 ⚠️🔥 **postgis** A bug was found and now fixed, **please upgrade** at least to the latest minor (3.2.7, 3.3.6, 3.4.2)   
 
-# TEKSI modules support policy
+# TEKSI Modules Support Policy
 
 The idea behind the TEKSI support policy is to encourage continuous update of modules to be able to deal with security updates, get new functionalities and fix bugs.
 
@@ -40,7 +40,7 @@ For QGIS this means in 2023 that tested versions are QGIS 3.22, 3.28, and curren
 
 We strongly recommend to work on **LTR releases** for production environments and to **update at least yearly the modules and their used softwares mentionned above**.
 
-# TEKSI Functionnality roadmap
+# TEKSI Functionnality Roadmap
 
 See the roadmap in the roadmap table :
 https://github.com/orgs/teksi/projects/2/views/4
