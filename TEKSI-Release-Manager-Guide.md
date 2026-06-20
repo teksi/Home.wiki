@@ -48,7 +48,7 @@ After the release a call for packaging is issued.
 
 Every Major release (starting 2025.0) is a long-term-release (LTR) that is maintained until the next long-term-release occurs.
 
-<img width="1094" height="399" alt="grafik" src="https://github.com/user-attachments/assets/7058a579-5a1c-43d7-a195-7967fe2a7218" />
+<img width="1094" alt="release map steps" src="https://github.com/user-attachments/assets/7058a579-5a1c-43d7-a195-7967fe2a7218" />
 
 ## Development phase
 
