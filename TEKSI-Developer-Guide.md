@@ -99,7 +99,7 @@ What happens if the OID prefix in `tww_sys.oid_prefixes` is changed and data alr
 * If the existing data already uses the new OID prefix, the sequences must be updated. TWW does this automatically after saving the new OID prefix.
 * If the existing data does not use the new OID prefix, the sequences must be reset so that the counter starts at 0 again with the new prefix. TWW does not perform this reset automatically.
 
-To do: A function will be programmed to manually trigger the sequence reset.
+[To do: A function will be programmed to manually trigger the sequence reset.](https://github.com/teksi/wastewater/issues/1051)
 
 
 #### Custom fields
