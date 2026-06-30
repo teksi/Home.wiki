@@ -1,0 +1,59 @@
+Time: 13:30 - 15:00
+Place: Online
+
+**Coordination:**
+* Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
+
+**Invited:**
+* Urs Kaufmann (Holinger Thun) (UK),
+* Stefan Burckhardt (SB), 
+* Lukas Wiss (geowerkstatt) (LW), 
+* Sandro Gassmann (geopoint lütolf AG) (SG),
+* Timothée Produit (Alpnetsystem SA (ig-group)) (TP), 
+* Jean-Pierre Dupuy (Morges) (JD), 
+* Marion Nappez (GeoConseils SA) (MN)
+
+**Excused :**
+
+## 🤝 Organisation
+
+* [Major Release 2026.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1) - we need your help for testing after Feature freeze
+* [TEKSI Release Manager Guide](https://github.com/teksi/Home/wiki/TEKSI-Release-Manager-Guide)
+ 
+## 🗓️ Agenda
+
+* Next meeting [October 6th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-10-06-(Technical-Group))
+
+
+## ✈️ Projects
+
+### Documentation
+
+* Restructuring the documentation - simpler and clearer: https://github.com/teksi/wastewater/issues/1014
+* Versionized Documentation: * https://github.com/teksi/wastewater/pull/1010
+* [TMMT Documentation Installation](https://github.com/teksi/TMMT/issues/49) - how to adapt
+
+
+## 🚧 Technical discussion
+
+### QGIS 4 Readiness
+* New release of plugins: to test if they still work with TWW - [work needed for QGIS4 / qt6](https://github.com/teksi/wastewater/issues/429)
+
+Linking relation editor:
+<img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
+
+Document Management System:
+<img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
+
+* [#1045](https://github.com/teksi/wastewater/issues/1045) What's next with "Select current path" and the lengthprofile-window (UK)
+
+## 🧙‍♂️ Demo
+New features TWW
+
+* xxx
+
+New features QGIS 4.2
+
+* xxx
+
+## 📫 Diverse
