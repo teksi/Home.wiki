@@ -4,16 +4,16 @@ Place: Online
 **Coordination:**
 * Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-**Invited:**
+**Present:**
 * Urs Kaufmann (Holinger Thun) (UK),
 * Stefan Burckhardt (SB), 
 * Lukas Wiss (geowerkstatt) (LW), 
 * Sandro Gassmann (geopoint lütolf AG) (SG),
-* Timothée Produit (Alpnetsystem SA (ig-group)) (TP), 
 * Jean-Pierre Dupuy (Morges) (JD), 
 * Marion Nappez (GeoConseils SA) (MN)
 
 **Excused :**
+* Timothée Produit (Alpnetsystem SA (ig-group)) (TP), 
 
 ## 🤝 Organisation
 
@@ -45,13 +45,12 @@ Linking relation editor:
 Document Management System:
 <img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
 
-[#1045](https://github.com/teksi/wastewater/issues/1045) What's next with "Select current path" and the lengthprofile-window (UK)
+* [#1045](https://github.com/teksi/wastewater/issues/1045) What's next with "Select current path" and the lengthprofile-window (UK)
 
 ## 🧙‍♂️ Demo
 New features TWW
 
-* Reach point labeling has rules configuration: https://github.com/teksi/wastewater/issues/1030
-See https://teksi.github.io/wastewater/latest/en/admin-guide/db-label-customisation/index.html
+* Reach point labeling has rules configuration: https://github.com/teksi/wastewater/issues/1030. Documentation see https://teksi.github.io/wastewater/latest/en/admin-guide/db-label-customisation/index.html
 
 New features QGIS 4.0
 
