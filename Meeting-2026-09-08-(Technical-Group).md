@@ -38,6 +38,7 @@ Place: Online
 
 ### QGIS 4 Readiness
 * New release of plugins: to test if they still work with TWW - [work needed for QGIS4 / qt6](https://github.com/teksi/wastewater/issues/429)
+* Adaptions to QGIS Plugin Website: https://blog.qgis.org/2026/07/06/coming-soon-qgis-plugins-website-v4-0-0/
 
 Linking relation editor:
 <img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
@@ -48,7 +49,7 @@ Document Management System:
 * [#1045](https://github.com/teksi/wastewater/issues/1045) What's next with "Select current path" and the lengthprofile-window (UK)
 
 ## 🧙‍♂️ Demo
-New features TWW
+New features TWW : See Release 2026.0 notes
 
 * xxx
 
