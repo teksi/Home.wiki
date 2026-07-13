@@ -161,13 +161,37 @@ If a module needs to support a language, the class and attribute names, the valu
 ### Overview of translation progress
 
 
-| Module |           | German | French  | Italian | English | 
-|--------|-----------|--------|---------|---------|---------|
-| TWW    | Classes   |        |         |         |         |
-| TWW    | Attributes|        |         |         |         |
-| TWW    | Values    |        |         |         |         |
-| TWW    | Project   |        |         |         |         |
-| TWW    | Plugin    |        |         |         |         |
-| qwat   |        |        |         |         |         |
-| TDW    |        |        |         |         |         |
-
+| Module |                   | German | French  | Italian | English | Remark                                               | 
+|--------|-------------------|--------|---------|---------|---------|------------------------------------------------------|
+| TWW    | Classes           | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
+|        | Attributes        | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
+|        | Values            | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
+|        | Project           |  95 %  |  95 %   |         | 100 %   |                 |
+|        | Plugin            |  95 %  |  95 %   |         | 100 %   |                 |
+|        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
+| qwat   | Classes           |        | 100 %   |         |         |                 |
+|        | Attributes        |        | 100 %   |         |         |                 |
+|        | Values            |        | 100 %   |         |         |                 |
+|        | Project           |        | 100 %   |         |         |                 |
+|        | no Plugin         |        |         |         |         |                 |
+|        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
+| TDH    | Classes           | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
+|        | Attributes        | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
+|        | Values            | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
+|        | Project           |  10 %  | 100 %   |         | 100 %   |                 |
+|        | no Plugin         | -      | -       | -       | -       |                 |
+|        | Documentation     |  0 %  |  10 %   |         | 100 %   |                 |
+| Protection tube | Classes  | 100 %  | 100 %   |         | 100 %   |                 |
+|        | Attributes        | 100 %  | 100 %   |         | 100 %   |                 |
+|        | Values            | 100 %  | 100 %   |         | 100 %   |                 |
+|        | Project           |  10 %  | 100 %   |         | 100 %   |                 |
+|        | no Plugin         | -      | -       | -       | -       |                 |
+|        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
+| Remote control cable | Classes   | 100 %  | 100 %   |         | 100 %   |                 |
+|        | Attributes        | 100 %  | 100 %   |         | 100 %   |                 |
+|        | Values            | 100 %  | 100 %   |         | 100 %   |                 |
+|        | Project           |  10 %  | 100 %   |         | 100 %   |                 |
+|        | no Plugin         | -      | -       | -       | -       |                 |
+|        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
+| TMMT   | Plugin            | 100 %  | 0 %   |         | 0 %   | Translations need discussion if really needed  |
+|        | Documentation     | 100 %  | 0 %   |         | 0 %   | No translation to other languages planned yet |
