@@ -156,4 +156,4 @@ TEKSI Modules are (planned to be) based on an official data of the corresponding
 * TEKSI Protection tube: [SIA 405 Protection tube Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: German, French, English (by TEKSI)
 * TEKSI remote control cable: [SIA 405 remote control cable Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: German, French, English (by TEKSI)
 
-If a module needs to support a language, the class and attribute names, the value lists and all the descriptions of class, attribute and values have to be translated into that language. This is also the basis for a glossary import into Transifex.
+If a module needs to support a language, the class and attribute names, the value lists and all the descriptions of class, attribute and values have to be translated into that language. This is also the basis for [a glossary import into Transifex](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide#how-to-import-a-glossary-in-transifex).
