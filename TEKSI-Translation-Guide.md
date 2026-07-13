@@ -205,7 +205,7 @@ This is also the basis for [a glossary import into Transifex](https://github.com
 |        | Documentation     |  95 %  |  95 %   |         | xx %     | 100 %   |                 |
 | TMMT   | Plugin            | 100 %  | 0 %     |         | 0 %      | 0 %     | Translations need discussion if really needed  |
 |        | Documentation     | 100 %  | 0 %     |         | 0 %      | 0 %     | No translation to other languages planned yet |
-
+| Module |                   | German | French  | Italian | Romanian | English | Remark                                               | 
 
 ### Adding a new language into the data model
 
