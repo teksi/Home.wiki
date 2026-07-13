@@ -1,10 +1,10 @@
 # General
 
 It is possible to contribute to TEKSI modules translations :
-* Documentation
-* QGIS .qgs projects (Forms)
+* [Documentation](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide#translating-the-documentation)
+* [QGIS .qgs projects (Forms)](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide#qgis-qgs-projects-forms)
 * Plugin (Interface)
-* Data model
+* [Data model](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide#translating-the-data-model)
 
 ## Join the TEKSI organisation on Transifex
 
@@ -156,7 +156,17 @@ TEKSI Modules are (planned to be) based on an official data of the corresponding
 * TEKSI Protection tube: [SIA 405 Protection tube Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: German, French, English (by TEKSI)
 * TEKSI remote control cable: [SIA 405 remote control cable Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: German, French, English (by TEKSI)
 
-If a module needs to support a language, the class and attribute names, the value lists and all the descriptions of class, attribute and values have to be translated into that language. This is also the basis for [a glossary import into Transifex](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide#how-to-import-a-glossary-in-transifex).
+If a module needs to support a language, the class and attribute names, the value lists and all the descriptions of class, attribute and values have to be translated into that language.
+
+The txx_sys schema will then include the language translations into the 3 following tables:
+  - dictionary_od_field (attributes)
+  - dictionary_od_table (classes)
+  - dictionary_od_values (values)
+
+<img width="392" height="124" alt="grafik" src="https://github.com/user-attachments/assets/3d48ce08-6f67-4044-8ff6-747af0dd2ced" />
+
+
+This is also the basis for [a glossary import into Transifex](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide#how-to-import-a-glossary-in-transifex).
 
 ### Overview of translation progress
 
@@ -195,3 +205,25 @@ If a module needs to support a language, the class and attribute names, the valu
 |        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
 | TMMT   | Plugin            | 100 %  | 0 %   |         | 0 %   | Translations need discussion if really needed  |
 |        | Documentation     | 100 %  | 0 %   |         | 0 %   | No translation to other languages planned yet |
+
+
+### Adding a new language into the data model
+
+The following tables have to be adapted:
+
+txx_sys schema:
+  - dictionary_od_field (attributes)
+  - dictionary_od_table (classes)
+  - dictionary_od_values (values)
+
+Adding extra attributes _newlanguage for all language specific attributes in these three tables
+
+<img width="612" height="725" alt="grafik" src="https://github.com/user-attachments/assets/6cea5ca9-5f4b-409b-8d2c-e6804c878e65" />
+
+
+txx_vl schema:
+  - value_list_base (the base class that is inherited from all vl_* classes)
+
+Adding extra attributes _newlanguage for all language specific attributes
+
+<img width="502" height="789" alt="grafik" src="https://github.com/user-attachments/assets/a204f444-3538-4914-ba69-786e488326a6" />
