@@ -4,6 +4,7 @@ It is possible to contribute to TEKSI modules translations :
 * Documentation
 * QGIS .qgs projects (Forms)
 * Plugin (Interface)
+* Data model
 
 ## Join the TEKSI organisation on Transifex
 
@@ -143,3 +144,16 @@ Transifex does not allow two nouns, adjective or adverb to be defined twice at l
 
 ![image](https://github.com/user-attachments/assets/0dd2909b-6206-40d4-9d4b-cb76c97d87e1)
 
+
+## Translating the data model
+
+TEKSI Modules are (planned to be) based on an official data of the corresponding technical organisation
+
+* TEKSI Wastewater & GEP: [VSA-DSS Release 2020.1](https://www.vsa.ch/models/2020_1) of the Association of Swiss Sewage and Water Protection Experts ( Verband Schweizer Abwasser- und Gewesserschutzfachleute) (VSA). Available translations: German, French, Italian (partly), English (by TEKSI)
+* qwat: [SIA 405 water Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: French (partly - qwat is close, but not totally based on SIA405 Water).
+* TEKSI District Heating: [SIA 405 Heat Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: German, French, English (by TEKSI, constructive part of data model)
+* TEKSI District Heating: [SIA 405 Heat Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: German, French, English (by TEKSI, constructive part of data model)
+* TEKSI Protection tube: [SIA 405 Protection tube Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: German, French, English (by TEKSI)
+* TEKSI remote control cable: [SIA 405 remote control cable Release 2015](https://405.sia.ch/models/2015/) of the Swiss society of engineers and architects (SIA). Available translations: German, French, English (by TEKSI)
+
+If a module needs to support a language, the class and attribute names, the value lists and all the descriptions of class, attribute and values have to be translated into that language. This is also the basis for a glossary import into Transifex.
