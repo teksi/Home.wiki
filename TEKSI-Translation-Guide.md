@@ -170,38 +170,39 @@ This is also the basis for [a glossary import into Transifex](https://github.com
 
 ### Overview of translation progress
 
+Percentage or translated / total 
 
 | Module |                   | German | French  | Italian | Romanian | English | Remark                                               | 
 |--------|-------------------|--------|---------|---------|----------|---------|------------------------------------------------------|
-| TWW    | Classes           | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
-|        | Attributes        | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
-|        | Values            | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
-|        | Project           |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
-|        | Plugin            |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
-|        | Documentation     |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
-| qwat   | Classes           |        | 100 %   |         | xx %     |         |                 |
-|        | Attributes        |        | 100 %   |         | xx %     |         |                 |
-|        | Values            |        | 100 %   |         | xx %     |         |                 |
-|        | Project           |        | 100 %   |         | xx %     |         |                 |
+| TWW    | Classes           | 100 %  | 100 %   | 86/93   | 51/93    | 100 %   | some descriptions missing in English                 |
+|        | Attributes        | 100 %  | 100 %   | 663/860 | 765/860  | 100 %   | some descriptions missing in English                 |
+|        | Values            | 100 %  | 100 %   | 1462/1762   | 1278/1762    | 100 %   | some descriptions missing in English                 |
+|        | Project           |  95 %  |  95 %   | 0 %     | 0 %      | 100 %   |                 |
+|        | Plugin            |  95 %  |  95 %   | 0 %     | 0 %      | 100 %   |                 |
+|        | Documentation     |  95 %  |  95 %   | 0 %     | 0 %      | 100 %   |                 |
+| qwat   | Classes           | xx %   | 100 %   | xx %    | xx %     |         | qwat will not be translated in any languages - waiting for TDW (TEKSI Drinking water) |
+|        | Attributes        | xx %   | 100 %   | xx %    | xx %     |         |                 |
+|        | Values            | xx %   | 100 %   | xx %    | xx %     |         |                 |
+|        | Project           | xx %   | 100 %   | 0 %     | xx %     |         |                 |
 |        | no Plugin         | -      |-        | -       | -        |         |                 |
 |        | Documentation     |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
-| TDH    | Classes           | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
-|        | Attributes        | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
-|        | Values            | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
-|        | Project           |  10 %  | 100 %   |         | xx %     | 100 %   |                 |
+| TDH    | Classes           | 100 %  | 100 %   | xx %    | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Attributes        | 100 %  | 100 %   | xx %    | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Values            | 100 %  | 100 %   | xx %    | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Project           |  10 %  | 100 %   | 0 %     | xx %     | 100 %   |                 |
 |        | no Plugin         | -      | -       | -       | -        | -       |                 |
 |        | Documentation     |  0 %   |  10 %   |         | xx %     | 100 %   |                 |
-| Protection tube | Classes  | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
-|        | Attributes        | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
+| Protection tube | Classes  | 100 %  | 100 %   | 0/1     | 0/1      | 100 %   |                 |
+|        | Attributes        | 100 %  | 100 %   | 0/18    | 0/18     | 100 %   |                 |
 |        | Values            | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
-|        | Project           |  10 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | Project           |  10 %  | 100 %   | 0 %     | xx %     | 100 %   |                 |
 |        | no Plugin         | -      | -       | -       | -        |-        |                 |
-|        | Documentation     |  95 %  |  95 %   |         | 0 %     | 100 %   |                 |
-| Remote control cable | Classes   | 100 %  | 100 %   |         | 0 %     | 100 %   |                 |
-|        | Attributes        | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | Documentation     |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
+| Remote control cable | Classes   | 100 %  | 100 %   | 0/2        | 0/2     | 100 %   |                 |
+|        | Attributes        | 100 %  | 100 %   | 0/39    | 0/39     | 100 %   |                 |
 |        | Values            | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
-|        | Project           |  10 %  | 100 %   |         | xx %     | 100 %   |                 |
-|        | no Plugin         | -      | -       | -       | -        |         |                 |
+|        | Project           |  10 %  | 100 %   | 0 %     | xx %     | 100 %   |                 |
+|        | no Plugin         | -      | -       | -       | -        | -       |                 |
 |        | Documentation     |  95 %  |  95 %   |         | xx %     | 100 %   |                 |
 | TMMT   | Plugin            | 100 %  | 0 %     |         | 0 %      | 0 %     | Translations need discussion if really needed  |
 |        | Documentation     | 100 %  | 0 %     |         | 0 %      | 0 %     | No translation to other languages planned yet |
