@@ -1,1 +1,1 @@
-[Back to the Meetings Section](https://github.com/teksi/Home/wiki/meetings)
+[Back to the TEKSI Overview](https://github.com/teksi)
