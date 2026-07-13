@@ -171,40 +171,40 @@ This is also the basis for [a glossary import into Transifex](https://github.com
 ### Overview of translation progress
 
 
-| Module |                   | German | French  | Italian | English | Remark                                               | 
-|--------|-------------------|--------|---------|---------|---------|------------------------------------------------------|
-| TWW    | Classes           | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
-|        | Attributes        | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
-|        | Values            | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
-|        | Project           |  95 %  |  95 %   |         | 100 %   |                 |
-|        | Plugin            |  95 %  |  95 %   |         | 100 %   |                 |
-|        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
-| qwat   | Classes           |        | 100 %   |         |         |                 |
-|        | Attributes        |        | 100 %   |         |         |                 |
-|        | Values            |        | 100 %   |         |         |                 |
-|        | Project           |        | 100 %   |         |         |                 |
-|        | no Plugin         |        |         |         |         |                 |
-|        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
-| TDH    | Classes           | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
-|        | Attributes        | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
-|        | Values            | 100 %  | 100 %   |         | 100 %   | some descriptions missing in English                 |
-|        | Project           |  10 %  | 100 %   |         | 100 %   |                 |
-|        | no Plugin         | -      | -       | -       | -       |                 |
-|        | Documentation     |  0 %  |  10 %   |         | 100 %   |                 |
-| Protection tube | Classes  | 100 %  | 100 %   |         | 100 %   |                 |
-|        | Attributes        | 100 %  | 100 %   |         | 100 %   |                 |
-|        | Values            | 100 %  | 100 %   |         | 100 %   |                 |
-|        | Project           |  10 %  | 100 %   |         | 100 %   |                 |
-|        | no Plugin         | -      | -       | -       | -       |                 |
-|        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
-| Remote control cable | Classes   | 100 %  | 100 %   |         | 100 %   |                 |
-|        | Attributes        | 100 %  | 100 %   |         | 100 %   |                 |
-|        | Values            | 100 %  | 100 %   |         | 100 %   |                 |
-|        | Project           |  10 %  | 100 %   |         | 100 %   |                 |
-|        | no Plugin         | -      | -       | -       | -       |                 |
-|        | Documentation     |  95 %  |  95 %   |         | 100 %   |                 |
-| TMMT   | Plugin            | 100 %  | 0 %   |         | 0 %   | Translations need discussion if really needed  |
-|        | Documentation     | 100 %  | 0 %   |         | 0 %   | No translation to other languages planned yet |
+| Module |                   | German | French  | Italian | Romanian | English | Remark                                               | 
+|--------|-------------------|--------|---------|---------|----------|---------|------------------------------------------------------|
+| TWW    | Classes           | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Attributes        | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Values            | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Project           |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
+|        | Plugin            |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
+|        | Documentation     |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
+| qwat   | Classes           |        | 100 %   |         | xx %     |         |                 |
+|        | Attributes        |        | 100 %   |         | xx %     |         |                 |
+|        | Values            |        | 100 %   |         | xx %     |         |                 |
+|        | Project           |        | 100 %   |         | xx %     |         |                 |
+|        | no Plugin         | -      |-        | -       | -        |         |                 |
+|        | Documentation     |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
+| TDH    | Classes           | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Attributes        | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Values            | 100 %  | 100 %   |         | xx %     | 100 %   | some descriptions missing in English                 |
+|        | Project           |  10 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | no Plugin         | -      | -       | -       | -        | -       |                 |
+|        | Documentation     |  0 %   |  10 %   |         | xx %     | 100 %   |                 |
+| Protection tube | Classes  | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | Attributes        | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | Values            | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | Project           |  10 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | no Plugin         | -      | -       | -       | -        |-        |                 |
+|        | Documentation     |  95 %  |  95 %   |         | 0 %     | 100 %   |                 |
+| Remote control cable | Classes   | 100 %  | 100 %   |         | 0 %     | 100 %   |                 |
+|        | Attributes        | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | Values            | 100 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | Project           |  10 %  | 100 %   |         | xx %     | 100 %   |                 |
+|        | no Plugin         | -      | -       | -       | -        |         |                 |
+|        | Documentation     |  95 %  |  95 %   |         | xx %     | 100 %   |                 |
+| TMMT   | Plugin            | 100 %  | 0 %     |         | 0 %      | 0 %     | Translations need discussion if really needed  |
+|        | Documentation     | 100 %  | 0 %     |         | 0 %      | 0 %     | No translation to other languages planned yet |
 
 
 ### Adding a new language into the data model
