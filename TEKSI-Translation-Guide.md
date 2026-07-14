@@ -180,12 +180,12 @@ Percentage or translated / total
 |        | Project           |  95 %  |  95 %   | 0 %     | 0 %      | 100 %   |                 |
 |        | Plugin            |  95 %  |  95 %   | 0 %     | 0 %      | 100 %   |                 |
 |        | Documentation     |  95 %  |  95 %   | 0 %     | 0 %      | 100 %   |                 |
-| qwat   | Classes           | xx %   | 100 %   | xx %    | xx %     |         | qwat will not be translated in any languages - waiting for TDW (TEKSI Drinking water) |
-|        | Attributes        | xx %   | 100 %   | xx %    | xx %     |         |                 |
-|        | Values            | xx %   | 100 %   | xx %    | xx %     |         |                 |
-|        | Project           | xx %   | 100 %   | 0 %     | xx %     |         |                 |
+| qwat   | Classes           | xx %   | 100 %   | xx %    | xx %     | 100 %   | qwat will not be translated in any languages - waiting for TDW (TEKSI Drinking water) |
+|        | Attributes        | xx %   | 100 %   | xx %    | xx %     | 100 %   |                 |
+|        | Values            | xx %   | 100 %   | xx %    | xx %     | 100 %   |                 |
+|        | Project           | xx %   | 100 %   | 0 %     | xx %     | 100 %   |                 |
 |        | no Plugin         | -      |-        | -       | -        |         |                 |
-|        | Documentation     |  95 %  |  95 %   |         | 0 %      | 100 %   |                 |
+|        | Documentation     |  0 %  |  95 %   |         | 0 %      | 100 %   |                 |
 | TDH    | Classes           | 100 %  | 100 %   | xx %    | xx %     | 100 %   | some descriptions missing in English                 |
 |        | Attributes        | 100 %  | 100 %   | xx %    | xx %     | 100 %   | some descriptions missing in English                 |
 |        | Values            | 100 %  | 100 %   | xx %    | xx %     | 100 %   | some descriptions missing in English                 |
