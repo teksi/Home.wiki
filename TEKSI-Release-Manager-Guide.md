@@ -82,7 +82,7 @@ On major and minor release dates, the release branch is created and the release 
 
 _(not necessary for TEKSI: The packagers are notified that packaging can begin.)_
 
-Once the final releases are available the release can be announced and the website is updated accordingly.
+Once the final releases are available the release can be [announced](https://www.teksi.ch/teksi-assainissment-pgee-version-majeur-2026-0-1/) and the website is updated accordingly.
 
 ## Release schedule
 
