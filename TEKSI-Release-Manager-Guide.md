@@ -2,6 +2,11 @@
 
 We want TEKSI modules to be technically as similar and simple as possible to avoid extra maintenance and high development costs. This Guide is meant to list mandatory elements to deal with release management of TEKSI modules.
 
+## Roadmap
+
+[Check the Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported! This Roadmap is maintained by the Technical Group.
+
+
 ## ⚙️ Release management process
 We strongly rely on GitHub actions to ease the CI/CD process and provide to end users the most recent and quality builds for our modules.
 
@@ -157,8 +162,8 @@ You now have a new entry in your time line.
 
 <img width="1920"  alt="grafik" src="https://github.com/user-attachments/assets/a309bb7b-2665-4caa-9b94-859400bb7476" />
 
+You can use "[Release 2026.0](https://github.com/teksi/wastewater/issues/1019)" as template to see all details and how issues are linked. Later maybe a template for release issues could be created (similar to bugs etc.)
 
-## Roadmap
+Do this for every module that you plan a release.
 
-[Check the Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported!
 
