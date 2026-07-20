@@ -143,12 +143,20 @@ You now have a new entry in your time line.
 
 <img width="1920" alt="grafik" src="https://github.com/user-attachments/assets/3e021d0c-b536-4075-92da-0dca1df5d810" />
 
-8. Add four sub-issues with the same labels. Also add from / to dates
+8. Choose the + sign to add from / to dates
+
+<img width="1500" alt="grafik" src="https://github.com/user-attachments/assets/30fa4eba-4125-4f3b-ad71-80d29a4b7fe8" />
+
+
+9. Add four sub-issues with the same labels. Also add from / to dates
 
 * Development Phase
 * Feature Freeze 
 * Hard Freeze
 * Publishing
+
+<img width="1920"  alt="grafik" src="https://github.com/user-attachments/assets/a309bb7b-2665-4caa-9b94-859400bb7476" />
+
 
 ## Roadmap
 
