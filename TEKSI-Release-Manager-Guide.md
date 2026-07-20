@@ -2,7 +2,7 @@
 
 We want TEKSI modules to be technically as similar and simple as possible to avoid extra maintenance and high development costs. This Guide is meant to list mandatory elements to deal with release management of TEKSI modules.
 
-## Roadmap
+## 🗓️Roadmap
 
 [Check the Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported! This Roadmap is maintained by the Technical Group.
 
