@@ -72,7 +72,7 @@ With the project file you have to understand first what kind of different terms 
 ### Relational value (value_en)
 
 When translating it's important to know, where the word is coming from. In "more info" you find for every text the context. "`value_en`" has two contexts:
-1. it can be a **value_relation value**: **then it has to be translated to** `value_de` or `value_fr`:
+1. it can be a **value_relation value**: **then it has to be translated to** `value_de` or `value_fr` or `value_it`:
 
 ![image](https://github.com/user-attachments/assets/6760ef32-76e8-4c5f-ba28-1cdacac217d8)
 
@@ -80,7 +80,7 @@ green: table or view, field. blue: valuerelation value
 
 ![image](https://github.com/user-attachments/assets/ee765af0-a0e4-4162-ba51-bac638db9bef)
 
-Outcome: In the translated project, there will stand `value_de` /` value_fr` instead of `value_en` - you have your language.
+Outcome: In the translated project, there will stand `value_de` /` value_fr` /` value_it` instead of `value_en` - you have your language.
 
 2. It can by a **field alias** (name of the attribute of a table or of a view). All other fieldaliases should be translated, but **not field-aliases of value lists (Wertetabellen)**. Because if you do this, there will be two fields with `value_de` after the translation. The value relation goes to the field with name `value_de`. QGIS will take the first field with `value_de`. This is the field with the english values, but has alias `value_de`. Your value lists in the attributes form will be in English!
 
