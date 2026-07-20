@@ -126,19 +126,29 @@ _TO DO: Schedule 2026.2 Minor Release
 <img width="1920"  alt="grafik" src="https://github.com/user-attachments/assets/c9748d93-0cba-4d72-83e3-a2d8f9203032" />
 
 4. Choose a Blank issue
-<img width="1007"  alt="grafik" src="https://github.com/user-attachments/assets/31f6bfb8-c020-4653-9a76-9c1df15dd346" />
+<img width="600"  alt="grafik" src="https://github.com/user-attachments/assets/31f6bfb8-c020-4653-9a76-9c1df15dd346" />
 
 5. Add label, type and select the respective Milestone (if it does not exist yet, please add one first)
-<img width="1008"  alt="grafik" src="https://github.com/user-attachments/assets/99fd433f-6915-4a25-98b9-cadf7b799483" />
+<img width="600"  alt="grafik" src="https://github.com/user-attachments/assets/99fd433f-6915-4a25-98b9-cadf7b799483" />
 
-<img width="1002"  alt="grafik" src="https://github.com/user-attachments/assets/01debe50-1925-47cc-a9f4-c8b3dbdc06e7" />
-<img width="1006"  alt="grafik" src="https://github.com/user-attachments/assets/e6293a61-4c16-4b78-b4ba-dd3ad68c811f" />
+<img width="600"  alt="grafik" src="https://github.com/user-attachments/assets/01debe50-1925-47cc-a9f4-c8b3dbdc06e7" />
+
+<img width="600"  alt="grafik" src="https://github.com/user-attachments/assets/e6293a61-4c16-4b78-b4ba-dd3ad68c811f" />
+
 6. Click 'Create"
 
 You now have a new entry in your time line.
-7. Click on the newly created 
+
+7. Click on the newly created issue:
 
 <img width="1920" alt="grafik" src="https://github.com/user-attachments/assets/3e021d0c-b536-4075-92da-0dca1df5d810" />
+
+8. Add four sub-issues with the same labels. Also add from / to dates
+
+* Development Phase
+* Feature Freeze 
+* Hard Freeze
+* Publishing
 
 ## Roadmap
 
