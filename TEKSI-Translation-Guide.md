@@ -5,6 +5,7 @@ It is possible to contribute to TEKSI modules translations :
 * [QGIS .qgs projects (Forms)](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide#qgis-qgs-projects-forms)
 * Plugin (Interface)
 * [Data model](https://github.com/teksi/Home/wiki/TEKSI-Translation-Guide#translating-the-data-model)
+* Project Italian Translation
 
 ## Join the TEKSI organisation on Transifex
 
@@ -208,6 +209,10 @@ Percentage or translated / total
 |        | Documentation     | 100 %  | 0 %     |         | 0 %      | 0 %     | No translation to other languages planned yet |
 | Module |                   | German | French  | Italian | Romanian | English | Remark                                               | 
 
+
+### Efforts to translate modules into Italien
+* Currently there is a [project developed to translate TWW into Italien](https://github.com/teksi/wastewater/discussions/1091#discussioncomment-17702576)
+
 ### Adding a new language into the data model
 
 The following tables have to be adapted:
@@ -228,3 +233,6 @@ txx_vl schema:
 Adding extra attributes _newlanguage for all language specific attributes
 
 <img width="502" height="789" alt="grafik" src="https://github.com/user-attachments/assets/a204f444-3538-4914-ba69-786e488326a6" />
+
+
+There is an open discussion that suggest to eliminate duplicity of value_list translations (see https://github.com/teksi/wastewater/discussions/1086)
