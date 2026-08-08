@@ -29,3 +29,9 @@ Any merged pull request on the documentation will provided an updated version of
 
 ### Translation
 Scheduled and triggered GitHub actions are updating the translations strings.
+
+### Updating Ubuntu version
+Based on the release map the Ubuntu version is,adapted
+
+Sample: see https://github.com/teksi/wastewater/pull/989/changes
+
