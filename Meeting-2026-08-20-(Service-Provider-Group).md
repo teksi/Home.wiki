@@ -20,6 +20,7 @@ Place: Online & Lausanne
 * New structure of meetings is accepted and in use (organisation, agenda,...).
 * New person certification Newis is in planning, no other demands.
 * Web site modification has to be discussed / VA
+* Teksi release management : testing phase / VA
 
 ## 🗓️ Agenda
 * Next meeting 
