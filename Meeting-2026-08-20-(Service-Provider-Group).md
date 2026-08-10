@@ -38,6 +38,7 @@ Place: Online & Lausanne
 ## 🚧 Issues and functionalities Technical discussion
 _Technical issues related to Service providers_
 teksi/wastewater#1077
+Migration of project file to new releases #1000
 
 * Here should be proposed issues to be discussed by providers
 
