@@ -23,9 +23,10 @@ Place: Online & Lausanne
 * Teksi release management : testing phase / VA
 
 ## 🗓️ Agenda
-* Next meeting 
-  - Next events: QGIS international user conference 5/6.10.in Laax (with presentation TMMT) - register now to secure your ticket
+* Next meeting :
+* Event : QGIS international user conference 5/6.10.in Laax (with presentation TMMT) - register now to secure your ticket
     https://conference.qgis.org/
+* Event : TEKSI User day 27/11 in Lausanne - save the date : https://www.teksi.ch/teksi-atelier-national-novembre-27-2026/
 
 ## ✈️ Projects
 
