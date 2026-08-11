@@ -8,17 +8,23 @@ Every module has its own repository, which is provided from the template reposit
 
 Here is a list of the tools used for CI/CD.
 
+## GitHub Actions
+
+We use GitHub Actions to test and deploy new releases of TEKSI modules.
+
+### Typical workflows :
+
+* [Documentation builder](https://github.com/teksi/wastewater/blob/main/.github/workflows/docs-builder.yml) : Builds the documentation
+* [Plugin package](https://github.com/teksi/wastewater/blob/main/.github/workflows/plugin-package.yml)
+* [Datamodel builder](https://github.com/teksi/wastewater/blob/main/.github/workflows/datamodel-dumps-documentation.yml)
+
 ## Precommit
 
-Precommit is deployed on every repository as a github app. It requires a `.pre-commit-config.yaml` at the root of the repository.
+Precommit is deployed on every repository as a github app. It requires a `.pre-commit-config.yaml` at the root of the repository. It checks for linting and good python formating.
 
 ## Dependabot
 
 We use dependabot as dependency checker bot. Pull requests are opened every quarter automatically. The CI checks if it can be updated without introducing breaking changes.
-
-## GitHub Actions
-
-We use GitHub Actions to test and deploy new releases of TEKSI modules.
 
 ### Pull requests
 GitHub actions are running on every pull request to :
