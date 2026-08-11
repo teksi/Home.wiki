@@ -12,6 +12,10 @@ Here is a list of the tools used for CI/CD.
 
 Precommit is deployed on every repository as a github app. It requires a `.pre-commit-config.yaml` at the root of the repository.
 
+## Dependabot
+
+We use dependabot as dependency checker bot. Pull requests are opened every quarter automatically. The CI checks if it can be updated without introducing breaking changes.
+
 ## GitHub Actions
 
 We use GitHub Actions to test and deploy new releases of TEKSI modules.
