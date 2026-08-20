@@ -37,8 +37,8 @@ Place: Online & Lausanne
 
 ## 🚧 Issues and functionalities Technical discussion
 _Technical issues related to Service providers_
-* teksi/wastewater#1077
-* Migration of project file to new releases #1000
+* [teksi/wastewater#1077](https://github.com/teksi/wastewater/issues/1077)
+* [Migration of project file to new releases #1000](https://github.com/teksi/wastewater/issues/1000)
 * AW: [teksi/Home] Postgres / postgis upgrade (Discussion #141)
 
 
