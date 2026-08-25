@@ -1,4 +1,4 @@
-Time: 14:00 - 16:00
+Time: 10:00 - 12:00
 Place: Online & Lausanne
 
 **Coordination:**
