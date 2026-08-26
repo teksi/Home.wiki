@@ -2,7 +2,7 @@
 ### 2026
 * Board meeting December 12th, 2026, Nidau
 * Board meeting October 26th, 2026, online
-* [Service provider Group Meeting Octobre 29th, 14 - 16:00, Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-10-29-(Service-Provider-Group))
+* [Service provider Group Meeting Octobre 29th, 10 - 12:00 (new time), Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-10-29-(Service-Provider-Group))
 * Board meeting September 25th, 2026, online
 * [Technical Group Meeting September 8th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-09-08-(Technical-Group))
 * Board meeting with Secretaries, August 25th, 2026, Lausanne
