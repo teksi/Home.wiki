@@ -6,14 +6,13 @@
 * [Service provider Group Meeting Octobre 29th, 10 - 12:00 (new time), Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-10-29-(Service-Provider-Group))
 * Board meeting September 25th, 2026, online
 * [Technical Group Meeting September 8th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-09-08-(Technical-Group))
+
+## Past events (and protocols)
+### 2026
 * Board meeting with Secretaries, August 25th, 2026, Lausanne
 * [Service provider Group Meeting August 20th, 14 - 16:00, Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-08-20-(Service-Provider-Group))
 * Board meeting June 26th, 2026, online
 * [Technical Group Meeting June 30th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-06-30-(Technical-Group))
-
-## Past events (and protocols)
-
-### 2026
 * [Service provider Group Meeting May 28th, 14 - 16:00, Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-05-28-(Service-Provider-Group))
 * Board meeting May 26th, 2026, Lausanne
 * [Canceled][Technical Group Meeting May 12th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-05-12-(Technical-Group))
