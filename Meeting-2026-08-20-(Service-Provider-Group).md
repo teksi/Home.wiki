@@ -24,7 +24,7 @@ Place: Online & Lausanne
 * Teksi release management : testing phase -> Release manager (VA and Marion) are responsable for organisation of testing of releases. https://github.com/teksi/wastewater/issues/1125. Releases are here: https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap. The goal is to have a maximum of different version / testers. Presentation of workflow and inscription on next user day. Inscription via mail allready open!
 
 ## 🗓️ Agenda
-* Next meeting service providers : 29.10.2026 à 14h
+* Next meeting service providers : 29.10.2026 à 10 h (changed time!)
 * Event : QGIS international user conference 5/6.10.in Laax (with presentation TMMT -> Timothee) 
 * Event : TEKSI User day 27/11 in Lausanne - save the date : https://www.teksi.ch/teksi-atelier-national-novembre-27-2026/
 * Event : VSA: Echange des données de l’assainissement: https://vsa.ch/fr/%C3%89v%C3%A9nements/cours-specialiste-sur-lechange-de-donnees-de-lassainissement-urbain/
