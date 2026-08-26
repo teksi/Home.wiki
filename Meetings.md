@@ -1,6 +1,11 @@
 ## Planned
+
+### 2027
+* * [TEKSI General Assembly 2027, March 5th, 2025 in Neuchâtel - save the date](https://www.teksi.ch/assemblee-generale-2027/)
+
 ### 2026
 * Board meeting December 12th, 2026, Nidau
+* [TEKSI User Day 2026 November 27th, 2026 Lausanne](https://www.teksi.ch/teksi-atelier-national-novembre-27-2026/)
 * Board meeting October 26th, 2026, online
 * Board & Secretary meeting October 29th, 2026, 13:30 - 15:30, Lausanne
 * [Service provider Group Meeting Octobre 29th, 10 - 12:00 (new time), Lausanne and online](https://github.com/teksi/Home/wiki/Meeting-2026-10-29-(Service-Provider-Group))
