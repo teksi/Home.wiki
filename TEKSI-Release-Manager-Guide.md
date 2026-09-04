@@ -110,6 +110,8 @@ In the first four months after its release, a new LTR is also the current LR. In
 | Hard Freeze       | 14.08.2026  |                      |
 | Publishing        | 31.08.2026  | qwat delayed to 30.09.26 |
 
+For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/views/1
+
 ## Schedule 2026.2 Minor Release
 
 | Phase             | Date        | Comment              |
@@ -119,7 +121,7 @@ In the first four months after its release, a new LTR is also the current LR. In
 | Hard Freeze       | 13.11.2026  |                      |
 | Publishing        | 30.11.2026  |                      |
 
-For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/views/1
+For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/views/2
 
 _TO DO: This schedule is also available as [“iCalendar”](https://teksi.ch/schedule.ics).
 
