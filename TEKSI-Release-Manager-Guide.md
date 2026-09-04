@@ -118,7 +118,7 @@ For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/
 |-------------------|------------ |----------------------|
 | Development Phase | 01.09.2026  |                      |
 | Feature Freeze    | 30.10.2026  |                      |
-| Hard Freeze       | 13.11.2026  |                      |
+| Hard Freeze       | 12.11.2026  |                      |
 | Publishing        | 30.11.2026  |                      |
 
 For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/views/2
