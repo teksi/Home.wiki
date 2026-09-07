@@ -21,8 +21,8 @@ Place: Online
 
  
 ## 🗓️ Agenda
-
-* Next meeting [October 6th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-10-06-(Technical-Group))
+* October meeting will not take place due to the QGIS International User Conference in Laax.
+* Next meeting [November 17th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-11-17-(Technical-Group))
 
 
 ## ✈️ Projects
