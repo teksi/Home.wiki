@@ -18,15 +18,8 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 | 2028.2       | 30.09.2027 | Minor        | 4.8.14              |postgres 19               |postgis 3.7               |
 | 2029.0       | 30.11.2027 | Tech Preview | 4.12.4              |postgres 20               |postgis 3.8               |
 
-⚠️ **QGIS** [3.30] and newer break the digitize action for QGEP and TEKSI Wastewater!!!    
-
-⚠️ **QGIS** [3.34.8](https://www.qgis.org/de/site/forusers/download.html#) fix digitize action and is required for TEKSI wastewater.    
-
-⚠️ **postgres** version 12 will not be updated after end of 2024 and is no longer supported by TEKSI, please consider upgrading    
-⚠️ **postgres** version 13 will not be updated after end of 2025, please consider upgrading    
 ⚠️ **postgres** version 14 will not be updated after end of 2026, please consider upgrading    
-
-⚠️🔥 **postgis** A bug was found and now fixed, **please upgrade** at least to the latest minor (3.2.7, 3.3.6, 3.4.2)   
+⚠️ **postgres** version 15 will not be updated after end of 2027, please consider upgrading    
 
 # TEKSI Modules Support Policy
 
@@ -65,3 +58,14 @@ We want TEKSI modules to be technically as similar and simple as possible to avo
 | 2025.1       | 31.08.2025 | Minor        | 3.40.8              |postgres 16               |postgis 3.5               |
 | 2025.2       | 30.11.2025 | Minor        | 3.40.12             |postgres 17               |postgis 3.6               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
+
+## known issues with various old versions
+
+  
+⚠️ **QGIS** [3.30] and newer break the digitize action for QGEP and TEKSI Wastewater!!!    
+⚠️ **QGIS** [3.34.8](https://www.qgis.org/de/site/forusers/download.html#) fix digitize action and is required for TEKSI wastewater.    
+
+⚠️ **postgres** version 12 will not be updated after end of 2024 and is no longer supported by TEKSI, please consider upgrading    
+⚠️ **postgres** version 13 will not be updated after end of 2025, please consider upgrading    
+
+⚠️🔥 **postgis** A bug was found and now fixed, **please upgrade** at least to the latest minor (3.2.7, 3.3.6, 3.4.2) 
