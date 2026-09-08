@@ -14,7 +14,7 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 | 2027.2       | 30.09.2027 | Minor        | 4.2.14              |postgres 18               |postgis 3.6               |
 | 2028.0       | 30.11.2027 | Tech Preview | 4.8.4               |postgres 19               |postgis 3.7               |
 |--------------|------------|--------------|---------------------|--------------------------|--------------------------|
-| 2028.1       | 31.03.2027 | **Major**    | 4.8.8               |postgres 19               |postgis 3.7               |
+|**2028.1**       | **31.03.2027** | **Major**    | **4.8.8**               |**postgres 19**               |**postgis 3.7**               |
 | 2028.2       | 30.09.2027 | Minor        | 4.8.14              |postgres 19               |postgis 3.7               |
 | 2029.0       | 30.11.2027 | Tech Preview | 4.12.4              |postgres 20               |postgis 3.8               |
 
