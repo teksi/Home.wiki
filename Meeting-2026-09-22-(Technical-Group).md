@@ -51,9 +51,8 @@ Document Management System:
 
 
 ## 🧙‍♂️ Demo
-New features TWW : See Release 2026.1 notes
-
-* xxx
+New features TWW : See [Release 2026.1.0 notes](https://teksi.github.io/wastewater/latest/en/releases/2026.html)
+New features TMMT: See [Release 1.6.5 and 1.6.4 notes](https://github.com/teksi/TMMT/releases)
 
 New features QGIS 4.2
 
