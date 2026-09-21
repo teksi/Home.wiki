@@ -81,6 +81,8 @@ Document Management System:
 
 New features QGIS 4.2
 
-* xxx
+* [Feature: Move QGIS4 settings storage location with automated migration from QGIS3](https://qgis.org/project/visual-changelogs/visualchangelog42/#feature-move-qgis4-settings-storage-location-with-automated-migration-from-qgis3)
+* [Feature: Geospatial PDF layer management enhancement](https://qgis.org/project/visual-changelogs/visualchangelog42/#feature-geospatial-pdf-layer-management-enhancement) - Background information see https://en.wikipedia.org/wiki/Geospatial_PDF
+* [Demo of using Geospatial pdf ](https://kaltura.uconn.edu/media/Importing+a+Georeferenced+PDF+Map+into+Avenza+Maps/1_o3ogrjou/167917321?st=185) 
 
 ## 📫 Diverse
