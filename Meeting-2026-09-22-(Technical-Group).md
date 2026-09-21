@@ -17,7 +17,8 @@ Place: Online
 
 ## 🤝 Organisation
 
-New Releases
+New Releases:
+
 TWW: 
 * [TWW Minor Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1?filterQuery=milestone%3A%22TEKSI+Wastewater+2027.0%22) (new naming), 30. November 2026
 
