@@ -70,9 +70,9 @@ Linking relation editor:
 
 Document Management System:
 <img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
+* Who will launch the process to make the QGIS 4 ready?
 
-* [#1045](https://github.com/teksi/wastewater/issues/1045) What's next with "Select current path" and the lengthprofile-window (UK)
-* [other labeled Technical Group](https://github.com/teksi/wastewater/issues?q=state%3Aopen%20label%3A%22technical_group%22)
+* [other labeled Technical Group](https://github.com/teksi/wastewater/issues?q=state%3Aopen%20label%3A%22technical_group%22) - anything new?
 
 
 ## 🧙‍♂️ Demo
@@ -84,6 +84,8 @@ New features QGIS 4.2
 * [Feature: Move QGIS4 settings storage location with automated migration from QGIS3](https://qgis.org/project/visual-changelogs/visualchangelog42/#feature-move-qgis4-settings-storage-location-with-automated-migration-from-qgis3)
 * [Feature: Geospatial PDF layer management enhancement](https://qgis.org/project/visual-changelogs/visualchangelog42/#feature-geospatial-pdf-layer-management-enhancement) - Background information see https://en.wikipedia.org/wiki/Geospatial_PDF
 * [Video Creating Georeference pdf with QGIS](https://kaltura.uconn.edu/media/Creating+a+Georeferenced+PDF+with+QGIS/1_vgvm50wr/167917321)
-* [Video / Demo of using Geospatial pdf ](https://kaltura.uconn.edu/media/Importing+a+Georeferenced+PDF+Map+into+Avenza+Maps/1_o3ogrjou/167917321?st=185) 
+* [Video / Demo of using Geospatial pdf ](https://kaltura.uconn.edu/media/Importing+a+Georeferenced+PDF+Map+into+Avenza+Maps/1_o3ogrjou/167917321?st=185)
+* What do you like best? Features helpful for TEKSI?
 
 ## 📫 Diverse
+* Add your topic
