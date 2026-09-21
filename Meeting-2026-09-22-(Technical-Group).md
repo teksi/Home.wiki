@@ -46,6 +46,21 @@ qwat:
 
 ## 🚧 Technical discussion
 
+### New TWW Length Profile
+* Re-integrate the length profile functionality into TEKSI Wastewater based on new native QGIS length profile functionality ([#344](https://github.com/teksi/wastewater/issues/344))
+
+`In QGEP the length profile is relying on several small python libraries to generate an illustration of a profile. It was one of the first, but very relevant functionalities of QGEP, and made it a unique selling argument for this module, as most other GIS Systems did not provide this tool.`
+
+`It was a simple visual length profile that allowed visual inspection of the data to check on missing information such as input / output levels and width of the canalization.`
+`But there were also many limitations as e.g. manholes were not displayed with their real diameter. Other major limitations were the lack of printing tools and export formats in order to exploit it further (for example with CAD tools).`
+
+`However, in the meantime, QGIS developed its own [Elevation profile view](https://docs.qgis.org/3.44/en/docs/user_manual/map_views/elevation_profile.html) directly integrated in QGIS (since QGIS 3.40). It works in a very similar way as our current profile tool. The idea to is to base future developments on this QGIS functionality (in order to develop a separate tool), with the following advantages:`
+`•	Common development for every QGIS users and TEKSI users `
+`•	Strong community effort for maintenance`
+`•	Availability on other modules (for example heating, drinking water, ...)`
+
+* Discuss Requirements Document (SB)
+
 ### QGIS 4 Readiness
 * New release of plugins: to test if they still work with TWW - [work needed for QGIS4 / qt6](https://github.com/teksi/wastewater/issues/429)
 * Adaptions to QGIS Plugin Website: https://blog.qgis.org/2026/07/06/coming-soon-qgis-plugins-website-v4-0-0/
