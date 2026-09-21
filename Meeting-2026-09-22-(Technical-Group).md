@@ -17,7 +17,11 @@ Place: Online
 
 ## 🤝 Organisation
 
-* New Releases [Minor Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1) and Major Release 2027.1 (new naming)
+* New Releases [Minor Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1?filterQuery=milestone%3A%22TEKSI+Wastewater+2027.0%22) (new naming)
+
+<img width="1920" height="562" alt="grafik" src="https://github.com/user-attachments/assets/7d671d63-2029-42ea-afc4-c6274ad86f36" />
+
+* and Major Release 2027.1 (new naming) - see [updated Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
 
  
 ## 🗓️ Agenda
