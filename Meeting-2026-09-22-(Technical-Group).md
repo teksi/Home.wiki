@@ -17,7 +17,7 @@ Place: Online
 
 ## 🤝 Organisation
 
-* New Releases [Major Release 2026.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1) and Minor Release 2026.1
+* New Releases [Minor Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1) and Major Release 2027.1 (new naming)
 
  
 ## 🗓️ Agenda
