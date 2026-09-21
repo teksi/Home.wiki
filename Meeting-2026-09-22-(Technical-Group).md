@@ -17,12 +17,17 @@ Place: Online
 
 ## 🤝 Organisation
 
-* New Releases [Minor Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1?filterQuery=milestone%3A%22TEKSI+Wastewater+2027.0%22) (new naming)
+New Releases
+TWW: 
+* [TWW Minor Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1?filterQuery=milestone%3A%22TEKSI+Wastewater+2027.0%22) (new naming), 30. November 2026
 
 <img width="1024" alt="Release 2027.0 Detail planning" src="https://github.com/user-attachments/assets/7d671d63-2029-42ea-afc4-c6274ad86f36" />
 
-* and Major Release 2027.1 (new naming) - see [updated Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
+* and **Major Release 2027.1** (new naming) - see [updated Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap), 31.3.2027
 
+qwat:
+* [qwat 1.5.0](https://github.com/qwat/QWAT/milestone/17) - delayed to begin of October 2026
+* [qwat 1.6.0](https://github.com/qwat/QWAT/milestone/19) - planned in parallel to TWW 2027.0, 30. November 2026
  
 ## 🗓️ Agenda
 * October meeting will not take place due to the QGIS International User Conference in Laax.
