@@ -78,10 +78,13 @@ We added new functionnalities on the TEKSI Repositories (for now only on the was
 * Adaptions to QGIS Plugin Website: https://blog.qgis.org/2026/07/06/coming-soon-qgis-plugins-website-v4-0-0/
 
 Linking relation editor:
+
 <img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
 
 Document Management System:
+
 <img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
+
 * Who will launch the process to make the QGIS 4 ready?
 
 * [other labeled Technical Group](https://github.com/teksi/wastewater/issues?q=state%3Aopen%20label%3A%22technical_group%22) - anything new?
