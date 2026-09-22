@@ -17,16 +17,23 @@ Place: Online
 
 ## 🤝 Organisation
 
-New Releases:
+### Defining clearer Missons for TEKSI specialized groups :
+Cahier des charges du groupe technique :
+https://docs.google.com/document/d/12Tro7mROEk7PzWu7FzESJCXJyVmiwtJAtVIZNX-iCJA/edit?usp=sharing
 
-TWW: 
+Pfilchtenheft der Technische Groupe :
+https://docs.google.com/document/d/18CaVKTepT2XWb8BiFeTMDFnWVQ_wJlorqL6SS2O0KaA/edit?usp=sharing
+
+### New Releases dates and schedule:
+
+Wastewater Module (TWW): 
 * [TWW Minor Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1?filterQuery=milestone%3A%22TEKSI+Wastewater+2027.0%22) (new naming), 30. November 2026
 
 <img width="1024" alt="Release 2027.0 Detail planning" src="https://github.com/user-attachments/assets/7d671d63-2029-42ea-afc4-c6274ad86f36" />
 
 * and **Major Release 2027.1** (new naming) - see [updated Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap), 31.3.2027
 
-qwat:
+Drinking Water Module (QWAT):
 * [qwat 1.5.0](https://github.com/qwat/QWAT/milestone/17) - delayed to begin of October 2026
 * [qwat 1.6.0](https://github.com/qwat/QWAT/milestone/19) - planned in parallel to TWW 2027.0, 30. November 2026
  
@@ -34,17 +41,7 @@ qwat:
 * October meeting will not take place due to the QGIS International User Conference in Laax.
 * Next meeting [November 17th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-11-17-(Technical-Group))
 
-
 ## ✈️ Projects
-
-### Documentation
-
-* Restructuring the documentation - simpler and clearer: https://github.com/teksi/wastewater/issues/1014
-* Versionized Documentation: * https://github.com/teksi/wastewater/pull/1010
-* [TMMT Documentation Installation](https://github.com/teksi/TMMT/issues/49) - how to adapt
-
-
-## 🚧 Technical discussion
 
 ### New TWW Length Profile
 * Re-integrate the length profile functionality into TEKSI Wastewater based on new native QGIS length profile functionality ([#344](https://github.com/teksi/wastewater/issues/344))
@@ -60,6 +57,21 @@ qwat:
 `•	Availability on other modules (for example heating, drinking water, ...)`
 
 * Discuss Requirements Document (SB)
+
+## 🚧 Technical discussion
+
+### GitHub / Testing and Pull requests
+
+We added new functionnalities on the TEKSI Repositories (for now only on the wastewater repository)
+* For Pull requests : https://github.com/teksi/wastewater/pull/1183
+* For Testing : https://github.com/teksi/wastewater/issues/new?template=testbook.md
+
+### Documentation
+
+* Restructuring the documentation - simpler and clearer: https://github.com/teksi/wastewater/issues/1014
+* Versionized Documentation: * https://github.com/teksi/wastewater/pull/1010
+* [TMMT Documentation Installation](https://github.com/teksi/TMMT/issues/49) - how to adapt
+
 
 ### QGIS 4 Readiness
 * New release of plugins: to test if they still work with TWW - [work needed for QGIS4 / qt6](https://github.com/teksi/wastewater/issues/429)
