@@ -41,6 +41,7 @@ Drinking Water Module (QWAT):
 * October meeting will not take place due to the QGIS International User Conference in Laax.
 * Next meeting [November 17th, 2026 13:30 - 15:00](https://github.com/teksi/Home/wiki/Meeting-2026-11-17-(Technical-Group))
 * TEKSI User Day [27. November 2026 in Lausanne](https://www.teksi.ch/teksi-atelier-national-novembre-27-2026/) - save the date! Mini Workshops planned (SB) - workshop leaders wanted (SB)
+* [TEKSI General Assembly 2027, March 5th, 2025 in Neuchâtel - save the date](https://www.teksi.ch/assemblee-generale-2027/)
 
 ## ✈️ Projects
 
