@@ -1,4 +1,4 @@
-# Essential TEKSI modules architecture
+# Essential TEKSI modules architecture concepts
 
 ## Prerequisites
  - Open Source
@@ -23,3 +23,5 @@
  - Stability
  - Scalability
  - 
+
+
