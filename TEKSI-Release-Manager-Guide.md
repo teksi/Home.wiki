@@ -44,9 +44,11 @@ Every **Minor** Releases are built to ensure the new functionalities integration
 
 Releases and development of TEKSI modules follow a timebased schedule ([roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)).
 
-    YYYY.0 versions are major release versions.
+    YYYY.0 versoins are Tech Preview.
+  
+    YYYY.1 versions are major release versions.
 
-    YYYY.1 and YYYY.2 are minor release versions.
+    YYYY.2 are minor release versions.
 
 A new release will happen every four months. 
 
@@ -112,7 +114,7 @@ In the first four months after its release, a new LTR is also the current LR. In
 
 For detailed schedule and progress see https://github.com/orgs/teksi/projects/7/views/1
 
-## Schedule 2026.2 Minor Release
+## Schedule 2027.0 Tech Preview Release
 
 | Phase             | Date        | Comment              |
 |-------------------|------------ |----------------------|
