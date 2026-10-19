@@ -5,6 +5,7 @@
 
 ### 2026
 * Board meeting December 12th, 2026, Nidau
+* [Technical Group Meeting December 8th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-12-08-(Technical-Group))
 * [TEKSI User Day 2026 November 27th, 2026 Lausanne](https://www.teksi.ch/teksi-atelier-national-novembre-27-2026/)
 * [Technical Group Meeting November 17th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-11-17-(Technical-Group))
 * Board meeting October 26th, 2026, online
