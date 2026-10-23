@@ -8,7 +8,7 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 |--------------|------------|--------------|-----------------|--------------------------|--------------------------|
 | [2026.0](https://github.com/teksi/wastewater/milestone/11)       | 31.03.2026 (delayed to 11.7.26) | **Major**    | 3.44.8              |postgres 17               |postgis 3.5               |
 | [2026.1 TWW](https://github.com/teksi/wastewater/milestone/13)/ [1.5 qwat](https://github.com/qwat/QWAT/milestone/17)       | 31.08.2026 (qwat delayed to 31.09.26)  | Minor        | 3.44.15             |postgres 17               |postgis 3.5               |
-| [2027.0 TWW](https://github.com/teksi/wastewater/milestone/14)/ [1.6 qwat](https://github.com/qwat/QWAT/milestone/18)         | 30.11.2026 | Tech Preview | 4.2.4               |postgres 18               |postgis 3.6               |
+| [2027.0 TWW](https://github.com/teksi/wastewater/milestone/14)/ [1.6 qwat](https://github.com/qwat/QWAT/milestone/19)         | 30.11.2026 | Tech Preview | 4.2.4               |postgres 18               |postgis 3.6               |
 |--------------|------------|--------------|-----------------|--------------------------|--------------------------|
 | **2027.1**       | **31.03.2027** | **Major**    | **4.2.8**               |**postgres 18**               |**postgis 3.6**               |
 | 2027.2       | 30.09.2027 | Minor        | 4.2.14              |postgres 18               |postgis 3.6               |
