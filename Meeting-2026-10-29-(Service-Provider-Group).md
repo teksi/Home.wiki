@@ -40,6 +40,8 @@ Place: Online & Lausanne
   - Define dates for first half of 2027 until User Day, Lausanne
  
 * TEKSI release 2027.0 and beyond - Release schedule 2027 and call for testers (VA)
+  - 
+
 * Projet TWW for VGEP / PGEEi (CM)
 
 * HELPDESK?
