@@ -43,10 +43,12 @@ Place: Online & Lausanne
   - [Roadmap Overview](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap): 3 Release per year: Major Rease in March, Minor Release in September, Tech Preview (in November)
   - Each release follows the following pattern: Development phase, Feature Freeze (about a month before), Hard Freeze (2 weeks before) - intense testing of pre-release, Publishing
   - Valentine will send out an invitation so Service providers can plan, on which release(s) they will invest testing time - ideal would be that each provider at least 1/2 day of testing one module (tww, qwat/tdh, tdh)
-  - and present this at the TEKSI User Day
-  
+  - and present this at the TEKSI User Day  
 
 * Projet TWW for VGEP / PGEEi (CM)
+  - Presentation of Cyril at [QGIS User Day 2026](https://www.qgis.ch/assets/pdf/2026/20260623_TEKSI_Praesentation_Seq_Datenimport.pdf)
+  - Introduction of TEKSI Hooks - 
+
 
 * HELPDESK?
 * Certification for TEKSI Service Providers - interest and schedule 2027. We have a growing number of members and would continue to have enough certified Service providers. What are the next steps to take to guarantee this?
