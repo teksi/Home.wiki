@@ -47,7 +47,7 @@ Place: Online & Lausanne
 
 * Projet TWW for VGEP / PGEEi (CM)
   - Presentation of Cyril at [QGIS User Day 2026](https://www.qgis.ch/assets/pdf/2026/20260623_TEKSI_Praesentation_Seq_Datenimport.pdf)
-  - Introduction of TEKSI Hooks - 
+  - Introduction of TEKSI Hooks - this allows to distinguish if the imported should be selected or not based on the defined rules in the Data Management concept.
 
 
 * HELPDESK?
