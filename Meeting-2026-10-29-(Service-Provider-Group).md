@@ -4,12 +4,14 @@ Place: Online & Lausanne
 **Coordination:**
 * Moritz Brennecke (MB)(Service Provider Group Secretary), Valentine Arrieta (VA), 
 
-**Invited:** 
+**Present:** 
 * Camille Blanchon (CB),
 * Lucie Nicolier (LN), 
 * Cyril Meder (CM), 
 * Arnaud Poncet-Montanges (AP), 
 * Stefan Burckhardt(SB), 
+
+**Excused:** 
 * Gérard Sollberger (GS)
 * Fanny Ruby (FR)
 
