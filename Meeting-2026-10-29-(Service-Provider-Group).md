@@ -29,12 +29,23 @@ Place: Online & Lausanne
 
 ## ✈️ Projects
 * The group sees a need to re-establish consent on how the new feature process is lived and which roles the different actors take. It is not the role of the service providers to "pay" for the project definition / requirements documents - this should be paid directly by the initiating users and these pre-investments can be reimbursed if a final crowdsourcing pays the whole development. But the service providers should be active in assuring that within their service contracts with the communities there is enough budget to launch specifications, as these will get benefits for everyone at the end, if the devlopment and implementation can be shared by several members afterwards.
-* TEKSI release 2027.0 and beyond - Release schedule 2027 and call for testers (VA)
+
 * TEKSI Training / Academy (CM / LN) - Feedback on first trainings - outlook 2027
+  - 6 participants (+ trainers), Yverdon and 5 particiants (1 trainer), Aarau
+  - a lot of engineers
+  - a lot of feedback on how to adapt the course content
+  - challenge that participants have different base knowledge aobut GEP, INTERLIS, Datamanagement, ...
+  - 
+ 
+
+
+* TEKSI release 2027.0 and beyond - Release schedule 2027 and call for testers (VA)
 * Projet TWW for VGEP / PGEEi (CM)
 
 * HELPDESK?
 * Certification for TEKSI Service Providers - interest and schedule 2027. We have a growing number of members and would continue to have enough certified Service providers. What are the next steps to take to guarantee this?
+
+## Validation of new feature requests
 
 
 ## 🚧 Issues and functionalities Technical discussion
