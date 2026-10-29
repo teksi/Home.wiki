@@ -52,16 +52,20 @@ Place: Online & Lausanne
 
 * Certification for TEKSI Service Providers - interest and schedule 2027. We have a growing number of members and would continue to have enough certified Service providers. What are the next steps to take to guarantee this?
  - The group validates the proposed tax for the future certifications. They cover the efforts for the involved organisations (except the board representative). Based on 4 hours per expert (preparation, certification meeting, ...). To be confirmed by the board.
- - Propose next date in March 2027
+ - Propose next dates in April, June / July and October 2027 so the dates can be announced at the User Day and the General Assembly
 
 * HELPDESK?
+  [ ] Stefan checks options with the potential new community tool that is evaluated: Hitobito
+  [ ] Lucie checks with Opengis, what kind of Helpdesk Ticketing system they use for qfield
+
 
 ## Validation of new feature requests
 
 
 ## 🚧 Issues and functionalities Technical discussion
-_Technical issues related to Service providers_ -> New label on github : Service_provider_group
-* ...
+_Technical issues related to Service providers_ 
+
+* New label on github : [TWW Service_provider_group](https://github.com/teksi/wastewater/issues?q=is%3Aissue+state%3Aopen+label%3Aservice_provider_group)
 
 
 ## 🧙‍♂️ Provider training
@@ -69,7 +73,6 @@ _Topics for next provider training_
 
 * Live installation of last TMMT version and installation of 2026.0 TWW Module Release
 * Training on how to use TMMT to do testing of a new fonctionality: Define some standard testing feedback schema
-
-
+-> will be done during the two Mini Workshops on the User Day 2027 in Lausanne (see [registration](https://www.teksi.ch/atelier-national-teksi-2026-27-11-2026-inscrivez-vous-des-maintenant/))
 
 [Last meeting](https://github.com/teksi/Home/wiki/Meeting-2026-08-20-(Service-Provider-Group))
