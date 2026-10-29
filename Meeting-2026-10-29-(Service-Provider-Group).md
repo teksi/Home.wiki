@@ -21,7 +21,7 @@ Place: Online & Lausanne
 
 ## 🗓️ Agenda
 * Next meeting service providers : xxx (define dates for 2027)
-* Event : QGIS international user conference 5/6.10.in Laax (with presentation TMMT -> Timothee) and other feedbacks (who has participated)?
+* Event : QGIS international user conference 5/6.10.in Laax ([with presentation TMMT -> Timothee](https://talks.osgeo.org/qgis-uc2026/talk/3EPTPQ/)) and other feedbacks (who has participated)?
 * Event: TEKSI User Day 27. November 2026 in Lausanne - [register now!](https://www.teksi.ch/atelier-national-teksi-2026-27-11-2026-inscrivez-vous-des-maintenant/)
 * Event : TEKSI General Assembly 5.3.2027 in Neuchâtel - [save the date!](https://www.teksi.ch/assemblee-generale-2027/) 
 
