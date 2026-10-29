@@ -49,9 +49,8 @@ Place: Online & Lausanne
   - Presentation of Cyril at [QGIS User Day 2026](https://www.qgis.ch/assets/pdf/2026/20260623_TEKSI_Praesentation_Seq_Datenimport.pdf)
   - Introduction of TEKSI Hooks - this allows to distinguish if the imported should be selected or not based on the defined rules in the Data Management concept.
 
-
-* HELPDESK?
 * Certification for TEKSI Service Providers - interest and schedule 2027. We have a growing number of members and would continue to have enough certified Service providers. What are the next steps to take to guarantee this?
+* HELPDESK?
 
 ## Validation of new feature requests
 
