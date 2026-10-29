@@ -36,6 +36,7 @@ Place: Online & Lausanne
   - a lot of feedback on how to adapt the course content
   - challenge that participants have different base knowledge aobut GEP, INTERLIS, Datamanagement, ...
   - Do we have to define the pre-requisits or options which courses we suggest to follow this
+  - Suggestion: 2 courses par languges par année en 2027
  
 * TEKSI release 2027.0 and beyond - Release schedule 2027 and call for testers (VA)
 * Projet TWW for VGEP / PGEEi (CM)
