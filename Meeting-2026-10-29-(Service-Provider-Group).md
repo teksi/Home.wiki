@@ -35,8 +35,9 @@ Place: Online & Lausanne
   - a lot of engineers
   - a lot of feedback on how to adapt the course content
   - challenge that participants have different base knowledge aobut GEP, INTERLIS, Datamanagement, ...
-  - Do we have to define the pre-requisits or options which courses we suggest to follow this
+  - Do we have to define the pre-requisits or options which courses we suggest to follow this? Overview of existing courses and modules of VSA, QGIS, etc.
   - Suggestion: 2 courses par languges par année en 2027
+  - Define dates for first half of 2027 until User Day, Lausanne
  
 * TEKSI release 2027.0 and beyond - Release schedule 2027 and call for testers (VA)
 * Projet TWW for VGEP / PGEEi (CM)
