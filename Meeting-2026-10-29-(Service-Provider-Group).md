@@ -61,8 +61,8 @@ Place: Online & Lausanne
 
 * HELPDESK?
 
-  [ ] Stefan checks options with the potential new community tool that is evaluated: Hitobito
-  [ ] Lucie checks with Opengis, what kind of Helpdesk Ticketing system they use for qfield
+  - Stefan checks options with the potential new community tool that is evaluated: Hitobito
+  - Lucie checks with Opengis, what kind of Helpdesk Ticketing system they use for qfield
 
 
 ## Validation of new feature requests
