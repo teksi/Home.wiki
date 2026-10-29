@@ -26,8 +26,9 @@ Place: Online & Lausanne
 * Event: TEKSI User Day 27. November 2026 in Lausanne - [register now!](https://www.teksi.ch/atelier-national-teksi-2026-27-11-2026-inscrivez-vous-des-maintenant/)
 * Event : TEKSI General Assembly 5.3.2027 in Neuchâtel - [save the date!](https://www.teksi.ch/assemblee-generale-2027/) 
 
-## ✈️ Projects
 
+## ✈️ Projects
+* The group sees a need to re-establish consent on how the new feature process is lived and which roles the different actors take. It is not the role of the service providers to "pay" for the project definition / requirements documents - this should be paid directly by the initiating users and these pre-investments can be reimbursed if a final crowdsourcing pays the whole development. But the service providers should be active in assuring that within their service contracts with the communities there is enough budget to launch specifications, as these will get benefits for everyone at the end, if the devlopment and implementation can be shared by several members afterwards.
 * TEKSI release 2027.0 and beyond - Release schedule 2027 and call for testers (VA)
 * TEKSI Training / Academy (CM / LN) - Feedback on first trainings - outlook 2027
 * Projet TWW for VGEP / PGEEi (CM)
