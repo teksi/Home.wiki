@@ -63,9 +63,18 @@ Currently on Feature Freeze - [two issues to follow up besides fixing the projec
 
 <img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
 
-Document Management System:
+[Document Management System](
+[Document Management System](https://github.com/opengisch/qgis-linking-relation-editor)):
 
 <img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
+Critical errors for QGIS 4:
+
+- [ ] [Make plugin ready for QGIS 4](https://github.com/opengisch/qgis-document-management-system-plugin/issues/45)
+- [ ] [Deprecation Warning in QGIS 3.32](https://github.com/opengisch/qgis-document-management-system-plugin/issues/33)
+- [ ] More?
+
+Additional bugs - do we want to add this to the QGIS Förderprojekte 2027 ?
+https://github.com/opengisch/qgis-linking-relation-editor/issues
 
 * Who will launch the process to make the QGIS 4 ready?
 
