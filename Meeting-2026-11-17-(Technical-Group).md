@@ -59,7 +59,7 @@ Currently on Feature Freeze - [two issues to follow up besides fixing the projec
 * New release of plugins: to test if they still work with TWW - [work needed for QGIS4 / qt6](https://github.com/teksi/wastewater/issues/429)
 * Adaptions to QGIS Plugin Website: https://blog.qgis.org/2026/07/06/coming-soon-qgis-plugins-website-v4-0-0/
 
-Linking relation editor:
+[Linking relation editor](https://github.com/opengisch/qgis-linking-relation-editor):
 
 <img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
 
