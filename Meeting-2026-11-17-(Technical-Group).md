@@ -86,4 +86,4 @@ https://github.com/opengisch/qgis-linking-relation-editor/issues
 
 
 ## 📫 Diverse
-* Add your topic
+* Postgres SQL Security information: https://www.postgresql.org/support/security/
