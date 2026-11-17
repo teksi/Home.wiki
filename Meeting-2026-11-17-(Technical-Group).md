@@ -43,7 +43,7 @@ Drinking Water Module (QWAT):
 
 Currently on Feature Freeze - [two issues to follow up besides fixing the project file](https://github.com/qwat/QWAT/issues?q=is%3Aissue+state%3Aopen+milestone%3A%22TEKSI+Drinking+Water+-+QWAT+1.6.0%22)
 
-* Which QGIS 4 version do we use for testing?
+* Which QGIS 4 version do we use for testing? For 2026.2 TWW and 1.6.0 qwat just use what you have, for 2027.0 / qwat 1.7 use QGIS 4.4. 
  
 ## 🗓️ Agenda
 * Next meeting * [Technical Group Meeting December 8th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-12-08-(Technical-Group))
