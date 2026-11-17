@@ -61,12 +61,12 @@ Currently on Feature Freeze - [two issues to follow up besides fixing the projec
 * Adaptions to QGIS Plugin Website: https://blog.qgis.org/2026/07/06/coming-soon-qgis-plugins-website-v4.0.0/
 
 [Linking relation editor](https://github.com/opengisch/qgis-linking-relation-editor):
+<img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
 
+
+[Document Management System](https://github.com/opengisch/qgis-document-management-system-plugin/):
 <img width="600" alt="document_management_system_0 4 5_release" src="https://github.com/user-attachments/assets/6de7fa60-493e-4b9b-90a0-d49221600128" />
 
-[Document Management System](https://github.com/opengisch/qgis-linking-relation-editor):
-
-<img width="600"  alt="linking_relation_editor_1 5 0_release" src="https://github.com/user-attachments/assets/1e67c3aa-ab1c-461f-8b0c-02a666dda175" />
 Critical errors for QGIS 4:
 
 - [x] [Make plugin ready for QGIS 4](https://github.com/opengisch/qgis-document-management-system-plugin/issues/45)
@@ -74,7 +74,7 @@ Critical errors for QGIS 4:
 - [ ] More?
 
 Additional bugs - do we want to add this to the QGIS Förderprojekte 2027 ?
-https://github.com/opengisch/qgis-linking-relation-editor/issues
+https://github.com/opengisch/qgis-linking-relation-editor/issues and https://github.com/opengisch/qgis-document-management-system-plugin/issues
 
 * Who will launch the process to make the QGIS 4 ready?
 
