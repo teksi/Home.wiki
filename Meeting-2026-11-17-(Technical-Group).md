@@ -86,5 +86,6 @@ https://github.com/opengisch/qgis-linking-relation-editor/issues
 
 
 ## 📫 Diverse
+* Information about new QGIS Plugin Homepage with security checks added: https://blog.qgis.org/2026/07/06/coming-soon-qgis-plugins-website-v4.0.0/
 * Postgres SQL Security information: https://www.postgresql.org/support/security/
 * AP will create a TEKSI Gas repo so that discussion can be shared there: https://github.com/teksi/QGAS
