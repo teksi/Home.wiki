@@ -33,6 +33,7 @@ Wastewater Module (TWW):
 
 Currently on Hard freeze - [Pre-release 2027.0.0rcX available for testing](https://github.com/teksi/wastewater/releases)
 
+As QGIS 4 is not yet stable - we rename 2027.0 back to 2026.2 and plan an additional small mini release in January 2027 once we QGIS 4.4. is out.
 
 * and **Major Release 2027.1** (new naming) - see [updated Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap), 31.3.2027
 
