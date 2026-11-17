@@ -87,3 +87,4 @@ https://github.com/opengisch/qgis-linking-relation-editor/issues
 
 ## 📫 Diverse
 * Postgres SQL Security information: https://www.postgresql.org/support/security/
+* AP will create a TEKSI Gas repo so that discussion can be shared there
