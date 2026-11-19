@@ -20,7 +20,8 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 
 ⚠️ **postgres** version 14 will not be updated after end of 2026, please consider upgrading    
 ⚠️ **postgres** version 15 will not be updated after end of 2027, please consider upgrading
-⚠️ New Major Release of QGIS 4 is delayed: https://blog.qgis.org/2026/11/04/where-is-qgis-4.4.0/    
+
+⚠️ The new Major and LTR Release of QGIS 4.4 is delayed: https://blog.qgis.org/2026/11/04/where-is-qgis-4.4.0/    
 
 # TEKSI Modules Support Policy
 
