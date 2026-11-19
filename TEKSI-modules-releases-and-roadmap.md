@@ -19,7 +19,8 @@ Every **Major** Release is based on the Long Term Release (LTR) of any software 
 | 2029.0       | 30.11.2028 | Tech Preview | 4.12.4              |postgres 20               |postgis 3.8               |
 
 ⚠️ **postgres** version 14 will not be updated after end of 2026, please consider upgrading    
-⚠️ **postgres** version 15 will not be updated after end of 2027, please consider upgrading    
+⚠️ **postgres** version 15 will not be updated after end of 2027, please consider upgrading
+⚠️ New Major Release of QGIS 4 is delayed: https://blog.qgis.org/2026/11/04/where-is-qgis-4.4.0/    
 
 # TEKSI Modules Support Policy
 
