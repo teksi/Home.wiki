@@ -2,7 +2,7 @@
 
 Every **Major** Release is based on the Long Term Release (LTR) of any software used (QGIS, PostgreSQL, postgis, ...)
 
-**Minor** Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
+**Minor** Releases and **Tech Preview* Releases are built to ensure the new functionalities integration (from modules and used softwares mentionned here above)
 
 | Version      | Date       |Major / Minor |Based on QGIS version|Based on postgres version |Based on postgis version  |
 |--------------|------------|--------------|-----------------|--------------------------|--------------------------|
