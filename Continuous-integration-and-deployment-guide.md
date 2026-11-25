@@ -22,6 +22,11 @@ We use GitHub Actions to test and deploy new releases of TEKSI modules.
 
 Precommit is deployed on every repository as a github app. It requires a `.pre-commit-config.yaml` at the root of the repository. It checks for linting and good python formating.
 
+A bandit security check is run against the code to enhance the code security. 
+Example for TEKSI wastewater :
+https://github.com/teksi/wastewater/commit/0608da0ebd911f4d21a1281e930cd220a78d5f50
+
+
 ## Dependabot
 
 We use dependabot as dependency checker bot. Pull requests are opened every quarter automatically. The CI checks if it can be updated without introducing breaking changes.
