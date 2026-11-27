@@ -1,6 +1,10 @@
 ## Planned
 
 ### 2027
+* User group Autumn Meeting: Thursday, November 18, 2027
+* User group Summer Meeting: Thursday, September 9, 2027
+* User group Spring Meeting: Thursday, June 10, 2027
+* [User group Winter Meeting: Thursday, March 18, 2027](https://github.com/teksi/Home/wiki/Meeting-2027-03-18-(User-Group))
 * [TEKSI General Assembly 2027, March 5th, 2025 in Neuchâtel - save the date](https://www.teksi.ch/assemblee-generale-2027/)
 
 ### 2026
