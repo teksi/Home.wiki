@@ -6,16 +6,25 @@ We want TEKSI modules to be technically as similar and simple as possible to avo
 
 [Check the Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap) for the release currently supported! This Roadmap is maintained by the Technical Group.
 
+## 🗓️Communication
+
+* General information: Once a year, we send all members general information about the publication of the major release in German and French (and possibly Italian).
+* Technical information: We send information about the technical aspects of the release (including the testing calendar) in English to members of the technical and provider group, including providers from major cities.
+
+**If you are part of a TEKSI member organisation and interested to be added to one of these mailing lists, please let us know at info(at)teksi.ch**
 
 ## ⚙️ Release management process
 We strongly rely on GitHub actions to ease the CI/CD process and provide to end users the most recent and quality builds for our modules.
 
 ## 🙋 People
-We are currently searching for **release managers** for each module. These people should be in charge of following the general roadmap and organize and collect feedback from testing sessions.
-
-**If you are interested, please let us know at info(at)teksi.ch**
+We have currently two **release managers** for all modules. These people are in charge of following the general roadmap and organize and collect feedback from testing sessions.
 
 Current people involved in release management:
+* @varrieta
+* @mnappez
+
+Supported by
+* @sjib
 * @ponceta
 
 ## Creating a pre-release or a release
