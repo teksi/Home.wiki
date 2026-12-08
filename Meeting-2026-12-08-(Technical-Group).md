@@ -21,8 +21,8 @@ Place: Online
 
 Updated [TEKSI Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
 
-* Wastewater Module (TWW): 2027.0 almost ready - check the latest pre-release rc5
-* qwat (TDW): 1.6.0 will also follow, two final pull request ready to be merged
+* Wastewater Module (TWW): [2027.0.0 almost ready](https://github.com/teksi/wastewater/pulls?q=is%3Apr+state%3Aopen+milestone%3A%22TEKSI+Wastewater+2027.0+-+Tech+preview%22) - check the [latest pre-release rc5](https://github.com/teksi/wastewater/releases/tag/2027.0.0rc5)
+* qwat (TDW): [1.6.0 will also follow](https://github.com/qwat/docs/pulls?q=is%3Apr+state%3Aopen+milestone%3A1.6.0), two final pull request ready to be merged
  
 ## 🗓️ Agenda
 * Next meeting : [Technical Group Meeting January 12th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-01-12-(Technical-Group))
