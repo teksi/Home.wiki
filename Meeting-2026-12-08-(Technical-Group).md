@@ -25,16 +25,32 @@ Wastewater Module (TWW):
 qwat (TDW):
  
 ## 🗓️ Agenda
+* Next meeting : [Technical Group Meeting January 12th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2026-12-08-(Technical-Group))
 * [TEKSI General Assembly 2027, March 5th, 2025 in Neuchâtel - save the date](https://www.teksi.ch/assemblee-generale-2027/)
 
 ## ✈️ Projects
 
-### xxx 
+### POC NEW Profile tool
+
+POC can be tested here : 
+
+https://github.com/teksi/wastewater/pull/1218
+
+Goal is to deliver this new functionality to 2027.1.0 if crowdfunding is achieved.
 
 ## 🚧 Technical discussion
 
 ### GitHub / Testing and Pull requests
 
+* Lizmap issue with DOMAIN SQL
+  https://github.com/teksi/wastewater/issues/1277
+
+* Increase rate of PULL REQUESTS and ISSUES
+  As more and more contributors come into TEKSI, and taking into account the AI factor, we will have to increase our capacity to absorb users contributions, this point will be set as priority to adress  for the Technical coordination for 2027 and future :
+
+<img width="870" height="365" alt="image" src="https://github.com/user-attachments/assets/238f1e3c-7149-444e-950a-5c9cd1ea19e4" />
+
+Commits per week in the wastewater repository (1 repository = 1 module), TEKSI aiming to have at least three supported modules in 2027.
 
 ### Documentation
 
