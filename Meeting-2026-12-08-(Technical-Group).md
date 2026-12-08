@@ -33,15 +33,13 @@ Updated [TEKSI Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-release
 
 ### POC NEW Profile tool
 
-POC can be tested here : 
-
-https://github.com/teksi/wastewater/pull/1218
+POC can be tested here : https://github.com/teksi/wastewater/pull/1218
 
 Goal is to deliver this new functionality to 2027.1.0 if crowdfunding is achieved.
 
 ### Split reach tool
 
-* Mini Workshop during TEKSI User Day, updated requirements documents (SG) - approved to launch offer and crowdsourcing
+* Mini Workshop during TEKSI User Day, updated requirements documents (SG) - approved to launch offer and crowdsourcing. Thanks to UK, SG and CM for preparing.
 
 ## 🚧 Technical discussion
 
@@ -67,17 +65,17 @@ Commits per week in the wastewater repository (1 repository = 1 module), TEKSI a
 
 
 ## 🧙‍♂️ Demo
-* xxx
+* none today
 
 New features QGIS 4.x
-* Translation of the QGIS .qgs project
+* Translation of the QGIS .qgs project now also with
   * Title
   * Subgroups
   * Labels
 
 <img width="283" height="842" alt="image" src="https://github.com/user-attachments/assets/f67bb804-5d2d-4622-b09c-2a2f398e352d" />
 
-
+* Toolbox submenues of TWW are now also translatable!
 
 ## 📫 Diverse
-* Add your topic
+* [Georama](https://georama.opengis.ch/) - new framework to be watched in 2027 - could be interesting for TEKSI also
