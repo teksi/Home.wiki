@@ -49,7 +49,14 @@ qwat (TDW):
 * xxx
 
 New features QGIS 4.x
-* xxx
+* Translation of the QGIS .qgs project
+  * Title
+  * Subgroups
+  * Labels
+
+<img width="283" height="842" alt="image" src="https://github.com/user-attachments/assets/f67bb804-5d2d-4622-b09c-2a2f398e352d" />
+
+
 
 ## 📫 Diverse
 * Add your topic
