@@ -4,28 +4,29 @@ Place: Online
 **Coordination:**
 * Arnaud Poncet-Montanges (Technical Group Secretary) (APM)
 
-**Invited:**
+**Present:**
 * Urs Kaufmann (Holinger Thun) (UK),
 * Stefan Burckhardt (SB), 
 * Jean-Pierre Dupuy (Morges) (JD)
-* Sandro Gassmann (geopoint lütolf AG) (SG),
 * Timothée Produit (Alpnetsystem SA (ig-group)) (TP), 
 * Marion Nappez (GeoConseils SA) (MN)
 * Lukas Wiss (geowerkstatt) (LW), 
 
 **Excused :**
-
+* Sandro Gassmann (geopoint lütolf AG) (SG),
 
 ## 🤝 Organisation
 
 ### New Releases dates and schedule 2027:
 
-Wastewater Module (TWW): 
+Updated [TEKSI Roadmap](https://github.com/teksi/Home/wiki/TEKSI-modules-releases-and-roadmap)
 
-qwat (TDW):
+* Wastewater Module (TWW): 2027.0 almost ready - check the latest pre-release rc5
+* qwat (TDW): 1.6.0 will also follow, two final pull request ready to be merged
  
 ## 🗓️ Agenda
 * Next meeting : [Technical Group Meeting January 12th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-01-12-(Technical-Group))
+* We will continue to have about 8-10 meetings (usually 2nd Thursday of the month)
 * [TEKSI General Assembly 2027, March 5th, 2025 in Neuchâtel - save the date](https://www.teksi.ch/assemblee-generale-2027/)
 
 ## ✈️ Projects
