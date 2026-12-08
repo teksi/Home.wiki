@@ -38,6 +38,10 @@ https://github.com/teksi/wastewater/pull/1218
 
 Goal is to deliver this new functionality to 2027.1.0 if crowdfunding is achieved.
 
+### Split reach tool
+
+* Mini Workshop during TEKSI User Day, updated requirements documents (SG) - approved to launch offer and crowdsourcing
+
 ## 🚧 Technical discussion
 
 ### GitHub / Testing and Pull requests
