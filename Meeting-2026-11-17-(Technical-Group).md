@@ -19,7 +19,7 @@ Place: Online
 ## 🤝 Organisation
 
 ### Defining clearer Missons for TEKSI specialized groups :
-* [Cahier de charge groupe téchnique](https://docs.google.com/document/d/12Tro7mROEk7PzWu7FzESJCXJyVmiwtJAtVIZNX-iCJA/edit?usp=sharing) / 
+* [Cahier des charge groupe technique](https://docs.google.com/document/d/12Tro7mROEk7PzWu7FzESJCXJyVmiwtJAtVIZNX-iCJA/edit?usp=sharing) / 
 and [Pflichtenheft der Technische Groupe](https://docs.google.com/document/d/18CaVKTepT2XWb8BiFeTMDFnWVQ_wJlorqL6SS2O0KaA/edit?usp=sharing)
 have been reviewed together with the board mid November.
 
@@ -27,7 +27,7 @@ have been reviewed together with the board mid November.
 * E-Mails have been sent out to announce the new release management cycles, including an invitation to the new [Testing calendar](https://docs.google.com/spreadsheets/d/1yWuzJpkWZWSvfIP_5SLL3ro_GL8hYr3xcd6oRe_h-y4/edit?gid=0#gid=0)
 
 Wastewater Module (TWW): 
-* [TWW Minor Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1?filterQuery=milestone%3A%22TEKSI+Wastewater+2027.0%22) (new naming), 30. November 2026
+* [TWW Tech preview Release 2027.0 Detail planning](https://github.com/orgs/teksi/projects/7/views/1?filterQuery=milestone%3A%22TEKSI+Wastewater+2027.0%22) (new naming), 30. November 2026
 
 <img width="1024" alt="Release 2027.0 Detail planning" src="https://github.com/user-attachments/assets/7d671d63-2029-42ea-afc4-c6274ad86f36" />
 
