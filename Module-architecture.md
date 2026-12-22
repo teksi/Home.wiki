@@ -8,7 +8,6 @@
  - Based on swiss norms / professional associations
  - Interoperability
  - QGIS Compatibility
- - 
 
 ## Technical elements
  - Installation
@@ -22,6 +21,4 @@
  - Transparency
  - Stability
  - Scalability
- - 
-
 
