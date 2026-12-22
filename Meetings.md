@@ -1,9 +1,15 @@
 ## Planned
 
 ### 2027
+* [Technical Group Meeting December 7th, 2027 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-12-07-(Technical-Group))
 * User group Autumn Meeting: Thursday, November 18, 2027
+* [Technical Group Meeting November 9th, 2027 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-11-09-(Technical-Group))
+* [Technical Group Meeting September 14th, 2027 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-09-14-(Technical-Group))
 * User group Summer Meeting: Thursday, September 9, 2027
+* [Technical Group Meeting June 15th, 2027 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-06-15-(Technical-Group))
 * User group Spring Meeting: Thursday, June 10, 2027
+* [Technical Group Meeting May 18th, 2027 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-05-18-(Technical-Group))
+* [Technical Group Meeting April 13th, 2027 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-04-13-(Technical-Group))
 * [User group Winter Meeting: Thursday, March 18, 2027](https://github.com/teksi/Home/wiki/Meeting-2027-03-18-(User-Group))
 * [Technical Group Meeting March 9th, 2027](https://github.com/teksi/Home/wiki/Meeting-2027-03-09-(Technical-Group))
 * [TEKSI General Assembly 2027, March 5th, 2025 in Neuchâtel - save the date](https://www.teksi.ch/assemblee-generale-2027/)
