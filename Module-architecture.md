@@ -13,7 +13,7 @@
  - Installation
  - Update / Evolution
  - Rights Management
- - [GitHub Repositories essential files and features](https://github.com/teksi/Home/wiki/Module-Architecture-:-Technical-Elements)
+ - [GitHub Repositories essential files and features](https://github.com/teksi/Home/wiki/Module-Architecture-%E2%80%90-Technical-Elements)
 
 ## Developpment
  - Easy to contribute
