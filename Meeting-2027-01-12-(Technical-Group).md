@@ -19,7 +19,7 @@ Place: Online
 ## 🤝 Organisation
  
 ## 🗓️ Agenda
-* Next meeting : [Technical Group Meeting February XXth, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-01-12-(Technical-Group))
+* Next meeting : [Technical Group Meeting March 09th, 13:30-15:00](https://github.com/teksi/Home/wiki/Meeting-2027-03-09-(Technical-Group))
 * [TEKSI General Assembly 2027, March 5th, 2025 in Neuchâtel - save the date](https://www.teksi.ch/assemblee-generale-2027/)
 
 ## ✈️ Projects
