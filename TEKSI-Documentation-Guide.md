@@ -23,7 +23,7 @@ See https://github.com/teksi/Home/wiki/TEKSI-GitHub-Guide for a more detailed st
 The currently used format for the documentation is based on sphinx which require Restructured Text Format (.rst) for its writing.
 It is similar to Markdown and can be generated online if needed
 
-TODO : Document how to transform to RST format.
+The following online tool allows to transform Markdown to RST format: https://markdown.org/tools/converters/md-to-rst/
 
 Documentation: https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
 
