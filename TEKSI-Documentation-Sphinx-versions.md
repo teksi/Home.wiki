@@ -34,5 +34,5 @@ Sphinx provides three built‑in “version” directives for documenting lifecy
 
 ## Extensions and tooling
 - Ensure `conf.py` enables needed extensions: at minimum `sphinx.ext.autodoc` and `sphinx.ext.napoleon` (if you use Google/Numpy docstrings).
-- To allow dropdown menus 'sphinx_design' is used (https://sphinx-design.readthedocs.io/en/latest/dropdowns.html#)
+- To allow dropdown menus `sphinx_design` is used (https://sphinx-design.readthedocs.io/en/latest/dropdowns.html#)
 - For multi-version docs or advanced versioned documentation, consider extensions like `sphinxcontrib-versioning` and maintain clear release notes.
