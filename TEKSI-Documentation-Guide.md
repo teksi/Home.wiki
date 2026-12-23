@@ -25,6 +25,8 @@ It is similar to Markdown and can be generated online if needed
 
 TODO : Document how to transform to RST format.
 
-About versions : https://github.com/teksi/Home/wiki/TEKSI-Documentation-Sphinx-versions
+Documentation: https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
+
+About versions and dropdowns : https://github.com/teksi/Home/wiki/TEKSI-Documentation-Sphinx-versions
 
 
